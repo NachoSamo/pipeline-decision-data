@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.clarin.com/sociedad/paro-transporte-choferes-servicio-urbano-cordoba-reclaman-pago-deudas-salariales_0_1vPP5c2W9.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/paro-transporte-cordoba-bronca-malestar-vecinos_0_r1j9UTnfZ.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/paro-transporte-cordoba-circulan-160-colectivos-gendarmes-boleto-gratis_0_BkQcmP2Gb.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/paro-trenes-dictaron-conciliacion-obligatoria-conflicto-ferroviarios_0_ZtoUf3598p.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/paro-trenes-lineas-afectadas-seguira-medida-fuerza_0_tOzm2qxHtV.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/paros-colectivos-gobierno-autorizo-empresas-puedan-cubrir-recorridos-lineas-suspenden-servicio_0_VhabUv2CyA.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/paros-rotativos-apertura-molinetes-agrava-conflicto-subte_0_HkYfMG73f.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/pasajes-agotados-vagones-semi-vacios-curioso-caso-nuevo-tren-san-luis_0_c855lzYvMV.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/pasajes-tren-agotados-mar-plata-servicios-salen-butacas-vacias-cuantas_0_V2kM6K9VBl.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/pedal-seleccion-nuevo-desafio-dupla-sigue-ruedas-todas-partes-argentina_0_ReQo4jySCT.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/peligro-calle-gente-maneja-camina-usando-celular_0_g0jcCn9ZL.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/pequena-trampa-legal-habilita-reducir-descanso-choferes_0_fH6jddm6.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/pesar-anuncio-aumento-boleto-sigue-conflicto-colectivos-demoras-tercer-dia-consecutivo_0_AJyp9tOw9J.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/pie-bici-auto-moto-colectivo-sienten-seguros-moverse-calle_0_6e2TIwsuE.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/pilar-mundo-crearon-banco-bicicletas-idea-llego-lugar-impensado_0_MH36dm0aVM.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/plena-temporada-verano-paro-colectivos-mar-plata-falta-pago-choferes_0_0yzQBI5qXn.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/politica-ferrocarriles_0_BJ3gSQGhvmg.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/posadas-funciona-medio-insolitas-denuncias_0_HJGzDLc2vmg.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/posible-paro-colectivos-ciudad-conurbano-conflicto-salarial-choferes-empresas_0_82WiaLHmaO.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/preguntas-respuestas-red-sube-jueves-debuta-ciudad-gran-buenos-aires_0_SJapx6kIf.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/preocupacion-mar-plata-servicios-trenes-ferrobaires_0_rygzf-FD7l.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/preparar-auto-ruta-cuesta-ano_0_ryXx8EO6v7g.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/presion-familiares-victimas-diputados-ley-alcohol-cero-volante-manos-_0_rFHnvrDdcS.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/previa-paro-colectivos-choferes-distintas-lineas-protestan-panamericana-acceso-oeste_0_fMVXTL7cPW.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/primer-dia-restricciones-subte-largas-colas-frente-estaciones-habilitadas-silencio-distancia-paranoia_0_AIvl_yxEa.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/primera-dias-trenes-llegaron-horario_0_S1JUYeLpPmg.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/primera-vez-crean-registro-mujeres-aspirantes-choferes-colectivo_0_ISaXkYM1O.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/prometen-diciembre-volvera-mar-plata_0_HyMwSqvlg.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/propuesta-levantar-prohibicion-4x4-pinamar-registro-digital-cupos-excesos_0_XF68RQCEmZ.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/protesta-empresarios-transporte-paraliza-transito-centro-plata-100-colectivos-bloquearon-puerta-gobernacion_0_qwNqwh8ZCs.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/protesta-gremial-liberan-molinetes-linea-subte_0_KJL63U6lx.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/protocolo-coronavirus-gobierno-subio-ocupacion-permitida-trenes-micros-larga-distancia_0_e6MDYR013.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/provincia-pago-subsidios-adeudaba-lineas-colectivos-volveran-funcionar-normalidad_0_914HCp7yvL.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/provincia-planea-reordenar-fechas-vencimientos-vtv-evitar-talleres-saturados-epoca-vacaciones_0_ias2O_Kpg.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/puente-colapso-tren-carga-vino-abajo-entrada-rosario_0_YefZ4Afqm9.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/puerto-iguazu-no-multar-turistas-extranjeros-ebrios-contramano_0_B1GZOEO9D7e.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/puntos-rojos-accesos-Costa_0_SysbT1F2Dmg.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/quieren-mujeres-viajen-tren-tacos_0_Hy6v82niwQe.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/quieren-sancionar-peatones-crucen-calle-mirando-celular_0_HJj4qmtjZ.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/quisieron-robar-tiraron-tren-perdio-pierna-justicia-ordeno-pague-200-millones-indemnizacion_0_OMv3HENBox.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/radares-drones-dispositivos-digitales-salen-rutas-controlar-conductores_0_wkV729UrU.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/radares-multas-conducta-mayoria-cree-automovilistas-respetan-normas-miedo-sancionados_0_7cvNb63sJ5.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/ratifico-paro-colectivos-interior-pais-fracaso-reunion-servicio-48-horas_0_4FCr4jssCC.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/rechazo-aumento-gasoil-empresas-colectivos-anuncian-reduccion-servicios-ciudad-gran-buenos-aires_0_U2rwqhmTlr.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/red-sube-disparo-precio-viajar-gba-impacta-mercado-laboral_0_aBDJaohwaI.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/restauran-donan-bicicletas-parajes-remotos-bici-libertad-_0_Lo3Xbq7cJR.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/retrasos-subsidios-provincias-podrian-quedarse-colectivos-corta-media-distancia_0_XYs1tWmdPx.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/rio-negro-anuncia-reactivaran-ramal-ir-tren-constitucion-bariloche_0_OgnzqDt2Nz.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/rioja-convierte-primera-provincia-sumar-colectivos-sillitas-infantiles-_0_06V0RtUR23.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/robaron-3-600-metros-rieles-189-durmientes-dejaron-servicio-tren-patagonico_0_pKQpMKhD0t.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/robaron-bicicleta-repartidor-mujer-regalo-pueda-seguir-trabajando_0_tywpnfxjh.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/rolls-royce-presento-propio-diseno-taxi-volador-despegue-aterrizaje-vertical_0_ByPANNFmX.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/rosario-choferes-colectivos-paran-tiempo-indeterminado-reclamo-pago-salarios_0_8Owyadb0l.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/ruta-11-sancionaron-chofer-micro-larga-distancia-sobrepaso-prohibido-doble-linea-amarilla_0_LBjB8EvR37.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/ruta-camino-peligroso-apto-impacientes_0_B1RWaJt2DXl.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/ruta-chile-transito-record-cruces-mendoza-triplicaron-anos_0_Sk5L5TrFl.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/ruta-radares-multas-relevamiento-seguridad-vial-velocidad-boletas-infracciones-fotomultas_0_SytzRPFwml.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/sacan-venta-nuevos-pasajes-trenes-costa-atlantica-boletos-carnaval_0_JzOml5tilc.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/scoring-nacional-infracciones-transito-provincias-adhieran-descontaran-puntos-miercoles_0_l27GGQtpuv.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/segundo-dia-paro-colectivos-uta-provincias-servicio-respuesta-gobierno-conflicto_0_ShcaNNtLzv.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/seguridad-vial-encuesta-pregunto-uso-luces-giro-respuesta-llamativa_0_XlJo2ILNX7.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/seguridad-vial-sillitas-relevamiento-fia-inseguras-butacas-40_0_SyVRzftvXe.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/servicio-suspendido-horas_0_Hk-Bq4DoD7x.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/sigue-conflicto-colectivos-provincia-asegura-pago-subsidios-empresas-mantienen-medida_0_LgAqKTLbGq.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/sigue-paro-colectivos-cordoba_0_r1PqLM4fZ.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/solo-ano-cancelaron-servicios-pasajeros_0_rkCxH7GnvXg.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/sorpresivo-paro-linea-c-genera-complicaciones-transporte_0_2psBZ07M8T.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/sorpresivo-paro-parcial-colectivos-amba-lineas-suspenden-servicio-medianoche_0_SlbBs2cP5p.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/subsidios-transporte-ciudad-confirmo-ahora-aumentos-31-lineas-colectivos-provincia-va-justicia_0_vzEUTH7coY.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/subte-gratis-podra-viajar-pagar-fin-semana-horarios-_0_ujXiRzx2Is.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/subte-manifestantes-impiden-servicio-linea_0_HkbgdZJtwme.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/subtes-manifestantes-bloquean-servicio-linea_0_Hy-xr81Yv7g.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/suman-buenos-aires-cordoba-rosario_0_B1Fm1Wlnwmx.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/suman-plataforma-educativa-educacion-vial-docentes-niveles_0_mUC2Dy4amO.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/suplicio-sarmiento-reiterados-reclamos-usuarios_0_HyG9zw2wXg.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/suspenden-economico-mar-plata-vagones_0_r1zNp2iiPQg.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/suspenden-momentaneamente-trenes-tucuman-cordoba-relevaran-estado-vias_0_dbXKCtLUQ0.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/suspenden-servicio-tren-sarmiento-brote-contagios-empleados_0_BdVfAuUU9.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/suspenderan-sube-utilizaron-vinculadas-registro-circular-cuarentena_0_oAN7hZFJF.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/suspendieron-licencia-conducir-camionero-derribo-puente-peatonal_0_s7qUFUDSnI.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/tarjeta-sube-kiosqueros-pais-haran-recargas-3-dias_0_3btUYRk6TD.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/tarjeta-sube-llega-rosario-implementara-funcionara_0_ATOh6LGNri.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/tarjeta-virtual-medios-pago-ventajas-nominalizacion-sube_0_ctwJy4bd4V.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/taxistas-sumaron-apoyo-ley-alcohol-cero-volante_0_gCE1HEG4CV.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/tragedias-viales-solo-13-condena-lanzan-protocolo-cuidar-pruebas_0_Bk-ALbpVQ.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/transito-futuro-afirman-anos-mitad-autos-electricos_0_BkEAsxQzz.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/transito-intenso-rutas-accesos-ciudad-fin-semana-largo_0_x2aPLBSDI.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/transito-ruido_0_S1YYEDtDXx.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/transporte-publico-buenos-aires-sigue-baratos-mundo_0_SkpEm0q7f.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/transporte-publico-gobierno-resolvio-tarifas-trenes-colectivos-aumentaran-meses-inflacion_0_kEQQXsn94z.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/transporte-seguro-plata-desinfectan-micros-rayos-ultravioletas_0_FngiUVx_P.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/tren-descarrilado-olavarria-apuntan-mal-via-analizan-imagenes_0_urQOLE9hmU.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/tren-directo-mar-plata-tarda-apenas-15-minutos-lechero_0_S1Ggs9h-M.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/tren-mar-plata-aseguran-arreglaron-mitad-durmientes_0_BJI8s92Zf.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/tren-mar-plata-gente-hace-cola-dias-vendan-pasajes_0_CEp7dVbzBR.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/tren-mar-plata-porques-viaje-largo-hace-60-anos_0_rkbYDO9NW.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/tren-roca-vuelve-cronograma-habitual-servicio-lunes_0_RcmIIdYlT3.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/trenes-Chascomus-tiempo-indeterminado_0_rkTDpbsc.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/trenes-tardan-servicio-lento_0_HJrmr-qvmx.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/tucuman-uta-comenzo-paro-colectivos-tiempo-indeterminado-_0_3Zf0X19cH.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/ugofe-trenes-roca-servicio_interrumpido-trenes_electricos_0_H1fpl12wXg.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/usurpacion-terrenos-podrian-verse-afectados-ramales-linea-mitre_0_uLo-HDkZ4.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/uta-amenaza-paro-transporte-tiempo-indeterminado-rosario-conflictos-provincias_0_xJX8ETLz5Z.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/uta-camaras-empresarias-acordaron-aumento-salarial-30-ciento-choferes_0_fpZb1_azz.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/uta-levanto-paro-transporte-pasajeros-tucuman_0_SGrnfoF7U.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/uta-llego-acuerdo-empresarios-transporte-paro-viernes_0_MPZWWqQys.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/uta-mete-conflicto-colectivos-amenaza-paro-medianoche_0_qQnQrFFUuq.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/uta-ratifico-paro-transportes-corta-media-distancia-interior-pais-empieza_0_V8jWmCcEUi.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/vehiculos-15-anos-advierten-riesgosos_0_ry1Q7VDf-.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/venden-alcohol-trenes_0_r1pgjfTiPQe.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/venden-pasajes-trenes-mar-plata-destinos-aumentaron-diferencia-micros_0_hcErjeVV1O.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/verano-2023-radares-rutas-costa_0_d5cM0ZDPiv.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/verano-2025-funciona-taller-senales-transito-ruta-2_0_ozAe3er7QT.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/verano-tren-mar-plata-tardara-prometen-viaje-horas-media_0_KE2qmia5R.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/vez-gente-comparte-auto-gastar_0_SkXUjfP2wme.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/viaja-igual-imposible-conseguir-pasaje_0_B1xffod2wQl.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/viaje-colectivo-linea-60-messi-alegro-goles-ojala-dias_0_no2OlDN5jj.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/viaje-costa-marplatense-demorara-media-hora_0_ATJ9tx0le.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/viaje-tren-mar-plata-nostalgicos-puro-lujo-placer_0_B1Kcs5nZz.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/video-impresionante-invasion-bichos-obligo-cerrar-estacion-subte_0_qu2NiWdpKu.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/video-manejaba-contramano-ruta-2-detienen-suspenden-registro_0_h0fFd7643.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/video-viral-refleja-drama-viajar-subte-embarazada_0_rysnwtUmQ.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/video-vive-francia-insolita-excusa-banquinero-autopista-buenos-aires-plata_0_2fa7A7rmCv.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/volver-tren-claves-explican-duplicaron-viajes-larga-distancia_0_CdOFJTsKus.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/sociedad/volvio-tren-pasajeros-mendoza-lento-dejo-funcionar-hace-30-anos_0_OQ8bn8u0Lu.html",
+      "motivo": "problema_o_solucion_concreta"
+    }
+  ]
+}

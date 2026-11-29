@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/extremadura-impulsa-la-movilidad-sostenible-rural",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/federacion-consumidores-avanzar-efectiva-futura-ley-movilidad-sostenible",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/galicia-movilidad-sostenible",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/galicia-movilidad-sostenible-empresas",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/gobierno-vuelve-tramitacion-ley-movilidad-sostenible-podemos-podria-tumbar",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/hub-movilidad-sostenible-vicalvaro-madrid",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/hympulso-tren-de-hidrogeno-espana",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/iii-encuentro-tren-y-clima-movilidad-sostenible-transporte-ferroviario",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/la-espana-rural-se-queda-sin-transporte-publico-util",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/la-mayoria-de-espanoles-no-usan-el-transporte-publico",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/la-movilidad-activa-queda-fuera-de-la-ley-de-movilidad-sostenible",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/la-rioja-subvencionara-bicicleta-movilidad-sostenible",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/las-ciudades-espanolas-suspenden-en-movilidad-sostenible",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/ley-de-movilidad-sostenible-avances-historicos-2025",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/ley-movilidad-sostenible-espana",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/ley-movilidad-sostenible-no-contempla-objetivos-descarbonizacion",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/ley-movilidad-sostenible-priorizara-tren-frente-vuelos-cortos",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/ley-movilidad-sostenible-sale-adelante-congreso-votos-contra-pp-vox",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/moeve-light-up-startups-movilidad-sostenible-moleculas-verdes",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/movilidad-infantil-barcelona-madrid-zaragoza",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/movilidad-malaga",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/movilidad-sostenible-covid-19",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/movilidad-sostenible-en-canarias",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/movilidad-sostenible-en-canarias-proyecto-ley-transporte",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/movilidad-sostenible-en-espana",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/movilidad-sostenible-en-gijon",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/movilidad-sostenible-en-madrid-nexmo-uc3m",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/movilidad-sostenible-ferrocarril-transporte-publico",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/movilidad-sostenible-global-mobility-call",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/movilidad-sostenible-puertollano",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/movilidad-sostenible-vitoria-plan-2026-2030",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/movilidad-urbana-tomorrow-mobility-2025",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/murcia-movilidad-sostenible",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/myrentgo-circe-movilidad-sostenible-certificada-empresas",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/navarra-impulsa-turismo-activo-con-centro-de-cicloturismo-bertiz-y-rutas-btt-en-baztan-bidasoa",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/oscar-puente-movilidad-sostenible",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/pamplona-cizur-menor-carril-peatones-bicicletas",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/plan-movilidad-sostenible-euskadi",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/plan-movilidad-sostenible-euskadi-2",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/plan-social-clima-rehabilitacion-energetica-viviendas-climatizacion-emisiones-movilidad-sostenible-vulnerables",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/pp-prorroga-almaraz-ley-de-movilidad-sostenible",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/presto-iberica-lider-en-sostenibilidad-y-accesibilidad-en-las-playas",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/programa-renobike-bicicletas",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/proyecto-zci-movilidad-sostenible-navarra",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/red-transeuropea-proyectos-espanoles-movilidad-sostenible",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/suspende-la-movilidad-compartida-no-contaminante",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/t-lleva-abono-unico-transporte-descarbonizacion-movilidad-sostenible",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/tomorrow-mobility-world-congress-2026-impulsa-la-movilidad-urbana",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/transporte-publico-abono-unico",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/transporte-publico-en-espana",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/transporte-publico-movilidad-sostenible-euskadi-2025",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/urban-mobility-readiness-index-madrid-y-barcelona-retroceden-ranking-movilidad-urbana",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/vehiculos-electricos-en-gran-canaria",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/vitoria-euskadi-nuevo-laboratorio-movilidad-inteligente-sostenible",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoticias.com/sostenibilidad/zonas-de-bajas-emisiones-para-la-movilidad-sostenible",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoticias.com/vida-saludable/bicicletas-montana-electricas-salud-estudio",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.ecoticias.com/vida-saludable/navarra-vias-bicicletas",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/accordo-hyundai-nvidia-intelligenza-artificiale-futuro-mobilita/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/accordo-telepass-dott-sharing-monopattini-ebike-app/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/alfa-romeo-articoli-n593944-rom-e-alfa-romeo-junior-speciale-immagini/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/audi-articoli-n606334-audi-mobilita-madonna-di-campiglio/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n577303-pininfarina-ces-2024-electric-transformer-house/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n578044-hiphi-z-record-autonomia-test-veicoli-elettrici/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n582694-motore-elettrico-doppio-rotore-deepdrive/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n582770-fia-manifesto-mobilita-futuro-auto-elezioni-europa/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n586662-bonus-colonnine-ricarica-8-luglio-come-funziona/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n586883-ministro-urso-cina-mobilita-elettrica-green-dazi/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n588481-ministro-urso-accordo-italia-cina-auto-elettriche/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n589118-italia-cina-partnership-eurogroup-hixih-automotive/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n590926-quark-electric-drive-20-futuro-veicoli-elettrici/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n592215-giornata-mondiale-veicoli-elettrici-italia/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n593157-enel-offerta-waybox-wallbox-energia-ricarica-auto/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n593870-luca-del-meo-servono-vetture-piccole-trasporti/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n594347-xpeng-salone-auto-parigi-2024-novita-ai/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n594598-evento-brugola-auto-elettriche-mobilita-futuro/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n595910-xpeng-p7-salone-parigi-intelligenza-artificiale/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n601967-politecnico-milano-algoritmi-emissioni-auto/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n602493-urban-mobility-readiness-index-2024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n603289-govy-airjet-auto-volante-gac-group/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n603937-catl-telaio-bedrock-collaborazione-avatr/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n604868-land-aircraft-carrier-xpeng-aero-ht-auto-volante/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n605477-huawei-braccio-robotico-ricarica-automatica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n606190-polestar-energy-ricarica-intelligente/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n606332-automotive-italia-analisi-investimenti-limitati/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n606353-strade-verdi-bando-regione-lombardia-dettagli/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n608377-germania-investe-batterie-sodio/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n608590-microlino-chiede-sussidi-microcar-unione-europea/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n608861-easypark-acquisizione-parkopedia/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n610276-saic-huawei-accordo-auto-intelligenti/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n613338-rivian-startup-also-micromobilita-elettrica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n614561-yks1-one-microcar-piega-come-moto/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n615740-motore-trasforma-veicoli-elettrici-in-ibridi/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n615828-bonus-wallbox-colonnine-ricarica-come-funziona/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n615924-catl-nuove-batterie-autonomia-ricarica-ultrafast/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n616318-slate-auto-pickup-elettrico-economico-specifiche/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n617620-octopus-energy-intelligent-octopus-ricarica-smart/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-articoli-n617999-serravalle-future-progetto-guida-autonoma/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/auto-mezzo-di-trasporto-usato-citta-italia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/bmw-articoli-n580724-bmw-rimac-accordo-sviluppo-batterie/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/bmw-biocarburanti-hvo-alleanza-eni/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/bmw-ce-04-scooter-elettrico-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/bmw-idrogeno-autonomia-750-km/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/bmw-ix5-hydrogen-caratteristiche-autonomia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/bmw-mini-japan-mobility-show-2025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/bosch-novita-software-mobilita-futuro/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/byd-articoli-n590314-byd-tesla-nuovo-impianto-pakistan/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/byd-articoli-n592732-byd-veicoli-commerciali-elettrici-iaa-2024/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/byd-articoli-n609387-byd-crescita-record-veicoli-elettrici/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/byd-articoli-n611922-byd-e-platform-ricarica-1000-kw-supercharger/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/byd-honor-sviluppo-mobilita-intelligenza-artificiale/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/byd-kei-car-giappone-teaser-debutto-anticipazioni/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/byd-repubblica-san-marino-accordo-mobilit-energetica/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/byd-ricarica-flash-megawatt-europa/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/camion-elettrici-cina-mercato-europeo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/canada-auto-elettriche/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/citroen-2-cv-fourgonnette-elettrica-concept/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/citroen-c5-aircross-giro-italia/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.hdmotori.it/cupra-articoli-n590676-cupra-terramar-suv-ibrido-presentazione-quando/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/dove-nasce-la-mobilita-del-futuro-dalla-cina-le-lezioni-che-leuropa-non-puo-ignorare/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.hdmotori.it/electreon-sperimentazione-germania-strada-ricarica-wireless-veicoli-elettrici/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/elettriche-articoli-n577921-ita-airways-airbus-urbanv-enel-mobilita-aerea/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/elettriche-articoli-n580069-abb-man-ricarica-rapica-camion-mcs-monaco/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.hdmotori.it/europa-auto-intelligente-von-der-leyen-torino/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/fca-articoli-n580485-tavares-boccia-idrogeno-costa-doppio-elettrico/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.hdmotori.it/fca-articoli-n607402-stellantis-batterie-ev-tecnologia-litio-zolfo/",
+      "motivo": "problema_o_solucion_concreta"
+    }
+  ]
+}

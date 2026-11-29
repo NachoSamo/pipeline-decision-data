@@ -378,7 +378,7 @@ python etiquetado/calibrar.py --unir
 
 ## Clasificación v2 de movilidad (vLLM en Kaggle)
 
-[`scripts/clasificacion/clasificar_vllm.py`](../scripts/clasificacion/clasificar_vllm.py) corre la cascada: etapa 1 (motivo y relevancia) en todas las notas y etapa 2 (problema, solución, tipo, categorías y ubicación) en las relevantes. Lanza un proceso por GPU, con Qwen2.5-7B-Instruct AWQ y salida JSON guiada. Guarda un checkpoint en Parquet por tanda de 500 notas y, al relanzar, saltea lo hecho. Se usa desde [`notebooks/kaggle_movilidad_v2.ipynb`](../notebooks/kaggle_movilidad_v2.ipynb). **Todavía no se corrió.**
+[`scripts/clasificacion/clasificar_vllm.py`](../scripts/clasificacion/clasificar_vllm.py) corre la cascada: etapa 1 (motivo y relevancia) en todas las notas y etapa 2 (problema, solución, tipo, categorías y ubicación) en las relevantes. Lanza un proceso por GPU, con Qwen2.5-7B-Instruct AWQ y salida JSON guiada. Guarda un checkpoint en Parquet por tanda de 500 notas y, al relanzar, saltea lo hecho. Se usa desde [`notebooks/kaggle_movilidad_v2.ipynb`](../notebooks/kaggle_movilidad_v2.ipynb). Se corrió completo el 27/11 y el 28/11/2026; resultados en [`docs/v2-movilidad/`](v2-movilidad/README.md).
 
 ```bash
 python scripts/clasificacion/clasificar_vllm.py --selfcheck
@@ -409,6 +409,20 @@ python scripts/clasificacion/evaluar_movilidad.py
 
 7. Solo si el gate pasa: corrida completa (celda 2). Correrla con **Save Version → Save & Run All (Commit)**: corre en la nube sin el navegador, hasta 12 h. Una sesión interactiva se corta si la compu se bloquea.
 8. **Reanudar después de un fallo:** cada commit arranca con `/kaggle/working` vacío. Con **Add Input → Your Work → Notebooks**, sumar como input este mismo notebook (su salida, incluso la de una versión fallida) y volver a hacer commit. La celda de configuración copia `resultados/v2-movilidad/` de ese input y cada celda saltea las notas que ya tienen checkpoint.
+
+### Segunda pasada de relevancia con Haiku
+
+[`etiquetado/segunda_pasada.py`](../etiquetado/segunda_pasada.py) arma lotes con las notas que Qwen marcó como relevantes y, después, une las respuestas de Haiku. Haiku solo puede bajar una nota a no relevante.
+
+```bash
+python etiquetado/segunda_pasada.py --selfcheck
+python etiquetado/segunda_pasada.py --armar data/resultados/v2-movilidad/movilidad_clasificado.parquet etiquetado/segunda-pasada/completa
+python etiquetado/segunda_pasada.py --unir  data/resultados/v2-movilidad/movilidad_clasificado.parquet etiquetado/segunda-pasada/completa
+```
+
+- **`--armar`:** escribe `<carpeta>/lotes/lote-NNN.json`, con hasta 125 notas por lote (`--lote`) y el cuerpo cortado a 2.000 caracteres. Los lotes quedan fuera de Git y se regeneran igual.
+- **Etiquetado:** un subagente Haiku de Claude Code por lote, con [`prompt-segunda-pasada.md`](../etiquetado/segunda-pasada/prompt-segunda-pasada.md). Cada uno escribe `<carpeta>/respuestas/lote-NNN.json` con `id` y `motivo`.
+- **`--unir`:** valida que cada respuesta tenga exactamente los id de su lote y motivos de la lista. Escribe `<clasificado>_revisado.parquet`, con `relevante` y `motivo` de Haiku donde revisó, y las columnas de Qwen guardadas en `relevante_qwen` y `motivo_qwen`, más `motivo_haiku`.
 
 ## Pendiente de revisar
 

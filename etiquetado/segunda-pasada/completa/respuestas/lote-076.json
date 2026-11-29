@@ -1,0 +1,504 @@
+{
+ "etiquetas": [
+  {
+   "id": "https://www.clarin.com/sociedad/vtv-puntos-grises-sistema-clave-seguridad-vial_0_rJ8KFFulz.html",
+   "motivo": "seguridad_vial"
+  },
+  {
+   "id": "https://www.clarin.com/sociedad/vuelven-funcionar-trenes-linea-roca_0_Nk3WD11--.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/sociedad/wheelie-ruta-grababa-subia-redes-sociales-suspendieron-licencia-2099_0_SCNrtFWJjC.html",
+   "motivo": "seguridad_vial"
+  },
+  {
+   "id": "https://www.clarin.com/solidaridad/solidaridad-ciclismo-bicicletas-curce-educacion-diabetes-rueda-popular-rocio-cortina_0_rk_gfVKwXx.html",
+   "motivo": "movilidad_de_pasada"
+  },
+  {
+   "id": "https://www.clarin.com/suplementos/renault-redefinio-diseno-modelos-electricos_0_S1elFNz0DQx.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/actualizaron-app-cargar-sube-celular-novedades-trae_0_LcxsVUI25.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/apps-cargar-tarjeta-sube-celular-usarlas-hacer-filas_0_ZbmEfSRoTP.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/automotriz-alemana-une-amazon-lanzar-primer-auto-electrico_0_xU4-Jrf7r.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/ces-2020-funciona-auto-electrico-sony-33-sensores-inteligencia-artificial_0_W6PLJMnb.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/crean-bateria-autos-electricos-carga-5-minutos_0_prVqZ8T-n.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/crean-casco-inteligente-ciclistas-detecta-caidas_0_dx80Lrlw9.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/fin-exclusividad-sube-cuidados-tener-cuenta-pagar-transporte-celular_0_eqrQlJDVyO.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/funcionan-nuevas-apps-permiten-saber-tiempo-real-pasara-proximo-colectivo_0_SD74IOQkH.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/paro-colectivos-amba-mejores-aplicaciones-viajar-transporte-publico_0_wQgVD5EMsc.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/patrulleros-futuro-cybertruck-conectado-nube-disenan-tesla-oracle_0_gwBzoSctLF.html",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/puede-explotar-bateria-computadora-telefono-celular_0_H1K6Nw6OQ.html",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/rapidos-nafta-salen-traen-nuevos-monopatines-bicicletas-electricas_0_hbRSOrN7HN.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/saber-nuevas-bicicletas-electricas_0_iCo60ru6M.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/sube-digital-lista-completa-celulares-samsung-motorola-puede-pagar-colectivo_0_sAH7wDx9AH.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/tunel-elon-musk-quiere-revolucionar-sistema-transporte-ciudades_0_AkyG8YWfN.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/uber-asocio-automotriz-hyundai-lanzar-flota-taxis-aereos_0_1UwzyaAs.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/tecnologia/virgin-hyperloop-viajes-tren-supersonico-pensado-elon-musk_0_K4aw2veLx.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/todoviajes/claves-planificar-viaje-bicicleta_0_S1wpaRoqG.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/todoviajes/crean-circuitos-disfrutar-atractivos-rosario-bicicleta_0_B1UEoo617.html",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.clarin.com/todoviajes/matatu-colorido-medio-transporte-kenia_0_r1QRptX3G.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/todoviajes/scooters-electricos-calles-paris_0_HkaBUYqZX.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/ultimo-momento/lineas-colectivos-paran-robo-chofer_0_HJC-HnF9DQl.html",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.clarin.com/ultimo-momento/manifestantes-bloquean-servicio-lineas-subte_0_BkMluxYPXg.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/urbano/bicicleta-ciclovias-stress-transito_0_Hkrg2nT_vQg.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/urbano/trenes-futuro_0_SJRmSi9vmg.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/6-trenes-turisticos-argentina-disfrutar-vacaciones-invierno_0_KjOuKBJhfx.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/aumentan-trenes-cuesta-viajar-mar-plata-cordoba-destinos-turisticos-mayo_0_OFpOPhF7Gg.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/bordo-milagro-chino-viaje-tren-mayor-migracion-humana-anual-mundo_0_mnKhmigAGW.html",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/canal-suez-rieles-nuevo-tren-alta-velocidad-egipto_0_3W46nt7lkC.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/museo-itinerante-rescata-historia-ferrocarril_0_4E55BsO4H.html",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/novedades/vuelven-funcionar-camarotes-trenes-larga-distancia_0_MUm7zwqkH.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/nueva-excursion-bariloche-tren-nocturno-estacion-perito-moreno_0_jDL0jnPDAm.html",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/nuevo-tren-turistico-mercedes-tomas-jofre_0_owEH4bNLnv.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/propuesta-reinventa-viajes-tren-europa_0_jIJAJwkBW.html",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/salen-venta-pasajes-tren-cordoba-rosario-verano-precios-horarios_0_b5bAwll5U.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/tren-dificil-mundo-busca-rehabilitar-ruta-nariz-diablo_0_kpwr0sSwzY.html",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/tren-mar-plata-sacar-pasajes-cuestan_0_Ay1Tlevkq.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/tren-patagonico-estrena-nueva-formacion-va-bariloche-grutas_0_HUVpKugwg.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/tren-patagonico-suma-tercera-excursion-nocturna-bariloche_0_sZDPT8e3TJ.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/tren-patagonico-vuelve-funcionar-recorrido-hace-horarios-cuestan-pasajes_0_5sugomjRHU.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/tren-recorre-europa-mostrar-fortalezas-obstaculos-red-ferroviaria_0_jqdhOT2it.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/tren-recorre-paisajes-mayores-alturas-planeta_0_MGuai9fz3L.html",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/tren-sierras-llega-valle-hermoso-cuesta-horarios_0_-bYkhZvUh.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/tren-universitario-plata-recorrido-paradas-tarifas_0_SjuHzGaVP9.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/trenes-mar-plata-sacar-pasajes-verano-cuestan_0_kCT2DmHKF.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/trenes-puede-viajar-argentina-cuestan-pasajes_0_dXIR-PZQ8.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/trenes-turisticos-auge-enero-transportaron-70-pasajeros-2020_0_B2jhhHG3QV.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/trochita-volvio-rodar-patagonia_0__ONCxpIPJ.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/unico-tren-alta-velocidad-sudamerica-historico-viajes-hacer-pais-vecino_0_x8s7Uyniuw.html",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/vacaciones-invierno-arranco-venta-pasajes-trenes-larga-distancia_0_66CFZmWtSk.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/vacaciones-verano-7-trenes-turisticos-argentina_0_ckGz75t5kQ.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/verano-tren-destinos-podra-llegar-vacaciones-costaran-pasajes_0_VS8pQPlDP.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/viaje-noroeste-cuesta-tren-solar-quebrada-salidas-descuento-dato-purmamarca_0_q6bNmUhG9E.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/vuelven-circular-trenes-larga-distancia-primeros-mar-plata_0_XrBUqq-ZB.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/viva/autos-futuro-llegaron_0_H1SDmPsPM.html",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.clarin.com/viva/bici-entra-mochila_0_By9E42WQb.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/viva/crean-bici-pliega-segundos-carga-mochila_0_rkPpWNmvQ.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/viva/cuarentena-gym-inventan-gadget-todas-bicis-puedan-fijas_0_TUtHWcaad.html",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.clarin.com/viva/luz-inteligente-andar-tranquilos-bicisenda_0_Sy2QJLuFM.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/viva/receta-alivio-transito-salto-cortes-calle_0_JUEhs7L1z.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/viva/solucion-ladrones-bicicletas_0_SJoysUuzf.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zona/subtes-trenes-mejor-imagen-merecen_0_rkL4nw03wQl.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/45-dias-demoras-habilitaron-nuevo-puente-vias-tren-sarmiento_0_iunuL5HTqF.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/60-paradas-colectivos-moreno-camaras-vigilancia_0_n0klWJJ.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/aglomeraciones-transporte-lineas-gba-monitorean-calidad-aire-arriba-colectivos_0_ciGivdafq.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/alivio-regreso-linea-148-varela-recupero-recorridos_0_Xi3LQBIhfj.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/amor-tren-buscan-reabrir-museo-ferroviario-haedo_0_UAnAFiraUw.html",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/anos-deterioro-reabren-renovada-mural-riquelme-estacion-don-torcuato_0_URMTlYZmk.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/anos-obras-paradas-reinauguraron-polvorines-luces-nuevos-accesos-mejoras-andenes_0_GCJcfKaLr.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/anos-reclamos-declararan-emergencia-fluvial-subsidiar-ponerles-sube-lanchas-colectivo-delta_0_bTn04Iye-.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/asientos-reclinables-usb-consumo-energia-velocidad-regreso-vagones-doble-piso-sarmiento_0_4Fwb9aPUht.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/aumentos-ir-trabajar-auto-conurbano-capital-cuesta-000-mes_0_Sknvdm5LM.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/auto-electrico-fabrica-moron-podra-circular-calles_0_w8ojZ1vBL.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/avanza-bicisenda-corredor-aerobico-san-miguel_0_KyKx2A2RPo.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/avanza-plan-entren-nordelta-lineas-colectivos_0_ryl9aSuKM.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/avanzan-obras-estacion-cabecera-urquiza-arman-andenes-provisorios_0_zXahEih6g6.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/bicicletas-dadas-vuelta-avenida-protesta-ciclistas-construyan-ciclovias_0_tcSbO62lVB.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/bicintacleta-argentino-invento-curioso-medio-transporte-gano-mercado-acusaba-hacer-copia_0_ikEnqBn32d.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/buscan-solucion-barrio-quedo-aislado-dejan-pasar-colectivos-calle-reasfaltada_0_FluzxEWApl.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/calles-clave-caseros-pasaran-mano-unica_0_8xCaDmdRx.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/cambian-paradas-colectivos-remodelan-estacion-transbordo-pasan-120000-personas-dia_0_ncoWK0Q3AY.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/cambian-sentido-circulacion-calles-importantes-caseros_0_apPl5icZ5O.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/cansado-tener-libros-estantes-creo-biblioteca-rodante-pide-lleva-bicicleta_0_9LV4Vwf6D5.html",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/cercan-13-kilometros-vias-belgrano-sur-matanza-haran-9-cruces-peatonales_0_Mg4nvIQFmC.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/cerraron-paso-nivel-belgrano-sur-mediados-marzo_0_tVQ4KMRAGN.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/cierran-boleterias-reducen-servicios-sarmiento-san-martin_0_06NpbW6MCk.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/colocan-camaras-seguridad-boton-antipanico-170-colectivos-almirante-brown-monitorean-com_0_b2j25IACY.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/comienzan-instalar-primeras-paradas-colectivo-inteligentes-febrero_0_tUoHAfSe7E.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/construyen-bicisenda-corredor-aerobico-muniz-bella-vista_0_JHemEKwDOi.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/controles-subir-rumbo-capital-confusion-arranque-andenes-provisorios-ituzaingo_0_M4giadhqD.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/coronavirus-argentina-contagio-tren-san-martin-aislaron-131-ferroviarios_0_s13z63EuD.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/coronavirus-argentina-ponen-80-micros-dia-descomprimir-tren-sarmiento_0_84UmtCTQN.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/coronavirus-conurbano-200-colectiveros-contagiados-zona-oeste_0__w4Jgp5Ab.html",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/coronavirus-matanza-dieron-positivo-16-choferes-empresa-colectivos-almafuerte_0_42MDaBYVf.html",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/coronavirus-merlo-clausuraron-terminal-lineas-colectivo-problemas-seguridad-higiene_0_xrrVNlJGp.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/coronavirus-pilar-buscan-colectiveros-exijan-permiso-circulacion-tapabocas-pasajeros_0_O3An3DLxa.html",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/coronavirus-varias-lineas-oeste-colectiveros-manejan-aislados-nylon_0_ooIEpA0XN.html",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/crece-robo-bicicletas-premium-zona-norte-buscan-frenar-casos_0_rpW5gdr89Q.html",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/crecen-casos-coronavirus-tren-mitre-preocupa-continuidad-servicio_0_5UtDg1vBi.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/crecen-robos-bicicletas-premium-calles-zona-norte-refuerzan-vigilancia-tuneles-accesos-clave_0_JXMf7nJD3q.html",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/credito-millonario-electrificar-lineas-trenes-postergadas-conurbano-belgrano-sur_0_d00y11nxsA.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/crisis-ferroviaria-dejo-funcionar-tren-conectaba-retiro-mendoza_0_4daGGz0bEv.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/crossfit-silla-ruedas-increible-historia-boxeador-accidento-dejo-caminar-siguio-alta-competencia_0_jQxRI1xxFx.html",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/demoras-tren-sarmiento-aislar-64-choferes_0_XahTCkhxR.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/despues-8-meses-vuelve-funcionar-tren-une-catan-20-junio_0_byjG4TaErU.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/despues-anos-6-enero-reabre-estacion-villa-adelina-belgrano-norte_0_-5jXf1Ost.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/despues-mes-tren-volvio-detenerse-renovada-estacion-florida-vicente-lopez_0_WCB_an_uE.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/elefante-blanco-construido-plata-narco-convirtio-centro-testeo-fin-estacion-tren_0_xhvNENiM70.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/empezaron-hacer-paseo-junto-antiguo-anden-san-miguel_0_i_ikVque.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/empezo-funcionar-colectivo-rapido-une-lanus-retiro_0_AJ9BeONKI.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/empresas-haran-cargo-recorridos-112-165-octubre-cambiaran-numero_0_jTIrYE1r.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/enfermera-suena-campeona-argentina-rural-bike_0_BJO1rB1Ff.html",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/escobar-empieza-funcionar-sistema-bicicletas-capital_0_m5Ej3adcM.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/escobar-sistema-publico-bicicletas-suma-34-terminales-funciona-diario-cobra_0_UolTiIRV.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/estacion-laferrere-monitoreara-900-camaras-seguridad-belgrano-sur_0_ijGVfopKSV.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/esteban-echeverria-celular-puede-saber-tardaran-pasar-colectivos-51-306-501_0_hdkFNG4g_.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/estudiantes-arman-auto-electrico-competir-desafio-ypf_0_DA9U4A5BiB.html",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/expoverdefest-llega-primera-feria-productos-sustentables-bicicleteada-yoga_0_h71pbHfh5.html",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/ezeiza/licitan-recorridos-112-165-lineas-sur-gba-funcionan-hace-meses_0_E5gbBy7DQ.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/zonales/fabrica-autos-electricos-castelar-lanza-modelo-grande-podria-servir-taxi_0_aHsJd8ACLE.html",
+   "motivo": "problema_o_solucion_concreta"
+  }
+ ]
+}

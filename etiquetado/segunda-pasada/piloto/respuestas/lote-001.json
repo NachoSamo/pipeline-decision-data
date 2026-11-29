@@ -1,0 +1,296 @@
+{
+ "etiquetas": [
+  {
+   "id": "https://mobilidadesampa.com.br/2026/07/alstom-inicio-operacao-linha-6-laranja-taubate-trens/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://mobilidadesampa.com.br/2026/08/bicicletas-eletricas-watts-zera-estoque-em-48-horas/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://mobilidadesampa.com.br/2026/08/jundiai-novos-horarios-linhas-704-528/",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://mobilidadesampa.com.br/2026/09/telemetria-em-onibus-identifica-excesso-de-velocidade/",
+   "motivo": "seguridad_vial"
+  },
+  {
+   "id": "https://mobilidadesampa.com.br/2026/10/transporte-publico-gratuito-para-as-eleicoes-sjc/",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://movilidadelectrica.com/coches-electricos-altos-precios-vehiculos-electricos-futuro-del-electrico-low-cost/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://movilidadelectrica.com/comienzan-obras-gigafactoria-stellantis-catl-figueruelas-que-producira-un-millon-de-baterias-al-ano/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://movilidadelectrica.com/invicta-electric-logistar-ls100-por-5995-euros/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://movilidadelectrica.com/musk-anuncia-un-coche-autonomo-sin-conductor-por-menos-de-30-000-euros/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://movilidadelectrica.com/red-recarga-coches-electricos-crece-en-espana/",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://movilidadelectrica.com/suiza-prueba-carga-inductiva-con-proyecto-inlade/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://recyclingportal.eu/archive/89984",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://thedriven.io/2025/04/17/ev-lobby-says-electric-car-owners-want-and-need-a-place-to-charge-at-work/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/galp-y-little-electric-energy-impulsan-la-recarga-ultrarrapida-portatil-en-el-porto-de-vigo.asp",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.cba24n.com.ar/cordoba-motor/renault-lanzara-tres-autos-electricos-en-2023-en-argentina_a632088256203d431dd13aa19",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.cba24n.com.ar/cordoba/sube--desde-ahora--el-pasaje-podra-abonarse-con-el-qr-de-la-aplicacion_a6839e16d86cf3eda5f95b89e",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/autos/sero-electric-patente-verde-vende-primer-auto-electrico-hecho-argentina_0_ZET8fWeO.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/ciudades/colectiveros-heroes-pandemia-transportan-esenciales-soportan-quejas_0_vIAUFNDoU.html",
+   "motivo": "movilidad_de_pasada"
+  },
+  {
+   "id": "https://www.clarin.com/ciudades/conflictos-subsidios-colectivos-amba-empresas-advierten-partir-domingo-1-septimbre-reduciran-servicios-nocturnos_0_MjAa3DH4Qj.html",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.clarin.com/ciudades/demoras-filas-interminables-podra-conducir-vtv-vencida-provincia_0_Cbk7VyUEU8.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/ciudades/ezeiza-aeroparque-primera-vez-linea-colectivos-conectara-ambas-terminales_0_73pv611jF0.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/ciudades/funcionarios-empresarios-promesas-incumplidas_0_BJnHQkD6P7e.html",
+   "motivo": "seguridad_vial"
+  },
+  {
+   "id": "https://www.clarin.com/ciudades/hoy-corren-trenes-nuevos-ramal-suarez-mitre-chinos-transporte_0_S1VQjB9P7l.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/ciudades/incidentes-estacion-constitucion-subte-demoras_0_B1wIkmXjw7g.html",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.clarin.com/ciudades/microcentro-entran-61-autos-ahora-grua-llevara-motos-mal-estacionadas_0_rkBPVKncx.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/ciudades/radiografia-peatones-dicen-respetan-percibe-irrespetuosos_0_fpdaAm1iT.html",
+   "motivo": "seguridad_vial"
+  },
+  {
+   "id": "https://www.clarin.com/ciudades/saldo-negativo-sube-quedo-desactualizado-vez-alcanza-viajes-colectivo_0_H1pWRDxL7.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/ciudades/tren-mitre-ramales-ferrocarril-van-funcionar-dias-obras-sabado-30-agosto_0_lZzIHtOlfg.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/ciudades/tren-recupera-pasajeros-sigue-lejos-mejor-momento_0_B1MWxE9P-.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/ciudades/trenes-exigidos-hoy-transportan-54-pasajeros-2015_0_BJUAn1lZX.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/ciudades/trenes-prometida-san-martin-termina_0_SkqAjBiPml.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/estados-unidos/buenas-noticias-california-newsom-destina-140-millones-dolares-proyectos-seguridad-vial_0_XMKJDqAWbx.html",
+   "motivo": "seguridad_vial"
+  },
+  {
+   "id": "https://www.clarin.com/estados-unidos/firmada-gavin-newsom-nueva-ley-autoriza-prestamo-emergencia-590-millones-dolares-bay-area-transit_0_Wv18rNmeZU.html",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.clarin.com/estados-unidos/funciona-nueva-ley-licencias-conducir-personas-mayores-70-anos_0_HMF0crt7HD.html",
+   "motivo": "seguridad_vial"
+  },
+  {
+   "id": "https://www.clarin.com/estados-unidos/nueva-ley-florida-licencias-conducir-firmada-desantis_0_6HpuLK6SUO.html",
+   "motivo": "seguridad_vial"
+  },
+  {
+   "id": "https://www.clarin.com/informacion-general/aumenta-subte-queda-boleto-septiembre-2025_0_YdkOBfDJlq.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/internacional/solo-japon-dejo-bicicleta-pinchada-parte-lugar-robarsela-arreglan_0_lalv135vm.html",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.clarin.com/internacional/tren-carga-largo-historia-76-kilometros-largo-compuesto-696-vagones_0_BuLyBFzPyr.html",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.clarin.com/new-york-times-international-weekly/orlando-revela-planes-primer-centro-coches-voladores-ee-uu-_0_T9gjEut9y.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/politica/colectivos-servicio-reducido-gobierno-kicillof-asegura-pagara-hoy-deuda-empresas-deberia-normalizarse-servicio_0_pIy9wNzImj.html",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.clarin.com/servicios/bicicletas-8000-mes-nuevos-planes-30-cuotas-interes_0_jXUjREN8EQ.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/servicios/moto-transporte-publico-cuenta-tenes-hacer-saber-conviene-cambio_0_SOcDdW6z4L.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/sociedad/empresa-TBA-sospechan-incidentes_0_rkJ_UgX6v7e.html",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.clarin.com/sociedad/fabricaron-bicicleta-sidecar-chico-pueda-pasear-primo-usa-silla-ruedas_0_Hk3LDRdQm.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/sociedad/meses-trabajos-ramales-tren-mitre-vuelven-llegar-estacion-retiro_0_LfM0NsrlVp.html",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.clarin.com/sociedad/prometen-diciembre-volvera-mar-plata_0_HyMwSqvlg.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/sociedad/suspenden-economico-mar-plata-vagones_0_r1zNp2iiPQg.html",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.clarin.com/sociedad/uta-amenaza-paro-transporte-tiempo-indeterminado-rosario-conflictos-provincias_0_xJX8ETLz5Z.html",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.clarin.com/viajes/tren-recorre-paisajes-mayores-alturas-planeta_0_MGuai9fz3L.html",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.ecodallecitta.it/a-milano-nuove-colonnine-a-basso-impatto-per-la-ricarica-dei-veicoli-elettrici-previsti-4-000-nuovi-punti-in-2-anni/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecodallecitta.it/expo-ferroviaria-2025-milano/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecodallecitta.it/prmt-regione-lombardia-legambiente/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.economyup.it/automotive/automotive-631-milioni-alla-ricerca-la-sfida-e-trasformare-gli-incentivi-in-nuova-capacita-industriale/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoportal.net/motor/aie-autos-electricos-ventas-2026/",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoportal.net/motor/cargar-coches-electricos-en-mexico-2/",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoportal.net/motor/electrico-cuesta-menos-gasolina/",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoportal.net/motor/este-motor-ultracompacto-avadi-destrozado/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoportal.net/motor/pnuma-vehiculos-electricos/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoportal.net/motor/taxis-aereos-electricos-texas/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/apostando-por-la-movilidad-sostenible",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/el-centro-de-vehiculos-electricos-ford-ya-es-una-realidad",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.hdmotori.it/dove-nasce-la-mobilita-del-futuro-dalla-cina-le-lezioni-che-leuropa-non-puo-ignorare/",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.hdmotori.it/mercedes-benz-vle-debutto-ufficiale-10-marzo-2026/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.hdmotori.it/renault-articoli-n588250-luca-del-meo-europa-flessibilita-auto-elettriche/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.hdmotori.it/yamaha-tricity-125-2025-nuovo-scooter-tre-novita/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.lanacion.com.ar/autos/tendencias/axion-energy-apuesta-a-digitalizar-el-abastecimiento-de-combustible-de-las-flotas-nid25082026/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.lanacion.com.ar/estados-unidos/en-estados-unidos-los-seis-autos-electricos-usados-que-los-expertos-recomiendan-comprar-antes-de-que-nid07092025/",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.lanacion.com.ar/sociedad/anuncio-ya-tiene-fecha-la-reconversion-obligatoria-de-los-colectivos-portenos-a-energia-limpia-nid24072025/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.lanacion.com.ar/sociedad/caos-de-transito-en-avenida-lugones-en-vivo-cortes-por-obras-kilometros-de-cola-e-importantes-nid14092026/",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.lanacion.com.ar/sociedad/mucho-mas-prolija-estos-son-los-cambios-en-la-estacion-palermo-del-subte-d-reabierta-hoy-despues-de-nid25032025/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.recoverweb.it/allison-transmission-lancia-allison-ventures-e-annuncia-il-primo-investimento-in-niron-magnetics/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.visionsustentable.com/2022/10/17/fundacion-grupo-volkswagen-avanza-con-la-creacion-del-bosque-volkswagen/",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://www.visionsustentable.com/2023/09/21/el-cambio-climatico-no-puede-detenerse-sin-descarbonizar-el-transporte-urbano/",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  }
+ ]
+}

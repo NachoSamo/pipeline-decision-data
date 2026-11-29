@@ -177,6 +177,14 @@ La v1 (Kaggle, 10/11) clasificó 12.714 notas de residuos en 7 h 14 min sobre 2�
 - **Qué se decidió:** los resultados de la clasificación van por versión. La v1 (piloto de Qwen 2.5 3B del 10/11) queda en [`data/resultados/v1-residuos/`](../../data/resultados/v1-residuos/) y su análisis en [`docs/v1-residuos/`](../v1-residuos/). Se conserva para comparar, no se borra.
 - **Cómo:** la versión vigente es `VERSION` en [`scripts/clasificacion/version.py`](../../scripts/clasificacion/version.py). Cada versión escribe en `data/resultados/<version>-<tema>/`, así que la v2 no pisa la v1.
 - **Qué no se versiona:** los Parquet limpios de `data/` (`residuos.parquet`, etc.) son la entrada compartida y quedan en su lugar.
+- **v2 de movilidad (29/11):** escribe directo en [`data/resultados/v2-movilidad/`](../../data/resultados/v2-movilidad/) y su análisis está en [`docs/v2-movilidad/`](../v2-movilidad/README.md). `VERSION` sigue en `"v1"` porque la usan los scripts de residuos, y cambiarla los mandaría a una carpeta `v2-residuos/` que no existe.
+
+### Clasificación v2 de movilidad, cierre (29/11/2026)
+
+- **Qué se decidió:** la v2 final es una cascada. Qwen2.5-7B en Kaggle marca la relevancia en las 23.203 notas, y Haiku revisa las 11.847 que Qwen marcó como relevantes: puede bajarlas, nunca subirlas. Tipo y categorías siguen siendo los de Qwen.
+- **Por qué:** Qwen solo no pasó el gate (precisión 0,40). En el piloto sobre las 146 relevantes del gate2, la revisión de Haiku subió la precisión a 0,89 y bajó el recall a 0,67, con kappa 0,71. Para agrupar problemas y soluciones se prefirió poco ruido a cobertura. Las cifras son optimistas, porque Haiku también armó la referencia.
+- **Cómo:** [`etiquetado/segunda_pasada.py`](../../etiquetado/segunda_pasada.py) arma 95 lotes y une las respuestas; 95 subagentes Haiku de Claude Code etiquetaron un lote cada uno con [`prompt-segunda-pasada.md`](../../etiquetado/segunda-pasada/prompt-segunda-pasada.md). Quedan 3.830 relevantes en `movilidad_clasificado_revisado.parquet`.
+- **Descartado:** un filtro con embeddings entrenado sobre la referencia (pocas etiquetas) y correr un modelo más grande en Kaggle (horas sin medir).
 
 ### Plan de scraping
 
@@ -278,7 +286,10 @@ Esto da unas 60 notas relevantes por año si se mira solo la URL. La muestra es 
   - Etapa 1 más liviana: el cuerpo se corta a 1.000 caracteres (la etapa 2 sigue en 2.000).
   - Etapa 2 coherente: si el tipo es `solucion`, se vacían las categorías de problema; si es `problema`, la solución y sus categorías. `max_tokens` sube a 600.
   - Estadísticas de vLLM activadas, para ver si el prefix caching funciona.
-- **Parte B:** el evaluador del gate ([`evaluar_movilidad.py`](../../scripts/clasificacion/evaluar_movilidad.py)) y el paquete para Kaggle están listos (26/11); falta subirlo y correrlo. Fijar la versión de vLLM que corra en T4 con AWQ y salida guiada; correr el gate contra la referencia (umbrales propuestos: recall de relevancia ≥ 0,85, precisión ≥ 0,70, 100 % de JSON válidos, corrida completa estimada ≤ 4 h); corrida completa; embeddings y análisis de vacíos.
+- **Segundo gate y corrida completa (27/11 al 28/11):** con los ajustes, el gate2 empeoró: precisión 0,40 y recall 0,92 (146 relevantes contra 63). La corrida completa marcó 11.847 de 23.203 (51 %) en 397,8 min, con 0 JSON inválidos en el gate y prefix caching de 85 a 87 %. Detalle en [`docs/v2-movilidad/`](../v2-movilidad/README.md).
+- **Segunda pasada con Haiku (28/11 al 29/11):** ver "Decisiones tomadas". Quedan 3.830 relevantes.
+- **Lanzamientos de producto, criterio dispar:** en la segunda pasada, algunos subagentes contaron los lanzamientos de autos como solución concreta y otros no. Lo resuelve la decisión del equipo sobre anuncios de producto.
+- **Parte C:** embeddings y análisis de vacíos, sobre `movilidad_clasificado_revisado.parquet`.
 
 ### Fuentes
 

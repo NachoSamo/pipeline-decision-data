@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--sibus-y-coniferal-absorben-lineas-del-transporte-urbano_a69a0d46121287746616c3e57",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--tamse-completo-su-flota-de-50-nuevos-colectivos-0km_a66b54dda93ddedd467046e64",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--trasladaron-un-tranvia-de-116-anos-a-los-talleres-de-tamse_a64f1fc0e555d8efed58e7499",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba-inaugura-nuevo-distribuidor-de-transito-en-circunvalacion-y-capdevila_a64825653248ac78e537daed3",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba-lanza-el-servicio-de-bicicletas-urbanas-de-alquiler_a64393c9b3237d87651055548",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba-prepara-la-noche-de-las-galerias-y-las-peatonales_a69d79220e7704c456139acb7",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba-sin-trolebuses-por-una-falla-electrica--como-se-cubren-los-recorridos_a698476de2128774661e05a0f",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba-suma-150-nuevos-omnibus-al-transporte-urbano--que-lineas-se-benefician_a6628d72da0a93cddb3635014",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba-tendra-un-nuevo-puente-peatonal-de-80-metros-sobre-el-rio-suquia_a64e37a06e9b7abf81803252e",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cortan-el-transito-en-costanera-por-obras-de-trenes-argentinos_a629915a5f0cd9e4a88500419",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/denuncian-una-ola-de-robos-en-un-paso-peatonal-del-este-de-cordoba_a621406783e2db618c41d52f0",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/desde-arriba--asi-se-ve-ya-casi-terminado-el-puente-peatonal-del-parque-las-heras_a654b93614e1d25e51b177c3b",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/desde-este-lunes-no-se-puede-circular-en-circunvalacion-y-rancagua_a6225e11687ccd173d3684c4e",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/el-concejo-deliberante-de-cordoba-discute-la-regulacion-de-uber-y-otras-apps-de-movilidad_a6865c5dfa2ab0274c5b6eb89",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/el-intendente-llaryora-presento-50-nuevas-unidades-de-tamse_a6217daf84583f3211ca870bc",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/el-tropezon--por-trabajos-de-aguas-cordobesas--continuaran-cerrados-accesos-a-circunvalacion_a6859c5f2a70a3fb70cd2e109",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/este-lunes-se-inauguro-la-ciclovia-en-altura-en-la-ciudad-de-cordoba-_a646bd5fd0276b6e07165093d",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/estudiantes-de-cordoba-construyen-un-auto-electrico-de-emision-cero_a6ae9d954a768f88a20d47335",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/estudiantes-del-instituto-tecnico-renault-desarrollaron-un-auto-electrico_a6ad67969d560f32786dce49d",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/finalizo-el-desvio-de-transito-en-circunvalacion-y-rancagua_a629e92845a1f14b12617e37a",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/finalizo-la-obra-de-duplicacion-de-calzada-de-la-colectora-interna-de-la-avenida-circunvalacion_a64529bb18567e340424b4524",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/flavia-ochoa--la-cordobesa-que-demanda-a-astrazeneca---perdi-la-movilidad--ahora-uso-andador--_a6644f0f7b6a8c609afd98453",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/fotos-desde-el-aire--la-flamante-ciclovia-en-altura-de-cordoba_a646c038b0276b6e07167390c",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/habilitan-parcialmente-el-intercambiador-de-circunvalacion-y-armada-argentina_a63af213c0f447c493c8dfb9e",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/habilitaron-el-transito-tras-el-descarrilamiento-de-un-tren-de-carga-en-alta-cordoba-_a6abce602ecaa1bc2847e9b87",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/habilitaron-este-jueves-una-nueva-obra-en-la-avenida-de-circunvalacion_a647859e8fe9094ac599041ba",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/inauguraron--el-nuevo-puente-peatonal--450-aniversario--en-el-parque-las-heras-elisa_a656331eac96443abf53ebb97",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/intendentes-reclaman-la-quita-de-subsidios-al-transporte-y-del-plan-remediar--van-a-diputados_a6aeafe7f910a3e2b497be006",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/la-bicicleta--una-opcion-sustentable-y-economica-para-la-ciudad_a69e237659710493f665895a6",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/la-firma-daymak-invertiria-en-cordoba-para-producir-un-vehiculo-electrico-de-alta-gama_a620c2cc6faee4a71a0cd0a52",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/la-llegada-del-papa-leon-a-cordoba--juan-pablo-quinteros-pedira-que-la-policia-tome-el-control-del-transito_a6ac62fb527b739c9127f4845",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/la-municipalidad-de-cordoba-presento-50-nuevos-colectivos-de-la-flota-tamse_a6361796beac39b62eb52389a",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/la-municipalidad-instalo-un-puente-peatonal-hacia-la-isla-zipoli_a6258867c097e610e715dce86",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/la-municipalidad-presento-el-proyecto-de-ciclovia-elevada_a62323b41fa59ef7abeca83f9",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/la-uta-mantiene-las-asambleas-de-sibus-en-cordoba--las-lineas-afectadas_a68ed13007d36a79e9c711131",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/la-venta-de-autos-electricos-se-multiplico-por-siete-en-cordoba_a6a6a61999ea7e6116e729135",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/laguna-larga-cambia-multas-por-cascos-en-una-apuesta-inedita-por-mejorar-la-seguridad-vial_a6969065c21287746614a1b04",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/levantaron-el-paro-nacional-de-trenes-argentinos_a6242e8bec10818628c994c68",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/luis-juez-presento-una-denuncia-contra-passerini-por-el-alquiler-de-colectivos-de-tamse_a69bd8d59d2b756bfac683810",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/manzur-anuncio-la-puesta-en-marcha-del-tren-metropolitano-que-llegara-hasta-carlos-paz_a61853970683569297793af71",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/monopatines-electricos---sera-obligatorio-el-uso-de-casco-y-tener-seguro-_a6238760a2021678ec91f4560",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/monopatines-electricos--aprobaron-una-ordenanza-para-regular-su-uso-en-la-capital_a639c7578d4f1620b1e262c68",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/obras-de-altonivel-en-cordoba--desvios-de-transito-en-circunvalacion-y-ruta-36_a6985c4d92128774661ece731",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/pasajes-gratuitos-para-unir-nueva-cordoba-con-la-terminal-de-omnibus_a6474676f44fbad02ec43b217",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/piden-una-audiencia-con-el-intendente-llaryora-por-el-crimen-vial-de-circunvalacion_a6265dd18a1932354d8e71180",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/preocupacion-entre-los-trabajadores-de-tamse--traspaso-de-lineas-y-subasta-de-unidades_a697b525321287746614fd30b",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/rio-cuarto-se-prepara-para-completar-el-anillo-de-la-circunvalacion_a6797e758fca7f9f197f42a33",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/se--cayo--con-su-camioneta-en-un-super-bache-en-la-circunvalacion-de-cordoba_a61e6d006140fbe4e0e521a7c",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/se-encadeno-y-reclamo-por-seguridad-vial-para-barrio-carcano_a62b65fdd8dc92d4bd3e5ad18",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/se-normaliza-el-transporte-interurbano-en-cordoba-tras-el-llamado-a-negociacion-de-la-provincia_a6ac4b984cc189232beee2dc1",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/seguridad-vial--requisitos-para-viajar-y-disfrutar-de-semana-santa_a625772719cdad13e7f4d86c7",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/seguros-para-monopatines-electricos--seran-obligatorios-a-partir-del-2023_a63a5bb4b5e63c2e79c9a1767",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/seis-de-cada-diez-cordobeses-en-contra-de-la-regulacion-de-las-aplicaciones-de-viajes_a6874f75e62f6815644d57e48",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/sera-obligatorio-hacer-un-curso-de-seguridad-vial-para-sacar-la-licencia-de-conducir-profesional-_a66fadce771717dfc0a7e1600",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/sube--desde-ahora--el-pasaje-podra-abonarse-con-el-qr-de-la-aplicacion_a6839e16d86cf3eda5f95b89e",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/tamse-desvio-recorridos-y-suspendio-servicios-por-protestas-en-el-centro-de-cordoba_a61978be3188d860c2bedbbfa",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/tamse-incorporara-50-colectivos-nuevos--ya-son-210-nuevas-unidades-en-el-ultimo-ano_a62cc5659a929ec2562f89aa6",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/tamse-incorporo-nuevas-unidades-en-tres-lineas--que-pasara-con-el-valor-del-boleto_a66a3607cc222aaff3abd4ef6",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/tamse-suspendio-el-servicio-de-trolebuses-y-es-cubierto-por-colectivos_a67dab9bb6339707f3d323926",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/trabajan-en-el-distribuidor-de-transito-de-circunvalacion-y-av--capdevila_a630d37153c3700fcf7189555",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/transporte--las-lineas-30-y-34-pasan-a-formar-parte-de-la-empresa-sibus_a68630bc18d20d6a19f70005e",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/transporte-en-cordoba--coniferal-suma-dos-lineas-y-completa-el-corredor-4_a668519dd2ede5cc6d2c7060b",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/transporte-en-cordoba--criticas-de-usuarios-a-tamse-en-medio-de-la-emergencia_a69afe6f82128774661c293a1",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/transporte-en-cordoba--hay-principio-de-acuerdo--pero-choferes-mantienen-el-estado-de-alerta_a6aad31c4c3517ac36a907f80",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/transporte-interurbano--se-normalizo-el-servicio--pero-aoita-no-descarta-un-paro_a6ac3e10b9d604b25c6912e34",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/transporte-interurbano-en-cordoba--aoita-cerro-un-acuerdo-parcial-y-levanto-el-estado-de-alerta_a6a998a3fa9eb183630aea7a3",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/transporte-interurbano-en-cordoba--fetap-advierte-por-un-deficit-de--5-000-millones_a6ac504d9cc189232bef3adc5",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/transporte-urbano-en-cordoba--choferes-de-uta-se-mantienen-en-estado-de-alerta_a6aa2954092602475a780c872",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/transporte-urbano-en-cordoba--coniferal-ya-esta-a-cargo-de-la-linea-45_a663b4e3441c84da7edf4261e",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/transporte-urbano-en-cordoba--la-empresa-sibus-se-incorpora-desde-este-lunes_a67f2899f945888baba79c7a5",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/transporte-y-basura--juan-negri-cruzo-al-municipio-por-prorrogar-contratos_a6aa03c78a3089b964732d86c",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/traslado-de-familias-por-obras-en-circunvalacion---como-es-empezar-de-cero-_a6841e44860c91002e5e35743",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/un-conductor-alcoholizado-desparramo-un-camion-de-golosinas-en-la-circunvalacion-de-cordoba_a67b0fbc70092d6005762e88b",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/vandalismo--la-municipalidad-de-cordoba-desvia-el-recorrido-de-dos-lineas-de-tamse_a674591e4f1abd3a2e022da5c",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/vecinos-de-villa-allende-reclaman-seguridad-vial-en-la-avenida-luchesse_a6a8e250e77a4a2e8b36fdc43",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/vehiculos-electricos--una-tendencia-que-evoluciona-en-cordoba_a69dfc8af74a0f1aaa7122cf2",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/veinte-colectivos-a-gnc-de-tamse-comienzan-a-circular-en-cordoba_a674e2f635da0cbcf727dfe68",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/internacionales/aluvion-arrastra-autos--arboles-y-colectivos-en-chile--declaran-zona-de-catastrofe_a6ac82c6a49eb81869c6a8268",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/internacionales/canada-anuncia-que-a-partir-de-2035-solo-se-venderan-vehiculos-electricos_a6580f09d87a9f44e1da504a9",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/internacionales/en-2021-la-venta-de-autos-electricos-crecio-121--en-todo-el-mundo_a62545e5e394ba6cf164c51e7",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/internacionales/francia-denuncio-un-ataque-coordinado-en-su-red-de-trenes_a66a39c58c222aaff3abed3b1",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/internacionales/paris--triunfo-una-consulta-para-peatonalizar-y--vegetalizar--500-calles-mas_a67e2d96c724fecfaaf8b64ca",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/internacionales/sube-la-nafta-y-sube-la-busqueda-de-vehiculos-electricos--pero-no-hay-donde-cargarlos_a6256b7e69cdad13e7f46fa5d",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/medios/102-3-fm/nadie-sale-vivo-de-aqui/auto-electrico---sera-un-producto-100--fabricado-en-cordoba--_a621036748c9b720f8809794e",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/medios/canal-10/redaccion-abierta/horacio-botta-bernaus---las-ciudades-deben-jerarquizar-al-peaton-y-al-ciclista-_a62e340455ce9314b128f3cb4",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/medios/radio-universidad/la-perra-vida/alberto-allasia---hay-un-rapido-avance-de-la-tecnologia-hacia-la-electromovilidad-_a6183389deb123f4ac0693c88",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/-todo-a-pedal---tres-argentinos-viajan-al-mundial-de-qatar-en-bicicleta-_a62fe6b0df46d5936401a1e0d",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/asi-sera-el-puente-peatonal-del-parque-las-heras_a6437f076e3ac642b8870d101",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/declaran-de-utilidad-publica-terrenos-para-el-segundo-anillo-de-circunvalacion_a6310ba12debb8440af798aa2",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/demoras-en-el-transito-por-trabajos-en-circunvalacion-en-la-zona-noroeste_a64075b40d6ae2e1caea770c7",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/el-acceso-al-parque-del-kempes-por-circunvalacion-sera-mano-unica-por-10-dias_a640df28c90925ccb8f44dd9c",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/inseguridad-vial--polemica-liberacion-de-camiones-bitrenes-pese-al-mal-estado-de-las-rutas_a68a5c922e8eccdd1d063aeb6",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/la-ciudad-de-cordoba-tendra-sistema-publico-de-bicicletas_a62dea092eb5bb98c3911d24d",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/la-unc-continua-colaborando-con-la-fabricacion-de-durmientes-sinteticos-para-ferrocarriles-_a6467d5d270119197b070d15f",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/las-recomendaciones-de-la-caminera-para-los-festejos-en-circunvalacion-_a6331eec2eea33caec12e1fd4",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/mas-de-5-500-cordobeses-ya-utilizaron-el-servicio-de-bicicletas-publicas_a6463aea80f5cce2f64df4b6f",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/presentan-el-nodo-para-el-estudio-y-desarrollo-de-la-movilidad-sostenible-de-cordoba_a646e3a70b0cb6b5880d72800",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/se-presentan-las-segundas-jornadas-de-movilidad-electrica-y-sostenible_a62a9da11e7271c56123943b5",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/seguridad-vial--donde-y-como-denunciar-a-los-violentos-al-volante_a63d8054af468fe88ec5273bd",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/semana-santa--viajaron-el-doble-de-pasajeros-en-trenes-de-larga-distancia-que-en-2019_a6432c9b76ce9c7489b09f74c",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/transporte-urbano--tamse-toma-el-control-de-cinco-lineas-de-colectivo_a639b132ae3050c47a319cc3b",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/tren-por-la-circunvalacion--el-proyecto-para-rodear-la-ciudad-_a62a35e0683a0a177b2dd048d",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/tres-amigos-de-laboulaye-viajan-al-mundial-de-qatar-en-bicicleta_a6294d9978d96109d28db523e",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/sociedad/video--la-terminal-de-omnibus-de-cordoba-a-poco-de-ser-inaugurada-en-los-anos--70_a6269acba110fdce3a9cd46e4",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/t-bike--las-bicicletas-electricas-de-toyota_a62f51fc1e2ce14ed492727f5",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/tecnologia/una-empresa-canadiense-fabricara-en-argentina-vehiculos-electricos-de-alta-gama-de-tres-ruedas_a620bb4bbfaee4a71a0ccf521",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/turismo/arranco-la-venta-de-pasajes-de-trenes-de-larga-distancia--precios-y-descuentos_a66cf1d3f7df86e30a7809a43",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/universidad/en-bici-a-la-facu--la-unc-entregara-200-bicicletas-a-estudiantes_a6452639b8567e340424821d9",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.circularonline.co.uk/news/altilium-awarded-18-5m-to-build-electric-vehicle-battery-recycling-facility/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.circularonline.co.uk/news/altilium-secures-us5m-investment-for-ev-battery-recycling-plant/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.circularonline.co.uk/news/construction-begins-on-uks-firstat-scale-ev-battery-recycling-and-refining-plant/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.circularonline.co.uk/news/nissan-partners-with-ecobat-to-repurpose-electric-vehicle-batteries/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.circularonline.co.uk/news/tfl-permits-lunaz-to-operate-its-upcycled-electric-vehicles-in-london/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.circularonline.co.uk/news/uk-consortium-secures-8-1-million-to-scale-ev-battery-recycling/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.clarin.com/a-fondo/peatones-versus-automovilistas_0_H1MFAttDXe.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/a-fondo/video-f1-seguridad-vial_0_Hk9rExKPQl.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/america-del-sur/sistema-publico-bicicletas-latinoamerica_0_HyHDNKPXg.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/arq/arquitectura/complejo-llegar-bici-puerta-departamento_0_EPCLjWW2S.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/arq/arquitectura/cordobeses-crearon-bicicleta-recicla-plasticos-pedalea_0_IfrPXU5D-.html",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.clarin.com/arq/arquitectura/covid-develo-crisis-movilidad_0_EUdjSqqXV.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/arq/ciudad-uber-futuro-posible_0_By2TJpO0M.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/arq/dia-mundial-auto-peatones-ciclistas-ganan-prioridad_0_KgJVci-3f.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/arq/diseno/bici-futuro-veloz-liviana-cadenas_0_SJbog8U4X.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/arq/diseno/bici-plegable-fibra-carbono-busca-inversores_0_rkRdyghmf.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/arq/diseno/sorpresa-vagones-subte-taipei_0_H1bDd4pH-.html",
+      "motivo": "nota_de_color"
+    }
+  ]
+}

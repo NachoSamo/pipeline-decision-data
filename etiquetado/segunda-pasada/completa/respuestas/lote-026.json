@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "ZCLONCQDIND7ZITC5BLN3SZ2BA",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZDDTTBUAUFDLTOYMIYSEOLIHZY",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZDWYXJXFU5COHMQ5X7BLRYUGGQ",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZENTIR4LYVXPXIT7SMZRZWLTDQ",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZEOZ7VNPFZBUHC6XW7LAPMYDHU",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZF3UDFRX4RFAFIWFO5HUFPEWTU",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZFMGZDK3NZHTTEV623OPITO3CQ",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "ZFQUML4SPVJF44YNFRQCE2PV6Y",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZG4OKABVMBA5ZG77ZG542QF5D4",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "ZGHCAE2EFRDEBJBNFRKXCYPWFE",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "ZGJ7ZTGGEFBT7OUVRJIENP4CR4",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "ZGQZ4CK6GBHKDKAC7K7P45H6SM",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "ZGWVBAWS2NC55KZ65WWVEACM6U",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZHCDA6RBRNGPBIDJ3W2JM6Q7QA",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZHH56EFWLVGK3OSYP23NDOUW7E",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZHIBDYPPMZGYLCH36G7BOVCRY4",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZHXBNCU4MNG3JCODSJI7PEZLRI",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "ZI7YS6Y2H5GVDIA3ESPBCCS77I",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZIKQHUMHXBHZFJJOOQ4MK5HV74",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZIPFEXXAFNFZDIYXD22YKV7O6E",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZIXJNIHTWVGYRPAVM6HY6DTTDU",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZIZILBNVIVCYZGF5OZMZFXKFSM",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZJBY7H7WNFJGUKTRY6RDAT5YV4",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "ZJPJSP5SZG6AEWF5UDVKFWFYKE",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZJVEW4GYB6XWFMABBZXOZUUAI4",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZKWPF7BTW3WVM7G3PLYIRMLYXU",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "ZL6DPCULKJDVLFHK2232WKYD4Q",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZLSV7773X5HL3EPKVD5REVSMKE",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZMAABXPQIBBB7BA5BYKQIKWTHE",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZMHRYD4K4PYU25ZHGVLDFXIXEY",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "ZMLM4ED65VZ75G24EMG2TCUYBU",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "ZNIUPY4WC5FG5NSNOM7YC44EEU",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZO24BHWGZVET7ERH7ATZYENEAM",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "ZO2KSY2JBJG4VPPEDFJ234SH7E",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZO4NFHGWBFBMRID4AVXESUAP2Q",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "ZO5WO7A6NXBQKRQ6XP4JYA6GAQ",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "ZOOUCEPZENDX3CHJKY234FAL4E",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "ZPCEAPINQPLLZEYWNF2K5UDW2Y",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "ZPDYTOFUJFE4PMVFFHHXVS4Z24",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZPDYWSEAPFDNDJYSZGDM5N7NDQ",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "ZPEDFNFOTVCNFM6R4FE5EUZ3QU",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "ZPHAHKV22FDJTCMZKLBQRIDIB4",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "ZPWL42FS2BHTZIZ2BKY5RO7OAQ",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "ZQG5UM3AV5DALPLBXJY5CVTWDE",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZQNHWRNHGFHSDDC3KNZRNKZMPU",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "ZRFRZKWT2OCUOUO4UBUHGSFEPA",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZRGAGQSEIVH5HDXO4XB6BTXHRM",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZSBOBODPTZEBPAHUZR5DZYKCKQ",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZSN5SIB5GCXFUS3EN2PVTOAB64",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "ZT6ADUE5EJBKJOG2AW5Q3QZNT4",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "ZT6RUYIGSBBQPOTGRG5TDEZRJU",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "ZTAKSXFOHNGX7G2SRSLSKRNRYA",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "ZTEN6DIEVBCUVPHF3D4QN4LXTE",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZU22HBHSS5AVDAX75PAYEKL2YI",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZUEMORT6XFHUBMQSVUT2TK2YIA",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZUOJ2LMG7REOPJHFVQ5PWWJBJU",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZV7WAFRSGJAY5MT6EODMSO2XTE",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZVCT6MWFGBDT5I7WHH2GIXGX5Y",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "ZVU42XQJEJCM5OLFJXKWPA5XFM",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "ZW25N5UDT3GYI7UCRKFAPGLUKU",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "ZW365R7GJJDIZN3Q4CHWV47XYQ",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "ZWBIROJ4CNFFVBL6COGUSO34ZM",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZWGQOBGWJNGEHIRVQL5EWY6E4Q",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZWOSHJ4EFBAI7B3NLZWD2GKHK4",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZWRWIZ2WTNE3VI3KRVM2GIS5KM",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZWSBIA2YNVGTPNJ5ZXO5XBVW6E",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZXA2GYKQKBHLBIXOMMQ6TBAHWA",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "ZXFSSNOETNHKXIF2BLMXMWO6BA",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZXIGW2IADJEBPB6CZ5FWBVK4Y4",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "ZXR3U5GMX5ECZIL7WEQRJWUTTY",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "ZYWZFG3AZ7LFE7W6YCYM7G454E",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZYXOB7F6CNCY3CTJLLKWRXFXCY",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZZM56FND5JDS5H4U4OHFF2PKJY",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ZZPBJMQL55FNRJGIJSDLQKGJXY",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ZZXMMMEJ2VD35HONGUIGC5PDJE",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://320grad.de/2024/01/23/elektromobilitaet-welche-vorteile-lfp-batterien-haben/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://320grad.de/2024/01/25/wie-circunomics-mit-alten-elektroauto-akkus-geld-verdient/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://320grad.de/2024/03/12/xiaomi-bringt-erstes-e-auto-auf-den-markt/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://320grad.de/2024/03/13/hey-citybot-fahre-die-rampe-aus/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://320grad.de/2024/04/04/neuzulassungen-von-elektroautos-brechen-ein-2/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://320grad.de/2024/05/07/fehlende-elektroautos-jetzt-stehen-die-ladestationen-leer/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://320grad.de/2024/05/29/vw-kuendigt-20-000-euro-elektroauto-fuer-2027-an/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://320grad.de/2024/06/04/batteriefabrik-in-kaiserslautern-steht-auf-dem-pruefstand/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://320grad.de/2024/07/15/vw-will-feststoffzelle-fuer-elektroautos-in-serie-bringen/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://320grad.de/2024/09/04/bund-plant-steuerliche-anreize-fuer-elektroautos-als-dienstwagen/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://320grad.de/2024/10/07/elektoauto-als-stromspeicher-wann-kommt-das-bidirektionale-laden/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://320grad.de/2024/11/07/elektroautos-als-stromspeicher-studie-sieht-hohes-sparpotenzial/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://320grad.de/2024/12/03/eu-kommission-stellt-46-milliarden-fuer-gruene-technologien-bereit/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://320grad.de/2024/12/09/stellantis-startet-mit-lithium-schwefel-batterien-fuer-elektroautos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://320grad.de/2025/01/13/kraftstoff-aus-abfall-bvg-testet-pflanzliches-oel-fuer-busse/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://320grad.de/2025/01/21/absatz-von-elektroautos-muesste-um-75-prozent-steigen/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://320grad.de/2025/02/05/ausgediente-elektro-lkw-batterien-werden-zu-ladestationen/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://320grad.de/2025/04/14/methanol-statt-benzin-china-setzt-auf-saubere-mobilitaet/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://320grad.de/2025/07/16/stellantis-glaubt-nicht-mehr-an-die-brennstoffzelle/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://320grad.de/2025/08/22/wasserstoffzug-in-brandenburg-es-funktioniert/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://320grad.de/2025/09/08/was-das-auto-als-stromlieferant-leisten-kann/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://320grad.de/2025/09/22/alte-autoakkus-fuer-neuen-hybridbatteriespeicher/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://320grad.de/2025/10/09/krisentreffen-was-der-autogipfel-im-kanzleramt-gebracht-hat/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://320grad.de/2025/10/21/wie-die-batterieproduktion-billiger-und-nachhaltiger-werden-soll/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://320grad.de/2025/11/17/gruenes-aluminium-macht-elektroautos-kaum-teurer/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://320grad.de/2025/12/01/fast-zwei-millionen-elektroautos-auf-der-strasse/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://320grad.de/2026/01/19/neue-elektroauto-foerderung-wer-jetzt-wie-viel-geld-bekommt/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://320grad.de/2026/04/27/sechs-von-zehn-e-autos-fahren-in-china/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/ace-green-recycling-and-spiro-partner-to-advance-sustainable-battery-recycling-in-africa/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/africa-go-green-fund-doubles-spiro-financing-to-36-million-as-east-africas-electric-mobility-market-scales/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/africas-electric-mobility-opportunity-will-be-built-beyond-the-vehicle/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/ampersand-energy-launches-first-franchise-battery-swap-station-in-rwanda-with-power-charge-ltd/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/ampersand-opens-africas-first-battery-swap-network-to-third-party-electric-motorcycle-makers/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/ampersand-rebrands-flagship-e-motorcycle-to-alpha-as-it-doubles-down-on-ev-leadership-in-africa/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/angolas-ondjila-green-project-puts-electric-mobility-at-the-centre-of-transport-and-energy-reform/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/angolas-opaia-motors-showcases-local-electric-vehicle-capacity-during-papal-visit-to-muxima/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/arc-ride-raises-33-3-million-to-scale-battery-swapping-and-electric-motorcycles-across-africa/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/blu-ev-surpasses-2-million-battery-swaps-as-egypts-electric-motorcycle-market-scales/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/can-electric-mobility-in-africa-truly-take-off/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/dar-es-salaam-brt-phase-ii-opens-new-chapter-for-sustainable-urban-mobility-and-economic-growth-in-tanzania/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/is-the-future-of-transportation-all-electric/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/kcb-foundation-and-cfao-mobility-kenya-launch-youth-training-programme-to-build-kenyas-electric-mobility-workforce/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/kenya-rolls-out-national-electric-mobility-policy-to-drive-low-carbon-transport-and-cut-5bn-fuel-import-bill/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/kenyas-electric-mobility-financing-expands-as-ncba-and-basigo-target-1000-electric-vehicles/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/kenyas-electric-mobility-policy-what-it-means-for-ev-investment-charging-infrastructure-and-clean-transport/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/opaia-motors-backs-e1-luanda-gp-as-angola-positions-electric-mobility-at-the-centre-of-its-industrial-ambitions/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/rwandas-electric-vehicle-pushes-gains-pace-as-lower-costs-drive-e-mobility-adoption/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/spiro-and-esp-launch-rwanda-pilot-to-support-5000-women-entrepreneurs-in-africas-electric-mobility-sector/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/spiro-launches-first-100-electric-motorcycles-in-ghana-as-africas-e-mobility-market-expands/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://africasustainabilitymatters.com/spiro-secures-100-million-to-drive-africas-electric-two-wheel-transition-and-sustainable-transport-future/",
+      "motivo": "problema_o_solucion_concreta"
+    }
+  ]
+}

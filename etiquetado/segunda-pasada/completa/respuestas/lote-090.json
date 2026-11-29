@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/primeros-pagos-a-agentes-de-seguridad-abren-la-puerta-a-descongestion-de-aeropuertos-en-eeuu-nid30032026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/puas-barreras-y-vigilancia-la-nueva-ofensiva-de-nueva-york-contra-los-colados-en-el-subte-nid03122025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/que-es-mas-barato-para-viajar-de-nueva-jersey-a-manhattan-trenes-path-vs-ferry-ny-waterway-en-mayo-nid17052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/supero-a-tesla-la-marca-de-autos-electricos-con-mas-ventas-en-el-mundo-nid09012026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/tecnologia-confirmada-tu-camioneta-puede-darle-luz-a-tu-casa-durante-un-apagon-nid24072026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/tesla-lanza-su-cybercab-un-robotaxi-sin-volante-ni-pedales-nid03092026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/tesla-pierde-el-titulo-de-mayor-fabricante-de-vehiculos-electricos-del-mundo-que-paso-y-quien-lo-nid02012026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/tesla-retira-376000-vehiculos-electricos-del-mercado-por-una-grave-falla-y-las-acciones-cayeron-un-3-nid21022025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/texas/caminar-de-rio-grande-a-mexico-sera-facil-asi-es-el-nuevo-puente-peatonal-millonario-que-conectara-a-nid31082025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/texas/estas-son-las-infracciones-de-transito-en-zonas-escolares-de-houston-que-generan-mas-multas-nid14112024/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/texas/la-norma-definitiva-que-se-aplicara-en-texas-para-el-transporte-publico-durante-el-mundial-2026-nid09042026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/texas/mundial-2026-en-dallas-cinco-beneficios-para-fans-del-fan-festival-gratis-al-transporte-especial-nid07062026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/texas/no-solo-autos-la-cbp-advierte-sobre-operativos-en-trenes-que-cruzan-la-frontera-de-eeuu-nid13062025/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/texas/precio-vs-autonomia-cuanto-cuesta-cargar-un-auto-electrico-en-texas-y-la-diferencia-con-uno-a-nid02042026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/texas/reves-para-elon-musk-los-robotaxis-de-tesla-violan-leyes-de-transito-de-texas-y-estan-bajo-nid29062025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/transito-aereo-de-ee-uu-cerca-de-la-normalidad-tras-reapertura-del-gobierno-nid14112025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/transito-aereo-en-eeuu-podria-reducirse-al-minimo-por-cierre-gubernamental-dice-secretario-nid09112025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/transito-aereo-en-eeuu-podria-reducirse-al-minimo-por-cierre-gubernamental-nid09112025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/trenes-de-san-francisco-sufren-una-interrupcion-del-servicio-nid09052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/uber-planea-comprar-hasta-50000-robotaxis-de-rivian-nid19032026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/utah/la-ley-de-utah-para-bicicletas-y-motos-electricas-que-rige-a-partir-de-mayo-2026-multas-de-hasta-nid03042026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/valla-y-techo-de-puente-peatonal-en-anchorage-se-desploman-debido-a-fuertes-vientos-nid13012025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/verguenza-hinchas-indignados-por-aumento-del-precio-del-transporte-durante-el-mundial-nid16042026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/walmart-entrega-un-beneficio-adicional-para-sus-clientes-con-autos-electricos-en-estados-unidos-nid25012026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/feriados/como-funcionan-los-trenes-subtes-y-colectivos-el-feriado-del-lunes-16-de-junio-nid12062025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/lifestyle/dejo-atras-el-bullying-abrazo-la-resiliencia-y-hoy-transforma-colectivos-en-casas-sobre-ruedas-junto-nid03122025/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/lifestyle/desde-el-colectivo-vio-como-tres-hombres-revoleaban-un-cachorro-y-se-bajo-para-ayudar-lo-ataje-en-el-nid11062026/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/lifestyle/en-las-redes/con-latas-de-atun-y-una-carpa-agarro-su-bicicleta-y-pedaleo-cuatro-dias-desde-retiro-hasta-mar-del-nid15012026/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/lifestyle/en-las-redes/cual-es-la-localidad-de-la-argentina-que-tiene-una-parada-de-colectivo-con-aire-acondicionado-nid04012026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/lifestyle/en-las-redes/no-es-decoracion-para-que-sirven-los-puntos-negros-en-las-ventanas-de-los-colectivos-nid04112025/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/lifestyle/en-las-redes/que-indica-esta-senal-de-transito-con-una-franja-negra-horizontal-y-por-que-es-tan-relevante-nid02032026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/lifestyle/en-las-redes/una-ferrari-sufrio-la-multa-de-transito-mas-cara-de-la-historia-en-suiza-nid10012026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/lifestyle/por-que-no-se-construyeron-las-lineas-de-subte-que-podrian-haber-cambiado-buenos-aires-nid14012025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/a-que-hora-comienza-el-paro-de-subtes-de-este-viernes-11-de-abril-nid10042025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/el-gobierno-actualizo-las-reglas-para-los-transportes-de-carga-nid11082026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/el-gobierno-elimino-un-tramite-absurdo-para-el-transporte-de-cargas-nid19122024/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/habra-paro-de-subte-manana-esto-es-lo-que-se-sabe-nid10042025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/jorge-macri-anticipo-cambios-con-las-ciclovias-y-en-las-peatonales-florida-y-lavalle-nid10112024/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/jorge-macri-le-respondio-a-patricia-bullrich-por-sus-cuestionamientos-al-estado-del-subte-en-la-nid13052026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/jorge-macri-respaldo-la-detencion-de-los-metrodelegados-en-medio-de-una-protesta-del-subte-nid20102026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/la-uta-confirmo-un-paro-de-colectivos-para-este-viernes-tras-no-llegar-a-un-acuerdo-salarial-nid26032025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/legislatura-portena-la-oposicion-desafia-a-jorge-macri-y-busca-eliminar-el-costo-del-subte-para-nid17072025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/los-maquinistas-anunciaron-un-plan-de-lucha-paro-general-de-trenes-este-jueves-nid02022026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/paro-de-colectivos-el-gobierno-dicto-la-conciliacion-obligatoria-nid27032025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/paro-de-colectivos-la-uta-anuncio-una-medida-nacional-para-este-viernes-14-de-agosto-nid13082026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/paro-de-la-cgt-sin-la-uta-los-gremios-del-transporte-ratifican-su-adhesion-a-la-protesta-del-10-de-nid07042025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/paro-de-subtes-que-lineas-no-prestaran-servicios-hoy-viernes-11-de-abril-nid11042025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/paro-de-transporte-hay-subtes-manana-miercoles-11-de-febrero-nid10022026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/paro-de-transporte-hay-trenes-manana-miercoles-11-de-febrero-nid10022026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/paro-general-en-cordoba-asi-funcionan-transporte-y-servicios-este-jueves-10-de-abril-nid09042025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/se-levanto-el-paro-de-colectivos-previsto-para-este-jueves-en-la-provincia-de-buenos-aires-nid15012025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/sturzenegger-explico-uno-a-uno-los-cambios-en-la-ley-de-transito-desde-conduccion-autonoma-a-peajes-nid18032025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/trenes-el-gobierno-dictara-la-conciliacion-obligatoria-en-el-conflicto-ferroviario-para-desactivar-nid04022026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/trenes-la-fraternidad-advierte-con-un-paro-para-el-proximo-jueves-nid31012026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/una-cooperativa-vinculada-a-grabois-cargo-contra-la-ciudad-por-suspender-el-transporte-gratuito-para-nid25072025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/politica/uno-por-uno-que-servicios-de-transporte-paran-por-la-huelga-de-la-cgt-nid18022026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/propiedades/casas-y-departamentos/cuales-son-los-barrios-de-caba-con-mejores-conexiones-de-transporte-publico-nid06102025/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/propiedades/casas-y-departamentos/los-barrios-de-caba-con-mejores-conexiones-de-transporte-al-centro-nid24112025/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/propiedades/el-efecto-cercania-que-barrios-creceran-mas-por-los-nuevos-transportes-en-la-ciudad-nid25022026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/propiedades/inmuebles-comerciales/subastan-un-terreno-de-casi-330-m-en-cordoba-y-pueyrredon-que-esta-sobre-la-estacion-del-subte-h-nid13042026/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/propiedades/los-barrios-en-los-que-las-propiedades-podrian-subir-porque-tendran-mas-medios-de-transporte-nid03042026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/propiedades/plaza-logistica-maza-de-vieja-terminal-de-colectivos-a-un-codiciado-centro-de-distribucion-y-nid18062025/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/propiedades/que-barrios-saldran-beneficiados-con-la-construccion-de-la-nueva-linea-f-de-subte-nid28112025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/revista-living/construyeron-un-quincho-subterraneo-para-no-perder-el-verde-nid18122024/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sabado/como-son-las-novedosas-bicicletas-acuaticas-que-marcan-tendencia-en-el-rio-nid06022025/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/salud/el-imperdible-circuito-europeo-ideal-para-recorrer-durante-5-dias-en-bicicleta-nid28032026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/salud/escapadas-en-bicicleta-desde-lujan-por-caminos-rurales-y-antiguas-vias-de-tren-nid01032026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/salud/trenes-locales-que-recorren-europa-para-disfrutar-de-paisajes-magicos-nid22032025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/salud/vida_sana/sustentabilidad-y-diseno-el-futuro-de-la-movilidad-electrica-urbana-nid05112025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/seguridad/con-inteligencia-artificial-buscan-prevenir-el-robo-de-cables-en-cinco-lineas-de-trenes-de-area-nid27112024/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/seguridad/la-policia-de-ushuaia-le-dispara-con-pintura-a-las-motos-que-evaden-los-controles-de-transito-nid06022025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/seguridad/moron-filmaron-a-un-inspector-de-transito-que-conducia-una-moto-sin-patente-ni-casco-y-tomando-nid14012025/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/a-que-hora-empieza-el-paro-de-trenes-de-este-28-de-enero-nid27012025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/abrieron-las-inscripciones-para-acceder-al-boleto-estudiantil-universitario-2026-paso-a-paso-para-nid10032026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/adjudican-la-licitacion-para-modernizar-los-coches-del-subte-que-mas-pasajeros-traslada-cuando-nid15072025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/al-final-los-trenes-de-la-linea-mitre-mantendran-el-cronograma-habitual-durante-las-vacaciones-de-nid16072025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/amba-sorpresa-y-malestar-entre-los-usuarios-por-el-aumento-del-boleto-de-colectivo-nid23052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/anuncio-ya-tiene-fecha-la-reconversion-obligatoria-de-los-colectivos-portenos-a-energia-limpia-nid24072025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/arranca-hoy-el-pago-con-qr-en-el-subte-nid12052025-2/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/asi-es-el-nuevo-colectivo-electrico-que-llega-al-sur-de-la-ciudad-y-conecta-con-puntos-culturales-nid18032026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/asi-es-el-nuevo-metrobus-que-mejorara-el-transito-en-el-corredor-sur-de-caba-durante-la-hora-pico-nid28012026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/asi-viven-los-usuarios-de-colectivos-la-medida-de-fuerza-de-la-uta-en-las-principales-estaciones-del-nid09042026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/aumenta-el-subte-desde-hoy-milei-inaugurara-un-congreso-semivacio-nid28022025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/aumentan-otra-vez-los-colectivos-subtes-y-autopistas-de-la-ciudad-nid29092026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/aumento-la-tarifa-del-subte-a-cuanto-queda-el-boleto-a-partir-de-este-28-de-febrero-nid28022025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/autopista-dellepiane-por-las-obras-de-renovacion-cierran-otro-acceso-y-anuncian-desvios-de-transito-nid21092025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/avanzan-con-terraplen-y-hormigon-esta-es-la-nueva-ciclovia-que-unira-dos-de-las-ciudades-mas-bellas-nid15042026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/buenos-aires-tendra-dos-nuevos-medios-de-transporte-electricos-el-ano-proximo-hoy-no-hay-bancos-nid24122024/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/caba-a-cuanto-quedan-los-colectivos-subtes-y-peajes-tras-el-aumento-nid21022025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/caba-transforma-la-avenida-directorio-mas-espacio-para-peatones-y-nuevos-usos-urbanos-nid22072025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/caos-de-transito-en-avenida-lugones-en-vivo-cortes-por-obras-kilometros-de-cola-e-importantes-nid14092026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/caos-de-transito-en-la-avenida-lugones-por-obras-hasta-20-kilometros-de-cola-nid14092026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/caso-bastian-el-abogado-del-conductor-de-la-amarok-acuso-al-ministerio-de-transporte-bonaerense-de-nid28012026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/celebracion-del-gauchito-gil-como-es-el-operativo-de-transito-en-las-rutas-de-corrientes-nid07012026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/chau-inundaciones-esta-es-la-obra-con-conductos-subterraneos-y-tubos-circulares-que-promete-nid03092026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/cierra-la-estacion-medrano-de-la-linea-b-del-subte-hasta-cuando-estara-inhabilitado-su-uso-nid28082026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/cierra-una-historica-linea-de-colectivos-que-llegaba-a-constitucion-nid11032026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/cierran-durante-tres-meses-las-estaciones-de-subte-lima-y-pueyrredon-por-obras-de-renovacion-nid07012025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/cierran-un-cruce-clave-en-el-sur-de-la-ciudad-y-cambia-el-recorrido-de-varias-lineas-de-colectivo-nid13082026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/cierre-nocturno-en-la-autopista-illia-y-cantilo-este-viernes-desvios-y-alternativas-de-transito-nid06082026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/ciudad-a-nueve-meses-de-su-creacion-por-ley-todavia-no-esta-disponible-el-boleto-estudiantil-nid24092025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/ciudad-con-un-ministerio-propio-este-es-el-nuevo-plan-de-movilidad-urbana-de-jorge-macri-nid21012025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/ciudad-cortes-de-servicios-de-trenes-y-de-calles-por-el-avance-de-una-obra-que-da-solucion-a-una-nid12092025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/ciudad-ensanchan-los-carriles-de-otra-ciclovia-de-las-mas-transitadas-en-el-barrio-de-palermo-nid23062025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/ciudad-habilitan-la-primera-etapa-del-nuevo-puente-labruna-y-reorganizan-el-transito-en-esa-zona-de-nid27052026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/colocaron-losas-de-hormigon-la-ciudad-prepara-sus-avenidas-para-la-llegada-del-nuevo-colectivo-nid07052026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/comenzo-el-paro-de-colectivos-de-la-uta-que-lineas-no-prestaran-servicios-nid06052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/como-funcionan-los-colectivos-hoy-miercoles-8-de-abril-nid08042026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/como-funcionara-el-transporte-durante-la-visita-del-papa-leon-xiv-a-la-argentina-trenes-nocturnos-nid03112026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/como-pagar-el-subte-con-el-celular-para-ahorrar-mas-de-30000-por-mes-y-tener-un-descuento-del-65-nid28112024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/como-sera-el-trambus-el-nuevo-medio-de-transporte-que-se-sumara-en-la-ciudad-de-buenos-aires-nid28022025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/con-drenaje-sostenible-suelo-absorbente-y-farolas-peatonales-la-ciudad-recupero-un-predio-usurpado-y-nid08102026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/con-murales-restaurados-reabren-al-publico-una-estacion-de-subte-clave-en-el-centro-porteno-nid06062026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/con-tecnologia-pipe-jacking-asi-es-el-tunel-subterraneo-que-une-tres-barrios-portenos-nid27052026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/confirmado-el-lunes-16-reabre-la-estacion-congreso-de-la-linea-a-de-subte-nid06032026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/confirmado-este-lunes-cierra-una-estacion-de-subte-de-la-linea-d-por-reformas-nid27022026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/confirmado-reabre-la-estacion-malabia-de-la-linea-b-de-subte-este-viernes-17-nid16042026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/construiran-estacionamientos-subterraneos-debajo-de-cuatro-plazas-en-lugar-de-cinco-tras-el-reclamo-nid05082026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/controles-de-transito-en-ano-nuevo-cuales-son-los-montos-de-las-multas-por-conducir-alcoholizado-nid31122025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/controles-estrictos-el-aumento-del-transito-fronterizo-en-un-paso-internacional-genera-demoras-de-nid27122024/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/corte-en-la-autopista-dellepiane-por-obras-desde-cuando-y-como-afectara-al-transito-nid30042026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/corte-total-en-colegiales-una-obra-clave-en-el-tren-mitre-complicara-el-transito-hasta-el-martes-nid24112025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/cortes-y-servicios-limitados-en-los-trenes-por-obras-durante-el-fin-de-semana-largo-del-9-de-julio-nid06072026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/cual-es-el-precio-del-boleto-de-colectivo-a-partir-del-23-de-mayo-nid22052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/cual-sera-el-recorrido-de-la-linea-f-de-subte-que-acaba-de-anunciar-jorge-macri-nid28022025/",
+      "motivo": "problema_o_solucion_concreta"
+    }
+  ]
+}

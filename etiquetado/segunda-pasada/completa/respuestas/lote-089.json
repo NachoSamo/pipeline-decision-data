@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/es-venezolano-trabaja-como-doordash-en-bicicleta-electrica-y-revela-las-verdaderas-desventajas-en-nid04102025/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/esta-universidad-ofrece-transporte-gratis-al-aeropuerto-antes-de-spring-break-nid05032025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/este-es-el-estado-mas-peligroso-para-conducir-en-eeuu-carece-de-leyes-basicas-de-seguridad-vial-nid14122024/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/esto-es-lo-que-debes-hacer-para-que-la-bateria-del-auto-electrico-dure-mas-en-invierno-nid31122024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/filadelfia-sube-las-tarifas-de-transporte-cuanto-costaran-los-boletos-nid21112024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/finaliza-huelga-de-trenes-que-paralizo-los-viajes-en-nueva-york-nid19052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/adios-al-trafico-miami-inaugura-metro-express-el-primer-transporte-rapido-y-100-electrico-nid18102025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/aprobada-por-desantis-la-nueva-ley-de-florida-que-cambia-los-controles-de-transito-para-estos-nid20062026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/cambian-los-controles-de-transito-la-ley-firmada-por-desantis-en-florida-para-aplicar-a-un-grupo-de-nid27062026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/como-aprovechar-el-transporte-publico-de-miami-con-un-metodo-poco-conocido-por-los-turistas-y-que-es-nid04032025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/el-cambio-en-el-aeropuerto-de-orlando-que-impacta-en-la-movilidad-de-los-pasajeros-y-comienza-antes-nid23112025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/la-critica-detras-de-una-nueva-ley-de-seguridad-vial-de-florida-que-entra-en-vigor-en-enero-de-2026-nid18122025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/la-ley-en-florida-que-busca-regular-la-velocidad-de-los-conductores-de-bicicletas-electricas-nid06022026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/la-reforma-anticongestion-que-activo-el-aeropuerto-de-miami-con-una-inversion-de-us94-millones-nid06102025/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/limite-de-velocidad-que-dice-el-proyecto-de-ley-de-bicicletas-electricas-en-florida-nid06022026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/los-robotaxis-desembarcan-en-miami-el-plan-de-waymo-para-sus-vehiculos-sin-choferes-en-florida-nid06122024/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/marcha-atras-en-miami-beach-con-el-trafico-en-ocean-drive-adios-carril-de-bicicletas-nid10012025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/miami-se-transforma-en-2025-las-nuevas-construcciones-y-medios-de-transporte-innovadores-en-la-nid14122024/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/ron-desantis-la-firmo-la-nueva-ley-de-florida-que-endurece-controles-de-transito-con-nuevas-multas-y-nid25052025/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/transporte-gratis-en-miami-el-servicio-similar-a-uber-que-el-condado-planea-eliminar-nid23082025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/tren-miami-orlando-en-2026-como-conseguir-boletos-desde-us39-y-que-condiciones-tiene-la-oferta-de-nid03042026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/una-carretera-que-carga-vehiculos-electricos-mientras-conduces-el-ambicioso-proyecto-de-florida-en-nid07062026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/florida/ya-es-oficial-miami-dade-lanza-su-plan-de-transporte-publico-gratuito-para-el-mundial-2026-nid02062026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/golpe-a-tesla-piden-eliminar-el-credito-de-us7500-para-la-compra-de-autos-electricos-en-estados-nid18062025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/guterres-propone-a-la-onu-como-facilitadora-de-transporte-de-fertilizantes-en-ormuz-nid24082026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/hecho-en-mexico-como-es-el-auto-electrico-que-se-carga-con-el-sol-y-cuesta-menos-de-us6000-nid05062026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/illinois/avanza-una-nueva-ley-para-bicicletas-electricas-y-scooters-licencia-obligatoria-si-superan-28-mph-en-nid03052026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/illinois/buenas-noticias-en-chicago-el-cambio-en-el-transporte-que-impacta-en-los-trenes-y-beneficia-a-los-nid10112025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/illinois/buenas-noticias-en-illinois-el-cambio-radical-que-veran-en-el-transporte-publico-nid03112025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/illinois/cambios-en-los-trenes-estos-son-los-nuevos-horarios-del-sistema-ferroviario-de-chicago-nid23042025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/illinois/chicago-se-moderniza-y-cambia-la-forma-de-emitir-multas-de-transito-asi-funcionara-ahora-nid15022026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/illinois/el-plan-de-transporte-para-detener-la-espiral-de-la-muerte-del-transito-en-chicago-nid16042025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/illinois/en-illinois-reembolsos-de-hasta-us4000-por-comprar-autos-electricos-que-se-pueden-solicitar-hasta-el-nid23102026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/illinois/gia-biagi-secretaria-de-transporte-de-illinois-esperamos-instalar-muchas-estaciones-de-carga-de-nid31072026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/illinois/illinois-abrio-un-reembolso-de-hasta-us4000-para-comprar-un-auto-electrico-nuevo-o-usado-quienes-nid07082026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/illinois/la-ley-de-illinois-por-la-que-te-pueden-detener-si-cometes-esta-falta-en-el-transporte-publico-nid04092025/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/illinois/nueva-ley-de-transporte-publico-en-illinois-la-firmo-jb-pritzker-y-promete-un-profundo-cambio-para-nid17122025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/illinois/oficial-para-conductores-en-illinois-confirman-nuevos-puertos-de-carga-rapida-para-autos-electricos-nid17072026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/illinois/por-las-multas-automaticas-de-chicago-bloquear-carriles-de-bicicletas-y-autobuses-cuesta-hasta-us250-nid17092026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/jueza-ordena-a-gobierno-de-trump-liberar-recursos-para-estaciones-de-autos-electricos-nid25062025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/junta-de-seguridad-en-el-transporte-pide-prohibir-algunos-vuelos-en-aeropuerto-de-washington-nid11032025/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/la-cbp-incauta-un-cargamento-de-bicicletas-electricas-chinas-en-virginia-el-detalle-que-las-hace-nid20032026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/la-competencia-de-tesla-asegura-que-carga-autos-electricos-en-solo-5-minutos-llegara-a-eeuu-nid01042025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/la-ley-que-trump-prorrogo-hasta-noviembre-en-eeuu-y-que-influye-en-el-transporte-y-precio-de-la-nid11082026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/la-megaobra-que-reducira-la-congestion-y-unira-dos-destinos-turisticos-clave-antes-del-dia-de-los-nid19042026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/la-nueva-ley-de-pensilvania-que-impacta-en-los-duenos-de-vehiculos-electricos-nid24122024/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/legislador-de-eeuu-insta-a-la-fifa-a-pagar-el-transporte-publico-durante-el-mundial-nid14042026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/mamdani-anuncia-nuevos-cambios-en-el-transporte-masivo-de-nueva-york-durante-los-dias-del-mundial-nid30052026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/migraciones/atencion-conductores-los-cuatro-delitos-de-transito-graves-que-pueden-llevar-a-la-deportacion-nid11072025/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/migraciones/cambios-en-la-frontera-de-eeuu-la-cbp-lanza-control-digital-para-cruces-peatonales-nid22042026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/miles-de-estadounidenses-afectados-por-huelga-de-trenes-de-nueva-jersey-nid16052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/miles-de-usuarios-afectados-por-huelga-en-el-servicio-de-trenes-de-nueva-jersey-nid16052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-jersey/aumento-colosal-en-nj-y-ny-el-boleto-de-tren-al-metlife-stadium-para-el-mundial-costaria-casi-8-nid15042026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-jersey/buenas-noticias-en-nueva-jersey-los-trenes-al-mundial-2026-costaran-us98-sin-dinero-de-los-nid13052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-jersey/buenas-noticias-en-nueva-jersey-mikie-sherrill-anuncia-mejoras-en-el-transporte-publico-nid12052026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-jersey/mikie-sherrill-exige-a-la-fifa-el-pago-de-us48-millones-por-el-transporte-al-mundial-2026-en-nueva-nid16042026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-jersey/no-seran-gratis-cuanto-costaran-los-boletos-para-la-fan-zone-de-nueva-yorknueva-jersey-del-mundial-nid04012026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-jersey/nueva-jersey-exige-licencia-y-registro-para-usar-bicicletas-electricas-quienes-deben-hacer-el-nid07082026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-jersey/nueva-york-y-nueva-jersey-vs-fifa-los-estados-exigen-que-la-organizacion-pague-el-transporte-al-nid18052026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-jersey/oficial-en-nueva-york-y-nueva-jersey-el-transporte-publico-mas-rapido-para-llegar-al-estadio-de-la-nid19072026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-jersey/paro-de-transporte-en-nueva-jersey-cuales-son-las-vias-alternativas-que-si-brindan-servicio-nid16052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-jersey/rige-la-ley-s4834-en-nueva-jersey-exige-licencia-y-seguro-para-circular-con-bicicletas-electricas-nid13022026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york-impone-una-tasa-de-congestion-para-circular-por-manhattan-que-despierta-polemica-y-nid05012025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york-revisa-a-la-baja-otra-vez-el-costo-del-transporte-para-el-mundial-nid13052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/adios-al-tradicional-transporte-publico-en-queens-el-rediseno-que-impacta-en-los-autobuses-de-nueva-nid12042025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/alerta-en-nueva-york-y-nj-el-mapa-de-cortes-y-desvios-de-transporte-por-un-mes-cerca-del-puente-nid16022026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/anunciado-por-hochul-el-cambio-que-veran-los-pasajeros-del-transporte-publico-de-nueva-york-nid18122025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/asi-funciona-el-nuevo-programa-de-intercambio-de-bicicletas-electricas-de-nueva-york-nid06022025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/aumenta-el-boleto-del-transporte-en-nueva-york-desde-cuando-y-cuanto-costara-en-2026-nid27122025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/aumentan-las-tarifas-de-citi-bike-en-nueva-york-cuanto-cuestan-ahora-las-bicicletas-electricas-nid09012025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/autobuses-mas-rapidos-en-brooklyn-mamdani-reforma-un-boulevard-para-el-transporte-publico-nid22042026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/avanza-el-plan-de-modernizacion-de-trenes-en-nueva-york-kathy-hochul-y-la-mta-anuncian-inversion-nid20032026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/avanza-la-huelga-de-trenes-en-nueva-york-el-pedido-de-kathy-hochul-a-los-sindicatos-del-long-island-nid18052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/buenas-noticias-en-nueva-york-el-anuncio-de-la-mta-sobre-las-nuevas-tarjetas-de-transporte-en-la-nid18112025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/cambios-en-el-transporte-en-nueva-york-la-mta-anuncia-opciones-de-servicio-para-proximo-feriado-nid16012026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/como-seran-los-estacionamientos-seguros-para-bicicletas-que-instalara-la-ciudad-de-nueva-york-nid17122025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/confirmado-por-la-mta-la-estrategia-para-cobrar-multas-de-hasta-us100-a-quienes-no-paguen-su-boleto-nid22092026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/cuando-comienza-a-aplicarse-el-peaje-por-congestion-en-la-ciudad-de-nueva-york-nid02012025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/donde-esta-la-zona-de-alivio-del-peaje-por-congestion-en-nueva-york-nid08012025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/el-cambio-en-nueva-york-que-castiga-estas-maniobras-al-andar-en-bicicletas-electricas-hay-temor-nid12072025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/el-megaproyecto-urbano-de-us10000-millones-que-aprobo-nueva-york-e-impactara-en-el-transporte-nid16122024/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/el-plan-de-kathy-hochul-para-mejorar-el-transporte-en-nueva-york-tras-uno-de-los-inviernos-mas-duros-nid07042026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/el-plan-de-mamdani-para-convertirse-en-alcalde-de-nueva-york-alquileres-congelados-transporte-y-nid16102025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/en-nueva-york-la-fecha-exacta-en-la-que-trump-quiere-que-se-termine-la-tarifa-de-congestion-nid27022025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/en-nueva-york-la-nueva-medida-de-mamdani-contra-los-comercios-que-venden-bicicletas-electricas-y-nid06082026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/eric-adams-advierte-sobre-una-nueva-regulacion-en-nueva-york-que-impacta-a-las-bicicletas-electricas-nid02102025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/es-oficial-cambia-la-fecha-limite-para-que-nueva-york-ponga-fin-al-peaje-por-congestion-nid24032025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/es-oficial-confirman-cuando-entra-en-vigor-el-nuevo-precio-del-metro-y-transporte-en-nueva-york-nid04102025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/es-oficial-en-nueva-york-la-mta-y-hochul-confirman-un-acuerdo-y-se-reactivan-los-trenes-desde-long-nid19052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/esta-es-la-falta-de-transito-en-nueva-york-que-crece-sin-parar-buscan-que-la-sancion-sea-mucho-mas-nid18022025/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/golpe-al-bolsillo-en-nueva-york-suben-las-tarifas-de-las-bicicletas-por-quinto-ano-consecutivo-nid07012026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/hochul-anuncia-descuentos-en-el-transporte-para-fanaticos-del-mundial-en-nueva-york-no-pueden-nid17062026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/hochul-lo-anuncio-el-plan-de-autobuses-que-la-mta-dispondria-si-se-declara-la-huelga-de-trenes-en-nid14052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/la-batalla-de-los-trenes-2026-nueva-york-critica-a-nueva-jersey-por-cobrar-mas-de-us100-el-pasaje-en-nid15042026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/la-infraccion-de-transito-que-nueva-york-busca-erradicar-de-sus-calles-con-este-costoso-plan-nid09032025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/la-medida-anunciada-el-1-de-abril-en-nueva-york-para-dar-transporte-gratis-a-casi-un-millon-de-nid06042026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/la-mta-estudia-un-cambio-clave-en-el-transporte-para-pagar-menos-por-el-subway-de-nueva-york-nid24092026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/las-nuevas-leyes-que-nueva-york-podria-aplicar-por-el-cobro-de-paseos-en-bicicletas-nid08102026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/mamdani-duplica-el-carril-de-bicicletas-en-la-sexta-avenida-antes-del-mundial-que-cambia-para-nid23052026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/mamdani-quiere-transformar-11-bloques-de-park-avenue-en-el-midtown-menos-autos-mas-verde-y-ciclovias-nid30042026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/mundial-2026-en-nueva-york-y-nueva-jersey-cinco-claves-de-transporte-para-fans-con-entrada-nid07062026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/nueva-jersey-pide-ayuda-a-trump-para-que-nueva-york-desactive-la-tarifa-por-congestion-es-un-nid27012025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/nueva-york-al-borde-de-la-huelga-el-reclamo-de-los-trabajadores-del-ferrocarril-contra-hochul-y-la-nid13052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/nueva-york-cerrada-al-transito-los-35-kilometros-en-los-que-eric-adams-prohibe-los-coches-en-julio-y-nid07072025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/nueva-york-como-conseguir-el-descuento-para-el-peaje-por-congestion-en-manhattan-nid07012025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/nueva-york-en-paro-trabajadores-del-ferrocarril-de-long-island-van-a-huelga-y-hochul-rechaza-la-nid16052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/nueva-york-estrena-app-del-mta-como-cambia-el-transporte-nid27032026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/nueva-york-ostenta-el-peor-record-este-es-el-transporte-publico-mas-peligroso-de-todo-estados-unidos-nid21042025/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/nuevo-peaje-por-congestion-en-manhattan-desde-enero-2025-esto-pagaran-los-vehiculos-nid07122024/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/oficial-y-confirmado-el-anuncio-de-mamdani-sobre-la-obra-que-hara-mas-rapido-el-transporte-publico-nid12082026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/oficial-y-confirmado-la-ley-firmada-por-hochul-que-impacta-en-el-ferrocarril-subterraneo-de-nueva-nid15062026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/para-que-usara-nueva-york-el-dinero-recaudado-con-el-nuevo-peaje-por-congestion-en-manhattan-nid07012025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/para-repartidores-en-bicicleta-electrica-nueva-york-inauguro-un-centro-gratuito-para-recargar-la-nid11042026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/paro-de-trenes-el-16-de-mayo-por-que-los-trabajadores-podrian-paralizar-el-servicio-en-nueva-york-nid08042026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/piden-home-office-durante-el-mundial-la-autoridad-portuaria-advierte-que-el-transito-sera-un-caos-en-nid28042026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/reformaran-calles-de-nueva-york-para-que-llegar-a-la-escuela-en-bicicleta-sea-mas-seguro-el-anuncio-nid06052026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/tarifa-de-congestion-de-nueva-york-cuanto-cuesta-tu-tramo-con-el-nuevo-peaje-nid06012025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/tarifas-por-congestion-de-la-mta-avanza-el-plan-de-mamdani-para-convertir-a-nueva-york-en-una-ciudad-nid06052026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/transporte-gratis-en-nueva-york-que-dice-el-proyecto-de-ley-para-concretar-la-promesa-de-mamdani-nid25042026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/trump-quiere-acabar-con-la-tarifa-por-congestion-en-nueva-york-pese-a-que-funciona-puede-hacerlo-nid12022025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/trump-revoca-la-tarifa-por-congestion-en-nueva-york-y-hochul-contraataca-por-ahora-sigue-el-peaje-nid19022025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/vigilancia-extrema-en-el-metro-de-nyc-la-tecnologia-con-ia-que-detecta-a-quienes-no-pagan-boleto-nid08022026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/nueva-york/volantazo-en-nueva-york-aumenta-la-polemica-y-el-peaje-por-congestion-podria-eliminarse-en-manhattan-nid27052025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/pensilvania/monopatines-y-bicis-electricas-por-que-no-estan-permitidos-en-pensilvania-nid30042025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/por-que-los-trenes-de-alta-velocidad-que-llegan-hasta-320-kmh-no-han-tenido-exito-en-eeuu-nid10042026/",
+      "motivo": "politica_o_economia_sin_medida"
+    }
+  ]
+}

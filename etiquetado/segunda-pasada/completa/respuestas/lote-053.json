@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/movilidad-sostenible-el-auge-de-los-vehiculos-electricos-y-su-efecto-en-la-calidad-del-aire.asp",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/movilidad-sostenible-el-futuro-del-transporte-urbano.asp",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/planificacion-urbana-para-vehiculos-electricos-una-guia-completa.asp",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/recarga-publica-vehiculo-electrico-espana.asp",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/transformacion-hacia-una-movilidad-sostenible-los-proyectos-pving-charge-y-ecoasis-de-circutor.asp",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/promoviendo-la-movilidad-sostenible-una-inversion-de-18-millones-de-euros-impulsa-la-electromovilidad-en-espana.asp",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/residuos/sigre-convoca-el-proceso-para-adjudicar-la-gestion-de-los-residuos-de-medicamentos-domesticos-a-partir-de-2028.asp",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/smart-city/greencities-2026-reunira-a-mas-de-50-ciudades-en-malaga.asp",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/sostenibilidad/atdl-y-molgas-se-alian-para-impulsar-el-transporte-pesado-sin-emisiones-con-biognl-en-el-marco-de-la-nueva-directiva-red-iii.asp",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/sostenibilidad/el-gobierno-impulsa-la-movilidad-sostenible-143-millones-para-proyectos-de-hidrogeno-renovable.asp",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/sostenibilidad/el-gobierno-impulsa-un-plan-social-para-el-clima-de-9-099-millones-para-proteger-a-hogares-y-microempresas-vulnerables.asp",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/sostenibilidad/mejor-pavimento-menos-emisiones-clave-para-un-trafico-mas-sostenible.asp",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ambientum.com/sin-categoria/la-nueva-era-del-transporte-sostenible-avances-y-retos-de-la-movilidad-con-gas-natural.asp",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/5000th-byd-electric-bus-in-europe/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/album-welcomes-bus-bill-but-has-significant-concerns-for-smes/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/alexander-dennis-offering-ad-repower-in-house/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/bus-eireann-optimising-network-with-cityswift/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/buses-safest-form-of-transport-in-london-tfl-figures/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/busworld-europe-expects-largest-show-yet/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/cityswift-teams-up-with-transdev-and-trentbarton/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/electric-vehicle-mythbuster/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/equipmake-in-argentina-electric-bus-first/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/ev-batteries-will-outlast-the-vehicle/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/first-expands-use-of-bus-charging-management-technology/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/flix-announce-long-distance-electric-coach-pilot/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/flowbird-taking-care-of-ticketing-at-grand-central-station/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/freeway-becomes-part-of-movement-software/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/go-ahead-to-fully-roll-out-cityswift/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/hansatech-expanding-to-uk-with-richard-kirk-onboard/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/karsan-e-ata-hydrogen-in-italy/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/nct-goes-back-to-pelican-for-electric-buses/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/new-bus-bill-proposed-as-first-minister-announces-public-transport-shake-up/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/new-consultancy-for-electric-vehicle-adoption/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/new-motor-rare-earth-free-and-greater-efficiency/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/oxford-bus-announces-electric-milestone-on-earth-day/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/pc-coaches-running-trial-service-to-nhs-centre/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/stagecoach-and-science-centre-gives-kids-behind-the-buses-tour/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/stagecoach-plans-first-fully-electric-depot/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/suffolk-to-explore-autonomous-shuttles/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/sustainable-transport-urged-by-multi-sector-coalition/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/switch-solos-heading-for-stagecoach-south-wales/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/synectics-to-become-occular/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/transdevs-36-wins-e-mobility-award/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/traveline-appoints-passenger-for-digital-overhaul/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/treka-launches-new-e-mobility-and-e-mobility-range/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/wrightbus-reveals-updated-hydrogen-decker/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.busandcoachbuyer.com/zenobe-secures-410m-more-finance/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.carbonbrief.org/analysis-evs-just-outsold-petrol-cars-in-eu-for-first-time-ever",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.carbonbrief.org/qa-how-vehicle-to-grid-technology-could-boost-chinas-electricity-system",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/argentina/boom-turistico-con-600-mil-personas-recorriendo-el-pais-en-avion--omnibus-y-tren_a62b1009d5b00e4c718eb6724",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/argentina/comienza-la-venta-de-pasajes-en-trenes-de-larga-distancia-para-diciembre--enero-y-febrero_a6553621acfd25630bd969550",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/argentina/el-gobierno-aumento-los-subsidios-al-transporte-del-amba-y-crece-el-reclamo-en-cordoba_a6ae8b8523d32ae215c927631",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/argentina/el-gobierno-nacional-libero-la-circulacion-de-bitrenes-en-todo-el-pais_a68a4dae77c32ef30ad91878f",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/argentina/estudio-sobre-movilidad-y-transporte--el-auto-es-el-mas-utilizado_a640e2a2b90925ccb8f47551f",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/argentina/habilitaron-el-ingreso-de-omnibus-internacionales-y-flexibilizaron-condiciones-de-cruceros_a6186af385cd9eb38756207d8",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/argentina/habra-transporte-gratis-en-colectivos-y-trenes-para-las-paso-y-las-generales-de-octubre-_a64cbc4c7404c0ca2f7862644",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/argentina/mundo-agro/riego-por-goteo-subterraneo-en-traslasierra--innovacion-del-inta-para-la-papa-en-tiempos-de-sequia_a68ffed492993bbb77479e9fa",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/argentina/paro-el-30-de-octubre--no-habra-trenes--aviones--camiones-ni-barcos_a67055fde65c62d8b0edead66",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/argentina/primer-omnibus-con-baterias-de-litio_a647d128c402dc019e74fa815",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/argentina/rige-el-aumento-de-pasajes-en-trenes-de-larga-distancia-con-subas-superiores-300-_a63bd6e3a34dbb46f3649b8d2",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/argentina/se-podra-viajar-con-mascotas-en-colectivos-y-trenes--las-claves-de-la-nueva-normativa_a694a9b08212877466123226c",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/argentina/vacaciones--comienza-la-venta-de-pasajes-de-trenes-de-larga-distancia-para-diciembre-y-enero_a654660af9cc32354c4f83d68",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/contenido-de-marca/la-movilidad-electrica-se-sumo-a-cuotazas-y-podra-financiarse-en-20-cuotas-sin-interes-con-cordobesa_a6ae897b643770ad9920ddb54",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/-cual-es-el-auto-electrico-que-mas-lejos-llego-con-una-sola-carga--el-record-es-de-1-338-km_a6abe504d407f37cb3ad3f6fc",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/-cuales-son-los-autos-electricos-e-hibridos-que-se-podran-importar-sin-aranceles-en-argentina-_a67d41872b42c29b972e90b91",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/-cuanto-cuesta-el-auto-electrico-mas-vendido-de-la-argentina-_a6a71ebc5756c90129a6e10ab",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/-llegan-los-autos-electricos-de-alta-gama--el-gobierno-flexibilizo-la-importacion-de-autos-sin-arancel_a6abd12e3ecaa1bc2848111fc",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/autos-electricos---cual-es-el-ahorro-de-mantenimiento-comparado-con-uno-de-combustion-_a6671756e6175fa85684c86b1",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/autos-electricos---cuanto-duran-las-baterias-_a6900bb59eab05bd0f4dff181",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/beneficios-para-usuarios-de-autos-electricos--epec-y-acara-sellaron-un-convenio-en-cordoba_a693c959c0aa5c166644369f7",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/bmw-x3-xdrive30e--el-futuro-de-la-electromovilidad_a636285fc08059a53b4630b18",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/byd-dolphin-plus--primer-vehiculo-electrico-en-lograr-cinco-estrellas-en-latin-ncap_a676306e23810156ac7d269ef",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/byd-mostro-en-cordoba-su-primer-suv-electrico-y-avanza-en-la-movilidad-sustentable_a68e1b25ca007f4fb70fafbfd",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/chery-fabricara-autos-electricos-en-argentina_a63fc97717112c56a9e00cf9b",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/cordoba-sera-escenario-de-una-prueba-de-manejo-masiva-de-vehiculos-electricos-e-hibridos_a6a286cf3b255c07e80318536",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/el-nuevo-auto-electrico-chino-que-ya-se-vende-en-argentina_a682b1aeac1072932c5ed0871",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/el-renacer-de-una-leyenda--citroen-confirma-el-regreso-del-2cv-como-el-auto-electrico-mas-accesible-del-mercado_a6a1114428595a96f8462c825",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/luz-verde-a-los-bitrenes-en-todo-el-pais_a68a5ba0ce8eccdd1d062e64d",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/record-historico--la-revolucion-de-los-autos-electricos-e-hibridos-se-acelera-en-argentina--impulsada-por-el-gigante-chino_a6abea9aa407f37cb3ad88546",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/renault-lanzara-tres-autos-electricos-en-2023-en-argentina_a632088256203d431dd13aa19",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/renault-revoluciona-cordoba-con-sus-vehiculos-electricos-en-el-e-tech-tour_a666c7135c61bc3180675b9f7",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/se-inauguro-una-nueva-base-de-la-agencia-nacional-de-seguridad-vial-en-villa-maria_a6503117d8ce6c960cd9e2dbc",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/sorpresa--renault-ya-no-vende-autos-electricos-en-la-argentina_a6a526b93d72611d3356770bc",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/tesla-model-y-es-el-primer-vehiculo-electrico-en-convertirse-en-el-automovil-mas-vendido-del-mundo_a6475f8f155c33e2dd4001451",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/tesla-presento-un-nuevo-producto-que-no-es-un-auto--cuanto-cuesta-su-bicicleta-para-ninos_a6a60afed2b7157dfd21f5f3d",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/tesla-ya-no-es-el-lider-de-los-autos-electricos_a69596d1a2128774661a1132c",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/toyota-lanzo-a-la-venta-en-la-argentina-su-bicicleta-electrica-mtb-e-bike_a62cd7cec8cc888c1fcc0e818",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba-motor/vuelve-el-buggy-reconvertido-en-vehiculo-electrico_a62f51a2ae2ce14ed4926da48",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/-acuerdo-transitorio--en-el-transporte-interurbano--aiota-levanta-medidas-de-fuerza_a6ac56be2cc189232befa4853",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/-un-libro-por-una-sonrisa---el-transporte-urbano-de-cordoba-impulsa-una-colecta-para-escuelas_a6a99687aa9eb183630acf85a",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/alumnos-del-instituto-villada-fueron-premiados-en-una-competencia-nacional-de-autos-electricos_a673766da672d372ca350aab8",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/anuncian-la-construccion-de-un-nuevo-puente-peatonal-en-cordoba-capital_a6328e09d7fe77cf7a9b28926",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/artistas-callejeros-no-consiguen-los-permisos-para-trabajar-en-la-peatonal_a63598d5be9073d484a784b37",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/asambleas-de-la-uta-paralizaron-servicios-en-seis-lineas-del-transporte-urbano_a6aa467d39c62315692279243",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/auto-electrico-creado-por-estudiantes-cordobeses-competira-de-la-carrera-desafio-eco-ypf_a61a62842f3d37c1bcb1a20b5",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/bici-cba--internos-acondicionan-bicicletas-del-proximo-servicio-publico-de-transporte_a62e46b59cc0a0be6055affe8",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/bicicleta-electrica-disenada-en-cordoba--parte-del-plan-de-movilidad-de-la-municipalidad_a675b440693ef3a36dd88bea5",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cambios-en-el-transporte-urbano-de-cordoba--las-lineas-21-y-25-pasan-a-coniferal_a69d92002e7704c456153b170",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/casco-siempre--una-iniciativa-municipal-para-concientizar-sobre-seguridad-vial_a63529a7ed8402c13e6cf3088",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/choferes-del-transporte-urbano-realizan-asambleas-informativas-este-viernes-en-cordoba_a6a9a8efbc9a2342160bb5fd7",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/ciclovia-elevada--instalaron-la-primera-viga-sobre-el-rio-suquia-_a631fa8aaf69c22a39f8dd75f",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/ciclovia-en-altura--ya-se-completo-el-50--de-la-obra_a63967015af6870ed80103d59",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/circunvalacion--finalizaron-las-obras-de-readecuacion-de-los-cinco-distribuidores-_a648b062297f69c7f9c917970",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/circunvalacion--habra-reduccion-de-calzada-cerca-de-el-tropezon_a662117e0a74f8e962b8e2a5a",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/circunvalacion--llaman-a-licitacion-para-obras-en-los-distribuidores-juan-b--justo-y-rancagua_a6184488cb51050785b01b34c",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/circunvalacion-de-rio-cuarto--el-gobierno-abrio-la-licitacion_a64b87a7d7a9b31164fe93499",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/colectivo-sufrio-desperfecto-y-embistio-a-dos-peatones-en-el-centro-de-cordoba_a681954033ae552846a560e5e",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/con-vehiculos-electricos--se-busca-potenciar-la-gestion-de-residuos-secos_a62f3c36a2dd2f34a5083dfbf",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/coniferal-anticipa-que-suma-una-nueva-linea-en-el-transporte-de-cordoba_a665ee8360e9709320b13c402",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/coniferal-debuta-con-la-linea-40--la-empresa-promete-frecuencia-de-11-minutos_a662a3fb68d457abcd08da4b4",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/coniferal-y-tamse--reducen-los-horarios-de-colectivos-en-cordoba_a676d7a8a3d299ec05ddde727",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--biciurbanos-en-contra-de-la-ciclovia-elevada-impulsada-por-la-municipalidad_a623493f6a866c7e991b51cf8",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--camion-perdio-su-cargamento-de-cervezas-en-circunvalacion_a67223d4bf15365e75174c74d",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--comienza-la-remodelacion-de-la-vieja-terminal-de-omnibus_a6aabe63a18a7bcc880c5e829",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--con-el-transporte-interurbano-resentido-por-asambleas_a6ac367d09d604b25c68be01e",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--con-mas-frecuencias--coniferal-anadio-dos-lineas-de-transporte_a6687c39c23f8660f517d9f71",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--con-nuevos-colectivos--coniferal-ya-administra-la-linea-43_a66340fd86d9552749ba27edf",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--coniferal-se-hace-cargo-de-otra-linea-de-transporte-urbano_a664c6af74a1362890f4cc564",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--desde-el-domingo-cambian-de-lugar-las-paradas-de-colectivos-en-bulevar-chacabuco_a6ab66438835b9108c4fb2c93",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--el-municipio-destrabo-el-conflicto-de-transporte-y-hay-acuerdo_a6aae941a4a92583d716ff11f",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--habilitan-al-transito-vehicular-la-avenida-nores-martinez-con-nueva-ciclovia_a6454f0aae5a4e3dfe20242cf",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--jovenes-se-preparan-para-competencia-nacional-de-autos-electricos_a667bda7504f59048d060ba8a",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--la-provincia-enviara-fondos-para-unir-dos-ciudades-con-una-ciclovia_a6676ec08d99f0a5e3c5ea090",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--recorre-el-mundo-en-bicicleta-con-un-fin-solidario-y-le-robaron-todo_a682cdeaa7ae57f6b076bd0ef",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.cba24n.com.ar/cordoba/cordoba--se-habilito-un-ramal-de-acceso-a-circunvalacion-del-distribuidor-el-tropezon_a68643c154987b9fd1959eb0d",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    }
+  ]
+}

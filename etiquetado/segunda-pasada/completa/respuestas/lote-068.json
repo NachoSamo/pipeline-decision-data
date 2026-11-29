@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.clarin.com/estados-unidos/buenas-noticias-california-informe-confirma-nueva-fecha-inauguracion-tren-alta-velocidad_0_FBwpCgVbd9.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/buenas-noticias-california-newsom-destina-140-millones-dolares-proyectos-seguridad-vial_0_XMKJDqAWbx.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/buenas-noticias-california-supera-1000-millones-dolares-transporte-limpio-acelera-liderazgo-frente-china_0_k9Io9FNRGp.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/buenas-noticias-california-tren-alta-velocidad-conectara-vegas-fecha-inauguracion_0_2yKIjM42Cj.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/buenas-noticias-chicago-juez-ordena-liberar-fondos-clave-expansion-transporte-publico_0_PyUuaNaNob.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/buenas-noticias-nueva-york-kathy-hochul-anuncia-record-46-millones-pasajeros-metro_0_g6Sj4DuFag.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/buenas-noticias-nueva-york-kathy-hochul-impulsa-ambicioso-estudio-transformar-transporte-oeste-rio-hudson_0_QKP2cxc6Ea.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/buenas-noticias-nueva-york-postularse-nuevas-vacantes-mta-sueldos-154000-dolares-ano_0_NhEkpJtebS.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/buenas-noticias-texas-greg-abbott-recibio-financiamiento-mejorar-transporte-copa-mundial-fifa-2026_0_YW17eiFVL4.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/cambio-drastico-metro-nueva-york-viajar-sistema-omny-reemplazara-iconica-metrocard_0_4KZeJplBMR.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/conducir-eeuu-significa-flashing-yellow-light-proceder-ver_0_AEjKxxJWDm.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/conducir-eeuu-significa-senal-transito-turn-on-red-espanol_0_gOqg6WVdqp.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/conductores-nueva-york-sancionados-recargo_0_CdN0eA2oMv.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/confirmado-angeles-amplia-metro-nuevas-estaciones-apuesta-transporte-publico_0_F3orckquqd.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/confirmado-california-gavin-newsom-destino-mil-millones-dolares-transporte-limpio_0_N82ZftzIPH.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/confirmado-firma-zohran-mamdani-empiezan-trabajos-mejoras-autobuses-manhattan_0_Nn8lvC08Dr.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/confirmado-florida-carretera-cargara-autos-electricos-ev-movimiento-gracias-nuevo-programa-piloto-parece-ciencia-ficcion_0_E6CZFAXIT9.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/confirmado-gavin-newsom-anuncia-entrada-vigor-nuevo-programa-automotriz-california_0_jXKG5GPuWO.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/confirmado-hochul-mta-invertira-us1100-millones-nuevas-puertas-acceso-metro-nueva-york-150-estaciones-distribuidas-bronx-manhattan-queens-brooklyn_0_x0f0jYrsES.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/confirmado-miami-dade-podria-quedarse-fondos-transporte-publico-septiembre-lineas-verian-afectadas_0_QkipimzeIi.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/confirmado-mta-18-mayo-lineas-2-3-4-5-6-metro-nueva-york-implementan-cambios-horario-paradas-mejoras_0_oqV0GNiV4W.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/confirmado-oficial-mta-registrara-autobus-castigara-sanciones-economicas-pagado-tarifa-correcta_0_wIDBJyk98f.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/confirmado-prohibiran-autos-nueva-york-podran-circular_0_KdQl0QDIwZ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/confirmado-significa-marco-rojo-senales-velocidad-texas-podria-costarte-multa-perdida-licencia_0_vw1X00zplb.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/construyen-primer-tren-bala-rapido-norteamerica-ira-320-kmh-conectara-ciudades-importantes-horas_0_NlhfKbu48K.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/dice-nueva-ley-conduccion-personas-mayores-70-anos_0_xyzyn216IU.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/exigirian-matriculas-bicicletas-electricas-california-proyecto_0_WzU9ExVVQh.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/expertos-pueden-creer-china-envia-autobuses-ultima-generacion-pequeno-pais-latino-convierte-potencia-transporte-publico_0_OrOXFBRli8.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/firmada-desantis-entra-vigor-ley-sb-488-florida-cambia-reglas-patentes-autos-impone-nuevas-multas_0_2cH2FNF13N.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/firmada-gavin-newsom-nueva-ley-autoriza-prestamo-emergencia-590-millones-dolares-bay-area-transit_0_Wv18rNmeZU.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/florida-propone-prohibir-giros-derecha-rojo-cruces-camaras_0_qoJkf1p3Jk.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/funciona-nueva-ley-licencias-conducir-personas-mayores-70-anos_0_HMF0crt7HD.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/funciona-nuevo-servicio-gratuito-taxis-acuaticos-miami-beach-horarios-duracion-viajes_0_7dElCMk2Sb.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/gavin-newsom-firmo-nueva-ley-impone-multas-deberan-pagar-us1000-california_0_pNcEqyski2.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/gavin-newsom-lanzo-plan-2500-millones-dolares-modernizar-transporte-california_0_kmv59fjxDa.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/gobierno-mamdani-confirmo-autobuses-brooklyn-queens-camaras-multar-conductores-bloqueen-paso_0_nqJQIdtDiP.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/hallazgo-increible-comienza-funcionar-primer-tren-mundo-sistema-navegacion-cuantica_0_OEkkhQxRZm.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/historias/adios-siempre-asientos-naranja-metro-nueva-york_0_1yrlkBfvFN.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/imponen-nuevas-tarifas-transporte-nueva-york-rigen-aumentos_0_ByPbQIAW4O.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/informacion-oficial-gobierno-dara-baja-licencias-conducir-cometido-infracciones-lista-2024-2026_0_IvOYKR5lpa.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/inseguridad-limite-metro-new-york-muertes-apenas-hora-estaciones-brooklyn-manhattan-causan-preocupacion_0_vtQzgele7j.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/irene-masero-camionera-viajes-parar-mitad-camino-cumplir-limite-horas_0_MMjHt5oIWU.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/kathy-hochul-firma-ley-crea-nueva-ruta-historica-inspirada-harriet-tubman-nueva-york_0_tlwnnWrsIH.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/legal-girar-derecha-semaforo-rojo-dice-ley-georgia_0_xbkTRRRcVS.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/lunes-caotico-nueva-york-huelga-lirr-deja-trenes-250000-pasajeros-llegar-manhattan-18-mayo-2026_0_4REI11Jltp.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/malas-noticas-texas-dmv-cierra-puertas-migrantes-indocumentados-impide-registrar-autos_0_dS3fovXdUU.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/malas-noticias-nueva-york-sindicato-transporte-denuncia-mta-dejo-servicio-autobuses-fallas-criticas-frenos_0_RSsuMTaqHM.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/medida-oficial-cambian-leyes-estacionamiento-aumentan-restricciones-california_0_T2kTTHEeUL.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/medida-oficial-confirmada-limites-velocidad-carreteras-estatales-carriles-aumentaran-1-julio_0_0VfuiSU3RG.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/megaproyecto-promete-cambiar-transporte-california-ley-impedir-publico-entere-detalles-claves_0_kBWVh39lFr.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/metro-nueva-york-renueva-flota-lineas-modernos-vagones-r211_0_JgnH1FIF5X.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/mexico-empresarios-propusieron-llevar-800-trabajadores-volkswagen-fabricar-olinia-auto-electrico-100-costara_0_qAZZ88JQJp.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/modernizacion-historica-metro-nueva-york-lineas-beneficiaran-compra-2390-vagones-nuevos_0_qgc8mJiRqE.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/mta-admitio-insolito-motivo-retrasos-metro-nueva-york_0_oZM7jPyA4k.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/multas-transito-chicago-2025-camaras-nuevas-sanciones-duras_0_y0VtWtOF2f.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/newsom-desafia-trump-descuentos-3500-dolares-comprar-autos-electricos-california_0_0jcEUnF2Xu.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/novedades-nueva-york-ciudad-instala-nuevos-semaforos-importante-calle-staten-island_0_5QmYkgtBG5.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/nueva-ley-california-firmada-gavin-newsom-cambio-clave-venta-alcohol_0_gPpMWECy0d.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/nueva-ley-estados-unidos-multara-conductores-350-dolares_0_wMk18bMwEL.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/nueva-ley-florida-licencias-conducir-firmada-desantis_0_6HpuLK6SUO.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/nueva-york-refuerzan-controles-colectivos-buscan-frenar-perdidas-millonarias_0_4iFAa6xsVp.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/nuevas-reglas-nueva-york-endurece-accesos-subte-combatir-evasion-tarifas_0_qOoTocfblq.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/obra-metro-nueva-york-avanza-mejoras-11-lineas-clave-trabajos_0_TLn8p5DR7O.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-california-advierten-modificar-bicicleta-electrica-vaya-rapido-puede-traer-multas-problemas-legales_0_f1FOwmfKrI.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-confirmado-california-devuelve-3750-dolares-compren-auto-electrico-primera-vez-siempre-superen-monto_0_i0tcUayVOu.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-confirmado-desantis-florida-anuncia-aceleracion-proyecto-urbanistico-56-millones-dolares-daytona-beach-listo_0_PNTgk1LHNm.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-confirmado-dmv-nueva-york-revisara-caso-caso-infracciones-exceso-velocidad-puede-suspender-licencias-conducir-nuevo-sistema-puntos_0_JOoyJQYhl1.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-confirmado-hochul-anuncio-35-millones-dolares-entidades-instalen-operen-cargadores-vehiculos-electricos_0_dAcmqqcYN3.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-confirmado-newsom-anuncia-2700-millones-dolares-transformar-transporte-california-150-proyectos_0_H1Iq0jUM2z.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-confirmado-nueva-york-acelera-autobuses-mamdani-inicia-obra-clave-manhattan-beneficiara-65000-pasajeros-dia_0_GXfKLInl07.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-confirmado-nueva-york-instala-nuevas-camaras-semaforos-600-intersecciones-registrar-multas-trafico_0_YyvF1DZG2P.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-confirmado-ron-desantis-ordena-retirar-camaras-flock-autopistas-florida-1-octubre-control_0_4v69TcKA6t.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-dice-ley-recibir-multa-dui-consumo-alcohol-manejando-ebike-florida_0_DjWYTsCkas.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-dmv-revisara-caso-caso-confiscara-vehiculos-licencias-conducir-todas-personas-encuentren-lista-infractores_0_ATFdrTayc9.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-entra-vigor-california-nueva-ley-bicicletas-electricas-menores_0_sCDBcJ9a45.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-florida-prueba-taxis-voladores-electricos-desantis-confirmo-planea-abrir-rutas-termine-2026_0_0xPQCch5if.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-gavin-newsom-firma-ley-autoriza-prestamo-emergencia-590-millones-dolares-bay-area-transit_0_B3GjZRhdRJ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-kathy-hochul-anuncio-inversion-58-millones-dolares-modernizar-carreteras-aeropuerto-republic-long-island_0_TGbYXZQPpN.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-mamdani-inaugura-nueva-york-primer-carril-exclusivo-autobuses-avenidas-transitadas-bronx_0_BcHyk5FUsH.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-miami-dade-aumenta-pasaje-transporte-publico-servicios-gratuitos-fecha_0_fo6KkAtbTz.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-nueva-york-35-millones-dolares-disponibles-instalar-cargadores-vehiculos-electricos_0_S01u3LBDbb.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-nueva-york-amplia-servicio-gratuito-autobuses-conecta-hudson-valley-metro-north_0_acryPR2m43.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-nueva-york-reabre-tunel-east-river-14-anos-supertormenta-sandy-recupera-capacidad-total-trenes_0_LsY5sLjdUP.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-orden-gobierno-revisaran-caso-caso-quitaran-licencia-conducido-usando-telefono-celular_0_jcAYCZxO5a.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-proyecto-ley-federal-beneficia-ebikes-transporte-publico-eeuu_0_ACgQFfuubb.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/oficial-texas-significa-marco-rojo-senales-velocidad-podria-costarte-multa_0_NLVVxdypYs.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/orden-newsom-california-acelera-modernizacion-transporte-publico-estado_0_XizmvuIzXg.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/pareja-paso-noche-tren-nocturno-extrano-estados-unidos-pagaron-1200-dolares-evitar-trafico-grabaron-ocurrio-despues_0_W9gyIv5MUJ.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/peligran-licencias-conducir-comerciales-extranjeros-estados-unidos-razon_0_IMs5XUkNBD.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/sanciones-oficiales-fmcsa-gobierno-pondera-castiga-infracciones-choferes-licencias-conducir-comerciales-eeuu_0_BWEdu1843w.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/senal-transito-slippery-when-wet-significa-espanol_0_gJZK0t3PWf.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/servicio-transporte-texas-2025_0_NwUhEQu2uB.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/significa-linea-amarilla-continua-discontinua-ruta_0_PwL4gZrTaZ.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/significa-linea-blanca-continua-pavimento-prohibicion-cambiar-carril_0_ay3IDf2Tva.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/significa-nueva-senal-transito-animal-aviso_0_ojcng0zIMN.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/significa-nueva-senal-transito-flecha-blanca-fondo-negro_0_Pv5BZqBI75.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/significa-senal-lane-shift-desplazamiento-carriles-causa-congestion-zonas-obra_0_KWUje7Q9YO.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/significa-senal-transito-all-way-stop-espanol_0_4ogdSpGW2p.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/significa-senal-transito-keep-right-except-to-pass-espanol_0_xUIMs5Bcx9.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/significa-usa-senal-transito-road-narrows_0_oWIBZQSFrv.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/significa-ver-tela-blanca-colgando-ventana-auto-ruta_0_mAnNXIghuU.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/significan-senales-transito-diferencia_0_hIoWJFmBDv.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/surfeo-trenes-peligrosa-tendencia-cobro-vida-adolescentes-nueva-york_0_95az4Yz026.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/tren-bala-california-promesa-ambiciosa-gavin-newsom-pende-hilo-2026_0_d8hjznGPbQ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/tren-rapido-eeuu-inaugurara-28-agosto-reservar-asiento_0_NUYL0p5iu0.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/uber-ofrece-usd-4000-conductores-nueva-york-california-condicion-cobrar-bono_0_9pxfBU5a5r.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/ves-peaton-baston-blanco-cruzando-calle-debes-hacer_0_olIJvPJUa7.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/viajar-metro-nueva-york-igual-drastica-medida-mta-beneficio-historico_0_Oz9KZMqZSo.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/viaje-ambicioso-tren-eeuu-ruta-uniria-angeles-nueva-york-72-horas_0_P5GuYHiMH2.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/vuelven-aumentar-tarifas-citi-bike-nueva-york-costaran-ahora-bicicletas-compartidas_0_JF7An8GA6H.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/zohran-mamdani-alcalde-nueva-york-defendio-primer-carril-exclusivo-autobuses-bronx-significa-tiempo-atrapados-transito_0_C8gQv8f7oI.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/estados-unidos/zohran-mamdani-confirmo-termino-construccion-carril-exclusivo-buses-bronx_0_YwVtuibmNr.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/fama/furia-mercedes-ninci-luego-quisieran-echar-cubria-medida-fuerza-vayan-buscar-chorros_0_c6HuFOPJRf.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/home/suspendieron-medidas-fuerza-subte_0_S18VBsD5Pmg.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/ahorran-subsidios-controles-colectivos_0_BJLaV0YYM.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/alza-dolar-aumenta-40-precio-coches-colectivos_0_Hy7XJsYb7.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/aumentos-transporte-claves-cambios-anunciara-gobierno_0_Bk7Pbht7G.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/colectivo-caro-pais-bahia-blanca-17-30_0_BJLQ2f27f.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/colectivos-cordoba-llevan-dias-paro_0_BybVUitGW.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/descuentos-50-segundo-viaje-75-tercero_0_HJYtoBqQz.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/dietrich-anuncio-aumentos-66-trenes-colectivos-subtes-viven-lejos-pagaran-ahora_0_rJh-dTq7z.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/economia/aumento-transporte-dietrich-confirmo-bajaran-subsidios_0_ByFGG3imf.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/economia/aumento-transporte-divide-suba-trenes_0_SyED189mM.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/economia/aumento-transporte-queda-tarifa-social_0_ByqWjcsmf.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/economia/aumentos-transporte-publico-costaran-boletos-tren-subte-colectivo_0_Hki7MLqmG.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://greensavers.sapo.pt/time-distingue-a-portuguesa-pollen-entre-as-melhores-invencoes-de-2026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/tis-lidera-projeto-europeu-shift2sustain-para-acelerar-a-mobilidade-urbana-sustentavel/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/torrestir-lanca-plataforma-interna-de-mobilidade-partilhada-para-cerca-de-3-000-colaboradores/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/tour-deurope-coloca-combustiveis-renovaveis-no-roteiro-do-transporte-da-ue/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/transportes-europeus-estao-desajustados-e-pouco-inclusivos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/travoes-pneus-e-pavimento-sao-principal-fonte-de-poluicao-rodoviaria/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/uber-lanca-projeto-piloto-na-margem-sul-para-promover-a-utilizacao-do-comboio-e-barco-nas-deslocacoes-para-lisboa/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/universidade-de-aveiro-apresenta-prototipo-de-bicicleta-inteligente-para-aumentar-seguranca-dos-ciclistas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/veiculos-eletricos-podem-ajudar-a-estabilizar-redes-com-energias-renovaveis/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/accountability/a-group-of-young-people-just-forced-hawai%ca%bbi-to-take-major-climate-action/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://grist.org/accountability/a-texas-congressman-is-quietly-helping-elon-musk-pitch-a-760m-plan-to-build-tunnels-under-houston-to-ease-flooding/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://grist.org/accountability/abandoned-texas-oil-wells-are-blowing-out-the-state-wont-fix-them/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/accountability/chicago-lead-pipe-replacement-map-health/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/accountability/chicago-teachers-want-climate-solutions-next-contract/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://grist.org/accountability/new-mexico-abandoned-oil-wells-infrastructure-bill/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/accountability/the-recycled-plastic-in-your-shoes-shirts-and-bags-its-still-destined-for-the-landfill/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/accountability/train-derailments-business-usual-railroad-industry/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/accountability/why-is-it-so-unusually-expensive-to-replace-lead-pipes-in-chicago/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/agriculture/in-michigan-not-so-sunny-prospects-for-solar-farms/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/agriculture/the-former-dumping-ground-that-became-a-flourishing-food-ecosystem/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://grist.org/article/blue-bird-school-bus-union-ev/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/article/bp-tesla-ev-charging/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/article/could-your-next-car-be-an-e-bike/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/article/electric-vehicles-are-here-how-can-we-make-them-equitable/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://grist.org/article/google-maps-now-shows-the-lowest-carbon-route-for-car-journeys/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/article/in-maricopa-county-an-electric-school-bus-brings-power-to-the-people/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/article/mobility-justice-how-cities-are-rethinking-public-transportation-after-covid/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/article/robbing-fossil-fuels-infrastructure-plan/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://grist.org/article/the-first-100-biden-blows-the-door-open-to-offshore-wind/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/article/usps-postal-service-plan-buy-gas-powered-vehicles-biden-all-electric-fleet/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/article/whats-the-true-cost-of-an-induction-stove/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://grist.org/ask-umbra-series/i-hate-cars-should-i-learn-to-drive-anyway-climate/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://grist.org/buildings/balcony-solar-is-taking-state-legislatures-by-storm/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/buildings/bellingham-washington-natural-gas-ban-building-electrification/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/buildings/berkeleys-gas-ban-is-all-but-dead-what-does-that-mean-for-other-cities/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/buildings/blocpower-promised-to-help-electrify-ithaca-now-it-has-ended-its-support/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/buildings/embracing-a-wetter-future-the-dutch-turn-to-floating-homes/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://grist.org/buildings/he-wanted-to-get-his-home-off-fossil-fuels-there-was-just-one-problem/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/buildings/how-germany-outfitted-half-a-million-balconies-with-solar-panels/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/buildings/in-michigan-a-new-housing-project-shows-that-sustainable-development-isnt-only-for-the-rich/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://grist.org/buildings/the-secret-ingredient-in-paris-green-public-housing/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://grist.org/business/clean-energy-tax-credits-transferable-markets-inflation-reduction-act-repeal/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/business/public-ev-chargers-are-good-for-the-planet-theyre-also-good-for-business/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/business/solar-apprenticeships-give-virginia-students-a-head-start-on-clean-energy/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://grist.org/business/this-brooklyn-bagel-shop-is-saving-money-with-plug-in-batteries/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/business/what-will-it-take-to-get-companies-to-embrace-reusable-packaging/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/cities/ann-arbor-michigan-creating-its-own-renewable-energy-utility/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/cities/as-nations-lag-on-climate-action-cities-are-stepping-up/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://grist.org/cities/baltimore-church-solar-battery-resiliency-hub/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/cities/be-very-careful-where-you-build-that-seawall/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/cities/black-chicago-biking-disparities-infrastructure/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/cities/california-cities-ban-new-gas-stations-big-oil-backlash/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/cities/cities-are-rehearsing-for-deadly-heat-will-it-help-when-disaster-comes/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/cities/denver-ebike-rebate-program/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/cities/desperate-for-shade-on-your-walk-theres-almost-an-app-for-that/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/cities/london-fining-polluting-cars-more-active-kids/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/cities/mayors-climate-action-personal-cleveland/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://grist.org/cities/monitoring-a-sea-of-trucks-in-chicago/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/cities/new-epa-auto-emissions-standards-are-stronger-than-what-was-proposed/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/cities/nyc-may-ban-e-bikes-in-public-housing-following-a-spate-of-fires/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/cities/nycha-flooding-stormwater-climate-adaptation-sandy-ida/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/cities/pocket-gardens-the-tiny-urban-oases-with-surprisingly-big-benefits/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://grist.org/cities/road-salt-is-imperiling-us-waterways-states-might-have-a-solution/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/cities/seattle-social-housing-climate-solution-ballot-initiative-proposition-1a/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://grist.org/cities/secret-solution-biden-climate-law-urban-trees/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/cities/study-twins-make-america-walkable-again/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/cities/superstorm-sandy-hurricane-new-york-city-manhattan-flood-barrie/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/cities/tampa-wanted-renewable-energy-resolution-florida-lawmakers-made-sure-it-couldnt-gas-ban-preemption/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/cities/the-promises-and-challenges-of-the-philippines-new-climate-resilient-city/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://grist.org/cities/urban-trees-arent-just-nice-scientists-say-theyre-mandatory/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/cities/what-is-the-best-use-for-old-railroad-tracks-new-yorkers-have-opinions/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/cities/world-cup-host-cities-bet-on-transit-improvements-that-outlast-the-tournament/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/climate-energy/a-proposal-to-make-cargo-ships-pay-for-pollution-is-making-waves/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/climate-energy/biden-orders-federal-government-to-become-carbon-neutral-by-2050/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://grist.org/climate-energy/how-changes-to-hawai%ca%bbis-home-battery-program-could-hinder-its-clean-energy-transition/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/climate-energy/puerto-ricans-are-powering-their-own-rooftop-solar-boom/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/climate-energy/sustainable-aviation-fuel-is-here-but-still-has-miles-to-go/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/climate-energy/switching-to-an-electric-car-saves-money-unless-youre-poor/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/climate-energy/the-feds-move-to-speed-up-development-of-wind-and-solar-on-public-land/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/climate-energy/white-house-3-billion-solar-power-puerto-rico/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/climate/7-million-californians-live-near-oil-and-gas-wells-this-bill-could-change-that/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/climate/ikeas-ambitious-plan-to-make-its-cheap-furniture-last-forever/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://grist.org/climate/lessons-from-new-york-what-makes-a-community-turn-against-climate-adaptation/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/climate/one-solution-to-fight-climate-change-fewer-parking-spaces/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/climate/the-true-cost-of-shipping-junk-across-ocean-walmart-target/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/cop28/at-cop28-a-raft-of-initiatives-to-reduce-methane-include-a-long-awaited-epa-rule/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/culture/how-one-soccer-team-makes-climate-progress-its-goooal/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://grist.org/culture/new-climate-power-commercial-badass/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://grist.org/culture/walking-americas-car-centric-hellscape/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/drought/cities-want-more-trees-drought-is-complicating-their-efforts/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/economics/after-a-decade-of-failures-washington-state-passes-a-cap-on-carbon-emissions/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://grist.org/economics/can-a-tiny-clothing-company-force-the-shipping-industry-to-clean-up-its-act/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://grist.org/economics/georgias-forestry-industry-is-in-crisis-one-solution-could-be-in-your-medicine-cabinet/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/economics/used-evs-have-never-been-cheaper-but-are-they-a-good-deal/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://grist.org/economics/washington-state-cap-and-invest-california-lessonsit-works/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://grist.org/energy/1-7-billion-american-made-evs-explained-secretary-energy/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/energy/a-california-bill-could-help-make-evs-a-blackout-solution/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/energy/a-heat-wave-hit-new-englands-grid-clean-energy-saved-the-day/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/a-huge-battery-has-replaced-hawaiis-last-coal-plant/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/a-new-gas-line-or-cash-to-electrify-california-lets-households-choose/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/a-rural-idaho-county-banned-renewables-its-having-second-thoughts/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/a-solution-to-data-center-backlash-put-them-in-oil-fields/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/a-startup-promised-45000-ev-jobs-to-struggling-towns-theyre-still-waiting/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://grist.org/energy/a-stronger-electricity-grid-is-crucial-to-cutting-carbon-does-that-make-it-green/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/a-swarm-of-solar-bees-are-coming-to-western-north-carolina-community-hubs/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/after-a-four-year-campaign-new-york-says-yes-to-publicly-owned-renewables-strong/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/as-fossil-fuel-plants-face-retirement-a-puerto-rico-community-pushes-for-rooftop-solar/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/as-millions-of-solar-panels-age-out-recyclers-hope-to-cash-in/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/balcony-solar-took-off-in-germany-why-not-the-us/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/biden-clean-energy-projects-transmission-lines/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/biden-wants-to-build-500000-ev-charging-stations-where-will-they-all-go/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/energy/california-ev-wave-highlights-challenges-for-utilities/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/energy/california-just-debunked-a-big-myth-about-renewable-energy/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/california-lawmakers-are-ready-to-decarbonize-the-shipping-industry-the-technology-isnt-there-yet/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://grist.org/energy/california-sides-with-big-utilities-trimming-incentives-for-community-solar-projects/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/cow-manure-could-be-the-next-data-center-fuel/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/doe-commits-450m-to-install-rooftop-solar-for-highest-need-puerto-ricans/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/electric-car-batteries-with-5-minute-charging-times-produced/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/energy/ev-batteries-stationary-storage/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/farmers-who-graze-sheep-under-solar-panels-say-it-improves-productivity-so-why-dont-we-do-it-more/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/ferc-transmission-rule-electricity-grid/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://grist.org/energy/gasoline-is-cheap-right-now-but-charging-an-ev-is-still-cheaper/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://grist.org/energy/green-incentives-usually-help-the-rich-heres-how-the-build-back-better-act-could-change-that/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://grist.org/energy/green-methanol-maersk-shipping-fuel/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://grist.org/energy/gridlocked-these-policies-might-put-bidens-transmission-infrastructure-plans-on-hold/",
+      "motivo": "otro_track_ambiental"
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.clarin.com/ieco/economia/cambian-forma-pagar-subsidios-colectivos_0_SkZgk-WnZ.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/economia/daran-creditos-renovacion-colectivos_0_SkOKT7znG.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/economia/desembarco-chino-fabricar-buses-electricos-contaminan_0_B1yeDoq2f.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/economia/empresas-espanolas-analizan-invertir-ferrocarriles_0_S13h6wC-X.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/economia/frenan-construccion-tunel-ferroviario-julio_0_Bkk0FcdIz.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/economia/funcionaran-cargadores-autos-electricos_0_BJLgRlGW-.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/economia/gobierno-confirmo-aumento-colectivo-tren-subte-previsto-junio_0_H1Kdi8h0G.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/economia/guillermo-dietrich-ano-proximo-autos-electricos-argentina_0_HJc42CZ1M.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/economia/guillermo-dietrich-podra-clausurar-ramales-ferroviarios_0_r10OYqgdb.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/economia/presentan-primer-proyecto-fomentar-produccion-uso-autos-electricos_0_HJJlJtEOZ.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/economia/primera-vez-12-anos-subsidios-transporte-superaran-energia_0_Hy65w5tPM.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/economia/vendieron-millon-vehiculos-electricos-mundo-2017_0_ByOVyfnyX.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/economia/volvo-solo-producira-autos-ecologicos-2019_0_BJTiAtqVb.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/edesur-instalo-primera-estacion-carga-electrica-autos_0_HJJMbvpZM.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/empresa-rusa-abre-planta-fabrir-autopartes-ferrocarriles_0_HJSC0rW3b.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/gobierno-define-implementar-aumento-colectivos_0_rkKV6ZsGM.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/gobierno-porteno-quiere-bus-electrico-linea-colectivos_0_SJXKNRpWf.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/instala-canadiense-bombardier_0_Skvb1X6rf.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/lanzan-mega-licitacion-comprar-500-coches-trenes_0_ryUklLOsW.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/luz-verde-ypf-edesur-carguen-electricidad-autos_0_SkPzK3BMG.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/sistema-sube-dia-viajan-millones-personas-40-hace-trasbordo_0_BJKDYtTXM.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/transporte-posterga-contratos-us-000-millones_0_rJv0Q5dx7.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ieco/vienen-autos-electricos_0_SJnClGIgW.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/industria/fabrica-autosustentable_0_r1el5Fvme.html",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/1-marzo-trenes-saber-paro-dia-ferroviario_0_UJpnmhHOPg.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/argentina-tren-larga-distancia-sorprende-nuevo-recorrido-paradas_0_g9McRM67x0.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/atencion-pasajeros-20-enero-cambia-recorrido-historica-linea-colectivos-conectar-tren_0_rWhjRcnGGV.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/atencion-usuarios-lineas-colectivos-usadas-deja-circular-2026_0_FWxBZ5vy1h.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/aumenta-subte-queda-boleto-septiembre-2025_0_YdkOBfDJlq.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/boleto-estudiantil-2025-solicitar-beneficio-vuelta-clases_0_CKgy004AKg.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/buenos-aires-primera-parada-colectivos-aire-acondicionado_0_iRUXrw7pa4.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/cambio-nadie-esperaba-reemplazar-bateria-auto-electrico-podria-costar-arreglar-motor-combustion_0_UQD0t07yvU.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/cambios-linea-148-estudian-repartir-operacion-empresas_0_OkY5tmEY4U.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/cargar-sube-qr-subte-paso-paso_0_kiuF4OGhfd.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/cartel-dip-ruta-avisa-manejar-romper-auto_0_4nt4KVO6UZ.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/cierra-tren-costa-razones_0_GdPBDCuZCj.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/ciudad-argentina-invertira-usd-500-millones-tranvia-unira-norte-sur-10-minutos_0_0CdF3KwNGA.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/cobran-choferes-colectiveros-noviembre-2025-nuevas-escalas-salariales_0_GBk0pmr2ww.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/colectivo-gratis-guia-requisitos-obtener-reintegro-boleto_0_nI3OQraAHC.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/colectivos-hoy-cambia-servicio-partido-argentina-inglaterra_0_JMNHda47ZI.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/colectivos-hoy-funcionan-lineas-amba-viernes-10-abril_0_tBEERcG7h2.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/colectivos-hoy-jueves-31-octubre-funcionamiento-transporte-buenos-aires_0_IS9I1un0oN.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/colectivos-hoy-lineas-afectadas-martes-7-abril_0_7xbxUqiOqH.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/colectivos-subtes-trenes-1-mayo-funcionara-servicio-transporte-dia-trabajor_0_cwWkiMrayx.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/colectivos-trenes-subte-pasara-servicio-domingo-19-partido-argentina-espana_0_L7xfQAEdiX.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/comienza-funcionar-trambus-caba-recorrido-frecuencia-tarifa_0_5HksLbgPEK.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/cud-viajar-gratis-colectivo-tren-medios-transporte_0_uxufDnEtfK.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/cud-viajes-transporte-publico-gratis-personas-discapacidad_0_A6vwMasYty.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/descubri-pais-latinoamerica-mejores-viajes-tren-mundo-lugares-perderse_0_XiA9XVdKTN.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/descubri-viajes-tren-increibles-argentina-rutas-seleccionadas-inteligencia-artificial_0_rkDLeLYkRG.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/ecobici-hacer-registro-usar-bicicletas-gratis-caba_0_r9jyWxT5A1.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/ecobici-registrarse-usar-bicicletas-gratis-caba_0_gmSBEaZa0u.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/escapada-tren-patagonia-cuesta-viajar-trochita-septiembre-2026_0_l4HQVxj2Qo.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/esperaste-colectivo-paso-hacer-reclamo-celular-denunciarlo_0_f3wbB27OxX.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/fin-libre-deuda-registro-cambiara-buenos-aires-conductores-multas-pendientes_0_ufkN6nyFDY.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/funcionan-subtes-miercoles-20-noviembre-paro-horarios-lineas-afectadas-caba-hoy_0_5mLpY0hjrs.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/gobierno-elimina-trabas-centros-carga-autos-electricos-cambia-nueva-medida_0_8BPLnyn3C9.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/hacer-frenos-automovil-fallan-repentinamente-guia-salvar-vida_0_2lkGt0iMn6.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/jubilados-podran-viajar-gratis-subte-dni-requisito-acceder-beneficio_0_cgrwwPMSsa.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/lago-rosa-parece-fantasia-esconde-mineral-valioso-cruzado-diariamente-tren_0_3QsNx6Jht6.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/linea-colectivo-llega-aeroparque-nuevo-recorrido_0_a3WFLfZgyo.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/linea-sale-constitucion-vuelve-recorrido-extrano-buenos-aires_0_SbAcqRM4VF.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/linea-subte-nueva-argentina_0_TkHBaT4RcO.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/lineas-adhieren-paro-colectivos-31-octubre-funcionamiento-transporte-jueves-buenos-aires_0_lCwTVeMj9C.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/lineas-afectadas-paro-trenes-18-diciembre_0_v5hM8CNGDb.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/lineas-funcionaran-paro-colectivos-31-octubre_0_IQ8qiKNFCJ.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/llega-nuevo-sistema-transporte-ciudad-buenos-aires-trambus-paga-pasaje_0_XRAiWHiCPo.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/nueva-app-seguimiento-tiempo-real-colectivos-subtes-trenes_0_pIRueGa0Eb.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/nueva-ley-transito-cambios-vtv-precio-lugares-realizarla-buenos-aires_0_NVNEbkoTwe.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/nueva-linea-f-subte-arrancan-obras-pasara-demorara-construccion_0_WFCwQ5Eom4.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/nuevas-formas-pago-transporte-manera-funcionara-sube-aplican-descuentos_0_HVgpa1yvgi.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/nuevo-aumento-transporte-septiembre-costaran-colectivo-subte-tren-amba_0_usVh3WDeCn.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/nuevo-recorrido-linea-55-cambia_0_UyayafrESt.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/nuevo-sistema-transporte-promete-unir-norte-sur-ciudad-buenos-aires-tiempo-record_0_hEgrdnoUWF.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/nuevo-trambus-buenos-aires-recorrido-nueva-pompeya-aeroparque-costara-viajar_0_9mHul66fAH.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/nuevos-coches-subte-compro-ciudad-llegan-lineas-circularan_0_d8AAR7XrTA.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/nuevos-radares-autovia-2-equipos-instalara-aubasa_0_pM5CbPvd2N.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/pagar-colectivo-tarjeta-celular-paso-paso_0_a1HQmnq4iN.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/pais-latinoamerica-dejo-eeuu-ranking-viajes-tren_0_oxifvbQelE.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/paises-latinoamerica-revolucionando-transporte-publico-similitudes-primer-mundo_0_Mvdg1OaRRE.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/paro-colectivos-amba-lineas-servicio-hoy_0_OVZJ61zSM6.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/paro-colectivos-buenos-aires-hora-lineas-afectadas-medida-16-enero_0_XvukfchsLQ.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/paro-colectivos-lineas-adhieren-martes-9-diciembre_0_4CNLhvHqSC.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/paro-colectivos-manana-hora-comenzaria-podria-durar_0_TkzhnagGA6.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/paro-colectivos-martes-6-mayo-lineas-afectadas_0_1Pf5Pr8lDv.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/paro-colectivos-reclama-uta_0_t3xMMu9ywq.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/paro-colectivos-viernes-28-marzo_0_iAA7pRH6hK.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/paro-general-36-horas-cgt-abril-fecha-afectara-transporte_0_DtbBOoKytN.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/paro-nacional-trenes-hoy-ramales-paran-martes-28-enero_0_XnuilhNMPZ.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/paro-trenes-hora-empieza_0_YfwSbZ0WFG.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/paro-trenes-lineas-funcionan-servicio-5-febrero_0_05D40UbVID.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/pasa-retiro-historica-linea-colectivo-conecta-matanza-caba-cambio-recorrido_0_3DJGEeIMBh.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/pase-subte-jubilados-paso-paso-acceder-beneficio_0_iPusUAxo46.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/prioridad-cruce-t-normativa-transito_0_56mzKgeK59.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/recorrio-100-km-desierto-hizo-ciclista-transformo_0_99iDNNCZzL.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/registrar-equipaje-micros-larga-distancia-requisitos_0_5s67NbHkPp.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/revolucion-ferroviaria-funcionara-tunel-transatlantico-conectara-america-europa_0_Cmk0JYSJL5.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/saldo-negativo-tarjeta-sube-aumentos-agosto-subte-colectivo_0_O1WqL2hC4a.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/sube-mayo-2026-dinero-presta-tarjeta-quedas-saldo_0_1R3V2S3wzL.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/sube-octubre-2025-saldo-negativo-habilitado-funciona_0_aPORB8fAbX.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/sube-van-funcionar-descuentos-viajar-tren_0_uHnQ9dC8M5.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/subte-caro-septiembre-costara-boleto-pagaran-2500_0_0glviuY4vU.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/subte-colectivos-trenes-lunes-25-mayo-feriado-funcionara-transporte-publico_0_CCih5sCBUu.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/subte-d-cambia-horarios-hoy-motivo-funcionara-pasada-medianoche_0_1IcXxmPRET.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/subte-gratis-jubilados-acceden-beneficio-quedan-afuera_0_GzA1urdKQ3.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/subte-gratis-viajar-forma-gratuita-sos-jubilado_0_8jUDtnPppz.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/subte-hoy-estado-funcionamiento-lineas-b-c-d-h-6-marzo_0_3lkXo8AdLF.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/subte-viajes-hacer-obtener-descuento-40-pasaje_0_aYBx7z63DL.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/tarjeta-sube-podes-viajar-saldo-negativo-junio-2025_0_onc867ydvA.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/transporte-publico-3-empresas-colectivos-enfrentan-cambios-clave-conurbano_0_9dhgomSACC.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/transpuntano-app-saber-llega-colectivo-horarios-lineas_0_PZ7UQ29DSo.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/tren-emblematico-patagonia-fechas-temporada-invernal-tenes-saber-viajar-trochita_0_GU3lDAnDiv.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/tren-largo-mundo-7-kilometros-82-mil-toneladas-cruzan-desierto_0_ZdRWOGaZUC.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/tren-mitre-vuelve-funcionar-limitado-servicio_0_uTDYjDLKsx.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/tren-mitre-vuelve-funcionar-normalidad_0_zLYd696KnL.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/tren-sarmiento-dias-funcionara-octubre-reanuda-servicio_0_l3DvbjlsRo.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/tren-sarmiento-servicios-especiales-sabado-3-domingo-4-peregrinacion-lujan-horarios_0_G2AgOqdmfm.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/tren-sarmiento-sumo-paradas-servicio-diferencial-horarios-cuesta_0_MJzkHMz3Df.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/trenes-boletos-larga-distancia-noviembre-descuentos-especiales-anuncios_0_AObR1NMYNw.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/trenes-buenos-aires-estacion-pasajeros_0_S6bRHrrwJc.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/trenes-mar-plata-verano-2025-nuevos-horarios-frecuencias-salen-pasajes_0_emiin2uKbE.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/trenes-subtes-jueves-31-octubre-paro-colectivos_0_f0jHfuy6Wy.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/une-puntos-clave-buenos-aires-colectivo-recorrido-largo-amba_0_91s4gCCHXb.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/unico-pais-latinoamerica-transporte-publico-gratis-lugar-trata_0_dTfxu3AF2N.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/viajar-buenos-aires-funciona-subte-colectivos-reemplazan-linea_0_Ji6sXOXhV5.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    }
+  ]
+}

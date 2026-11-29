@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.infocampo.com.ar/transporte-de-cargas-el-gobierno-tomo-una-medida-que-trae-alivio-para-los-productores/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/agencias/interrumpidos-los-trenes-entre-fix-tarragona-y-fabara-zaragoza-por-una-averia-en-subestacion-nid31082025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/agencias/puente-admite-una-tormenta-perfecta-en-la-calidad-de-los-trenes-que-preve-revertir-con-inversiones-nid01092025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/agencias/restablecida-la-circulacion-de-los-trenes-entre-figueras-tarragona-y-fabara-zaragoza-nid31082025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/agencias/suspendida-la-circulacion-de-trenes-en-el-tramo-puertollano-calatrava-de-la-linea-de-alta-velocidad-nid30082025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/adios-a-la-nafta-esto-cuesta-llenar-la-bateria-de-un-auto-electrico-en-argentina-en-2026-nid22012026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/arca-facilita-la-gestion-para-importar-autos-electricos-con-arancel-0-que-modelos-llegan-y-cuanto-nid09052025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/auto-propio-o-viajes-por-aplicacion-un-estudio-calculo-que-conviene-segun-cuanto-se-usa-nid04112026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/autocine-hamburguesas-y-robots-la-revolucionaria-propuesta-de-una-automotriz-que-capta-los-ojos-del-nid05102025/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/autos-electricos-llega-a-la-argentina-el-gigante-chino-byd-nid21052025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/buscan-construir-un-puente-dorado-y-con-jardin-incluido-para-redefinir-la-experiencia-del-transporte-nid10022026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/cada-vez-menos-gente-usa-el-colectivo-pero-avanza-una-nueva-tecnologia-para-modernizarlos-nid24082026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/cambian-la-ley-de-transito-de-cordoba-modifican-uso-de-luces-penas-y-faltas-nid05012026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/cargar-mal-la-bicicleta-en-el-auto-puede-generarte-una-multa-nid25042026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/claudio-damiano-especialista-en-movilidad-los-autos-electricos-duran-mas-que-los-nafteros-nid24092026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/como-es-manejar-un-auto-electrico-desde-buenos-aires-hasta-cordoba-nid13122024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/como-funcionan-las-bicisendas-portenas-y-cuanta-gente-la-usa-a-diario-nid21082025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/construyeron-una-autopista-que-funciona-como-en-los-celulares-y-promete-transformar-al-transporte-nid30102025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/crisis-de-colectivos-en-san-isidro-el-conflicto-y-la-solucion-que-plantea-la-municipalidad-nid05052026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/crisis-de-ormuz-los-autos-electricos-evitaron-importaciones-de-petroleo-por-us20000-millones-nid14102026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/cual-es-la-transformacion-que-cambiara-el-transporte-segun-el-ceo-regional-de-una-importante-nid31032026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/cual-es-la-vida-util-de-los-autos-electricos-segun-especialistas-nid31102025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/cuales-son-los-autos-electricos-e-hibridos-que-llegan-sin-impuesto-a-la-argentina-nid28072025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/cuanto-cuesta-cargar-un-auto-electrico-en-2026-nid11022026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/cuanto-cuesta-cargar-un-auto-electrico-en-argentina-en-casa-en-el-trabajo-y-en-cargadores-publicos-nid25062026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/cuanto-cuesta-cargar-un-auto-electrico-en-casa-este-mes-frente-a-llenar-el-tanque-de-nafta-nid17102026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/cuanto-cuesta-cargar-un-auto-electrico-en-casa-frente-a-llenar-el-tanque-de-nafta-este-mes-nid18082026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/cuanto-cuesta-cargar-un-auto-electrico-en-comparacion-con-llenar-el-tanque-de-nafta-nid23072026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/cuanto-cuesta-la-multa-por-estacionar-sobre-una-bicisenda-nid16032026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/de-80-a-8-minutos-la-ciudad-del-mundo-que-quiere-eliminar-el-transito-con-un-innovador-proyecto-nid04052025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/donde-estan-y-que-destinos-conectan-los-7-trenes-mas-rapidos-del-mundo-nid30112025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/el-boom-de-los-autos-electricos-anticipa-un-problema-para-la-reventa-dicen-los-expertos-nid13082026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/el-empresario-argentino-que-quiere-crear-la-primer-red-nacional-de-carga-de-autos-electricos-en-el-nid25062026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/el-gobierno-porteno-invertira-us1400-millones-para-transporte-en-los-proximos-anos-nid09102025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/el-negocio-que-crece-detras-de-las-apps-de-movilidad-y-prepara-una-inversion-de-us100-millones-nid06102026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/el-nuevo-medio-de-transporte-llegara-a-caba-y-tiene-un-plan-previsto-para-los-cortes-de-luz-nid14082026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/el-pais-en-el-que-los-autos-electricos-no-paran-de-crecer-cuenta-los-secretos-para-su-desarrollo-nid08032025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/el-subte-y-los-molinetes-asi-cambiaron-las-formas-de-pago-a-lo-largo-de-la-historia-entre-cospeles-nid05112024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/electricos/como-cargar-tu-auto-electrico-en-casa-nid06112025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/electricos/como-funcionara-el-nuevo-medio-de-transporte-que-comenzara-a-circular-el-ano-que-viene-nid15122025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/electricos/el-plan-de-las-grandes-ciudades-del-mundo-para-que-el-transporte-publico-no-contamine-al-ambiente-nid01072025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/electricos/la-historia-del-primer-taxista-que-se-animo-a-comprarse-un-auto-electrico-para-trabajar-nid30052026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/empezaran-a-operar-autos-a-control-remoto-la-tecnologia-que-promete-revolucionar-al-transporte-nid01042026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/empezo-a-operar-un-nuevo-medio-de-transporte-pionero-en-la-region-nid09022026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/envejecen-las-baterias-esto-es-lo-que-se-sabe-sobre-la-autonomia-de-los-autos-electricos-nid11022026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/estos-son-los-autos-electricos-chinos-que-se-pueden-comprar-en-argentina-en-2026-nid13022026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/la-cantidad-de-peatones-muertos-aumento-cerca-de-un-75-por-culpa-de-las-pickups-fullsize-y-los-suv-nid06072026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/la-nasa-busca-desarrollar-un-nuevo-medio-de-transporte-que-sea-mas-comodo-que-un-avion-nid15072026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/lanzan-al-mercado-el-primer-auto-volador-y-revolucionan-el-transporte-mundial-nid13052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/lanzaran-mas-de-100000-taxis-que-se-manejan-solos-y-prometen-revolucionar-al-transporte-global-nid07042026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/las-5-tendencias-que-haran-crecer-a-los-autos-electricos-nid19062025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/las-automotrices-prometen-colectivos-que-se-manejan-solos-y-autos-solares-para-2026-nid13012025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/las-estrategias-de-las-empresas-de-movilidad-luego-de-los-cambios-en-la-red-sube-nid26082026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/las-razon-por-la-que-quien-tiene-un-auto-electrico-dejara-de-tener-problemas-para-cargarlo-nid09022025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/las-razones-por-las-que-cada-vez-se-venden-mas-autos-electricos-e-hibridos-en-la-argentina-nid03022025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/licencia-de-conducir-virtual-esto-es-lo-que-dice-la-reforma-del-codigo-de-transito-nid04042025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/lo-que-nadie-cuenta-de-la-bateria-de-un-auto-electrico-cuando-pasa-los-100000-kilometros-nid03082026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/los-autos-electricos-se-prenden-fuego-con-mayor-facilidad-y-es-mas-dificil-apagarlos-nid15042026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/manejo-un-auto-electrico-porque-soy-pobre-el-fenomeno-automotriz-que-pretende-expandirse-a-todo-el-nid01072025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/mapa-de-cargadores-donde-se-puede-cargar-un-auto-electrico-en-abril-2026-en-el-pais-nid09042026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/mapa-de-cargadores-donde-se-puede-cargar-un-auto-electrico-en-marzo-2026-en-el-pais-nid10032026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/mapa-de-cargadores-donde-se-puede-cargar-un-auto-electrico-hoy-en-el-pais-nid12122025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/mapa-de-cargadores-donde-se-puede-cargar-un-auto-electrico-hoy-en-mar-del-plata-nid06012026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/movilidad-electrica-y-turismo-sustentable-viajar-a-la-costa-argentina-en-un-auto-electrico-ya-es-un-nid02022026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/movilidad-hibrida-y-conectada-de-la-mano-de-grupo-corven-chery-abre-una-nueva-etapa-en-la-argentina-nid18102025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/ni-el-auto-ni-la-moto-cual-es-el-medio-de-transporte-que-crecio-131-en-los-ultimos-anos-nid03062025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/nuevas-sanciones-las-claves-de-la-reforma-de-la-ley-de-transito-en-cordoba-nid18022026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/por-que-los-kilometros-no-cuentan-toda-la-historia-en-los-autos-electricos-nid15082026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/que-significa-la-nueva-senal-de-transito-de-un-auto-cubierto-con-lineas-negras-enmarcado-por-un-nid22042025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/que-significa-la-senal-de-transito-con-10t-nid16012025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/que-significan-las-senales-de-transito-con-circulo-rojo-y-como-diferenciarlas-nid18092024/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/que-son-los-bitrenes-la-innovacion-que-ya-usan-en-otros-paises-y-quieren-empujar-en-la-argentina-nid17052023/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/quienes-reciben-una-multa-de-945000-en-buenos-aires-por-incumplir-con-esta-norma-de-transito-nid27022025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/se-canso-de-manejar-en-transito-y-descubrio-una-forma-de-evadirlo-que-sorprendio-a-todos-nid19032025/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/se-puede-comprar-un-auto-electrico-usado-en-la-argentina-nid19032026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/sobrepaso-rutas-deterioradas-y-bitrenes-la-controversia-tras-la-decision-del-gobierno-y-el-impacto-nid25082025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/taxis-cuanto-se-puede-ahorrar-quien-trabaja-con-un-auto-electrico-en-comparacion-a-uno-naftero-nid01082026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/tendencias/asi-son-los-nuevos-colectivos-electricos-de-us200000-que-pronto-veras-en-la-ciudad-nid06022025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/tendencias/axion-energy-apuesta-a-digitalizar-el-abastecimiento-de-combustible-de-las-flotas-nid25082026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/tendencias/el-semaforo-de-cuatro-colores-como-funciona-este-invento-y-por-que-podria-mejorar-el-transito-nid03012026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/tendencias/movilidad-corporativa-el-servicio-de-flotas-al-que-ya-se-sumaron-mas-de-250-empresas-por-sus-nid18062026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/todos-los-cambios-que-se-hicieron-en-los-colectivos-de-la-ciudad-de-buenos-aires-nid30072025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/toyota-diseno-un-sistema-para-que-un-auto-electrico-se-pare-como-uno-manual-cuando-se-pasa-mal-un-nid12072026/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/transporte-corporativo-un-punto-clave-para-la-comodidad-y-seguridad-de-los-empleados-nid05062025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/un-especialista-derribo-mitos-sobre-los-autos-electricos-nid07102026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/un-medio-de-transporte-de-la-ciudad-de-buenos-aires-extendio-su-recorrido-nid13032026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/un-nuevo-medio-de-transporte-comenzara-a-circular-en-buenos-aires-como-sera-y-cuando-arranca-nid06102026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/un-nuevo-medio-de-transporte-empezara-a-circular-este-ano-y-ya-empezaron-las-obras-nid07012026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/una-aplicacion-de-movilidad-elimina-la-comision-para-los-taxistas-en-que-ciudades-estara-disponible-nid18092026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/una-automotiz-lanzo-un-concurso-para-disenar-a-la-movilidad-del-futuro-nid15102025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/una-por-una-las-senales-de-transito-su-significado-y-como-se-pueden-identificar-nid28042025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/vuelven-los-colectivos-a-san-isidro-se-aprobaron-los-recorridos-nuevos-tras-la-quiebra-de-una-nid21052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/autos/ypf-y-grupo-corven-una-nueva-alianza-que-revoluciona-la-movilidad-nid06122024/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/buenos-aires/esta-es-la-app-que-te-dice-en-tiempo-real-cuando-llega-tu-colectivo-nid27022026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/buenos-aires/una-clasica-linea-de-colectivos-extendera-su-recorrido-y-conectara-aeroparque-con-devoto-y-nunez-nid12012026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/comunidad/un-docente-restauro-130-bicicletas-para-que-los-chicos-de-una-escuela-rural-no-tengan-que-caminar-nid03012025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/comunidad/vivo-a-75-kilometros-de-la-escuela-el-transporte-que-conecta-a-chicos-del-monte-santiagueno-con-la-nid29092026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/cultura/volver-en-subte-nid19122024/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/deportes/automovilismo/roland-garros-y-la-movilidad-electrica-el-desafio-de-reinventar-un-clasico-con-pasion-y-tecnologia-nid06062025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/deportes/automovilismo/valtteri-bottas-piloto-de-f1-viajo-400-kilometros-en-bicicleta-para-llegar-al-gran-premio-de-nid07102026/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/IA/el-subte-tambien-se-podra-pagar-con-criptomonedas-nid29112024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/IA/la-nueva-forma-de-pagar-el-subte-abrio-la-competencia-y-ya-hay-promos-con-ahorro-para-viajar-por-la-nid19122024/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/IA/las-criptomonedas-llegan-al-colectivo-ahora-se-puede-pagar-con-pesos-dolar-cripto-o-bitcoin-nid14072025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/IA/ni-un-auto-ni-un-robot-tesla-lanzo-una-bicicleta-para-chicos-de-us225-nid20072026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/aumenta-el-transporte-en-septiembre-cuanto-costara-viajar-en-colectivo-tren-y-subte-en-el-amba-nid31082026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/aumenta-el-transporte-publico-como-queda-el-boleto-de-colectivos-y-subte-a-partir-del-1-de-noviembre-nid31102026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/aumenta-el-transporte-publico-cuanto-cuesta-el-boleto-de-colectivo-en-el-amba-a-partir-del-miercoles-nid16062025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/aumentan-hoy-las-tarifas-de-trenes-y-colectivos-de-jurisdiccion-nacional-en-el-amba-nid18052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/aumento-de-boletos-este-es-el-precio-de-los-colectivos-en-el-amba-a-partir-de-julio-nid08072025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/aumento-de-colectivos-y-trenes-el-gobierno-aplicara-subas-de-hasta-18-mensual-desde-el-proximo-lunes-nid11052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/aumentos-de-febrero-transporte-servicios-alquileres-y-prepagas-vuelven-a-presionar-sobre-el-bolsillo-nid29012026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/aumentos-de-septiembre-cuanto-subiran-el-transporte-las-prepagas-los-colegios-y-los-alquileres-nid28082026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/bitrenes-hay-mas-camiones-de-alta-tecnologia-pero-en-rutas-antiguas-y-deterioradas-nid11052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/boleto-mas-caro-y-menos-colectivos-por-que-se-viaja-cada-vez-peor-en-buenos-aires-nid22042026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/boom-del-pago-sin-contacto-gracias-al-subte-ya-representa-el-74-de-las-transacciones-presenciales-nid02052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/campo/cosecha-record-y-rutas-colapsadas-los-puertos-del-gran-rosario-quedaron-atrapados-en-la-congestion-nid28042026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/campo/duro-diagnostico-advierten-que-la-falta-de-inversion-en-rutas-ferrocarriles-y-logistica-frena-el-nid10082026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/campo/en-alianza-con-el-camion-una-propuesta-para-la-privatizacion-de-los-trenes-pone-el-eje-en-una-nid27012026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/campo/preocupacion-empresaria-por-la-suba-del-gasoil-aumenta-el-costo-para-cosechar-y-en-el-transporte-hay-nid26032026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/campo/prototipo-crearon-una-mano-robotizada-que-imita-movimientos-y-promete-revolucionar-el-agro-y-ayudar-nid16032025/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/campo/tecnologias/expansion-internacional-una-plataforma-argentina-ya-presta-servicios-de-transporte-en-seis-paises-de-nid23022025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/campo/transporte-de-granos-el-gobierno-ata-la-carta-de-porte-al-sisa-y-endurece-los-controles-nid10022026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/campo/un-contundente-informe-advierte-sobre-una-cuenta-pendiente-del-transporte-fluvial-nid15062026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/comercio-exterior/cuanto-incide-el-transporte-en-el-costo-argentino-nid27042025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/cualquier-vehiculo-con-seguro-y-vtv-podra-prestar-servicios-de-transporte-urbano-nid10122024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    }
+  ]
+}

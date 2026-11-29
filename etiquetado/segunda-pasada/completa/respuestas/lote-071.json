@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/coventry-ciudad-motor-reino-unido-regresa-raices-ciclistas_0_dCqilnQek.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/crecen-30-robos-bicicletas-nueva-york_0_yw0jC_PHH.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/experiencia-futurista-viajes-taxis-roboticos-waymo_0_TYKhzZpr2x.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/ford-juega-futuro-territorio-tesla_0_XY1XzJC8S.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/formula-prueban-futuro-autos-electricos_0_S1IlTL1BQ.html",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/humanidad-paso-cerca-tener-autos-voladores-_0_a56wG81-c.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/londres-pide-pasajeros-favor-ponganse-auriculares-gracias_0_8r3AoqvYuH.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/manila-bicicleta-volvio-transporte-necesario-alto-riesgo_0_K1BSIT_qe.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/orlando-revela-planes-primer-centro-coches-voladores-ee-uu-_0_T9gjEut9y.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/pandemia-desata-furor-bicicletas-ee-uu-desabastecimiento_0_nO_T17fqp.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/paris-bicicleta_0_DFWxkxY3M.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/paris-ecologia-densidad-_0_cRIFkEWG.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/pionero-alquiler-bicicletas-crisis_0_ISkNhl9sjc.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/planes-evitar-embotellamientos-despues-cuarentena-coronavirus_0_rfd8TbAtr.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/polester-2-auto-electrico-combina-seguridad-sueca-toque-rebeldia_0_CBx6VLer_.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/relajante-raro-hermoso-viajar-colectivo-nueva-calle-14_0_FlLiaKJkE.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/temporal-frio-unidos-provoca-problema-inesperado-autos-electricos_0_cRN5ZXbTtS.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/tierra-ferrari-lamborghini-nuevo-limite-velocidad-30-kmh_0_DMxWp36VjH.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/tren-nightjet-opcion-viajeros-prefieren-experiencia-lenta_0_LWhrbX0nG.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/trenes-nocturnos-adorados-recuerdos-unen-paris-berlin-viena-llegaran-fin_0_fryz2QY5cB.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/vegas-prueban-tren-futuro_0_24SxDnHLO.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/vehiculos-autonomos-logran-gran-avance_0_CtLF-MbEn.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/next/colectivo-futuro-estafa_0_S1GvW-_NZ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/next/presentan-auto-electrico-capaz-conducir-calles-inundadas_0_Hy16e4UHz.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/next/primer-tren-impulsado-hidrogeno-obtiene-importante-premio-europa_0_HyKDopuLM.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/next/revelan-fecha-primer-vuelo-aerotaxi-uber_0_Hkc041jDG.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/next/taxi-volador-lilium-completo-primer-vuelo-piloto_0_BJAJMFvCl.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/next/tecnologia-promete-revolucionar-carga-autos-electricos_0_BkXbe55qz.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/novedades/iberia-renfe-lanzan-billete-avion-ave_0_Skjs0GKDXe.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/novedades/tren-tandil-independencia_0_HynB88tD7e.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/opinion/apertura-sube-beneficio-descentralizacion_0_iDOLqxODJT.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/opinion/aplanar-curva-movilidad-planificada_0_0P4BITf8j.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/opinion/ciudad-buenos-aires-autopista-trenes-transporte_0_rJBfF7Dqw7e.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/opinion/conflictos-oportunidades-transporte-publico_0_VWlkG48YB4.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/opinion/demoras-trenes-gran-batalla-derrotados_0_vD0HSVnYFK.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/opinion/desventuras-ciclista-buenos-aires_0_1Qv4WZB7sh.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/opinion/falta-derecho-plaza-once_0_vlc0cphbk6.html",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.clarin.com/opinion/futuro-rieles_0_wojwhuQ7N8.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/opinion/ineficiencia-desvario_0_ByBVqEogm.html",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.clarin.com/opinion/llega-transporte-calidad-florece-ciudad_0_76hH94LGTd.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/opinion/mata-velocidad_0_D2CsumsVjx.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/opinion/movilidad-sostenible-segura-derechos-humanos_0_36Zbb3-I.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/opinion/obras-publicas-transporte-urbano-valor-hacer_0_dDLx_26CU.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/opinion/prioridad-social-movilidad_0_71bzFg4S1.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/opinion/trenes-aeroparque-ciudad-universitaria-inversion-vial_0_HycDh-5PXg.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/opinion/turno-vehiculos-chofer-realidad-aceptar_0_S18MZM3fX.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/1637-colectivos-fantasmas-existen-dura-respuesta-camaras-empresarias-quita-subsidios-amba_0_BHWhPlHgep.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/32-lineas-colectivos-pasarian-jurisdiccion-nacion-ciudad_0_0I3E7oUHrm.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/Aduana-secuestro-Gobierno-importo-Espana_0_BkeLtEFaPQx.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/Analizan-adelantar-suba-trenes-colectivos_0_Bk_f03unwml.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/Cambian-horarios-marcha_0_B1CMVhssw7e.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/Gobierno-anuncia-aumento-colectivos-trenes_0_N1WUwlLRg.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/Gobierno-intervino-ferrocarril-Belgrano-Cargas_0_Syx85B0owXe.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/Gobierno-recupera-trenes-manos-privadas_0_rkTeQyRnDml.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/Llegan-trenes-Espana-prometen-funcionar_0_rkHxza96vml.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/Preparan-megacompra-directa-trenes-China_0_Syjl5tdjvmx.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/Randazzo-promete-verdadera-revolucion-transporte_0_S11QC0joDXl.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/Randazzo-ratifico-precios-diferentes-SUBE_0_SJd-pOZ3w7x.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/Vidal-regreso-tren-provincia-gradual_0_B1SZQy_u.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/agn-revelo-crisis-ferroviaria-gobierno-reconoce-trenes-revisiones-atrasadas_0_LoVlgzhwBN.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/anuncia-paro-colectivos-larga-distancia-martes-dias_0_ZAAHW5fCeM.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/anuncian-medida-fuerza-trenes-martes-vez-paro-volveran-reducir-velocidad-30-kmh_0_oRulPCx7Rb.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/anuncian-roca-belgrano-san-martin_0_rJlWXWSivXg.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/arranca-debate-proyecto-aplicar-alcohol-cero-volante-pais_0_4J8H-9_Hv.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/politica/colectiveros-suben-paro-politico-gremios-transporte-amenazan-propia-huelga_0_t3zyRgchVE.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/colectivos-servicio-reducido-gobierno-kicillof-asegura-pagara-hoy-deuda-empresas-deberia-normalizarse-servicio_0_pIy9wNzImj.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/comunicado-amenazante-ultimatum-feroz-conflicto-intendenta-moreno-uta-nuevo-sistema-transporte_0_MWumKwClQP.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/confirman-paro-colectivos-martes-solo-interior-fracaso-negociacion-uta-ministerio-trabajo_0_1U9ngyYt7F.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/conflicto-colectivos-amba-jorge-macri-advirtio-subsidios-empresas-van-colapsar-tarifa-va-aumentar_0_ebOJEeNJZO.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/congelan-120-dias-subsidios-transporte-publico-frena-suba-tarifas_0_DH49mAkf.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/coronavirus-argentina-cambiaria-transporte-lunes-13-fase-3-cuarentena_0_NrAekZWN1.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/coronavirus-argentina-compensan-500-millones-pesos-empresas-colectivos-larga-distancia_0_meJHzIgYB.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/coronavirus-argentina-fraternidad-denuncia-gobernadores-intendente-obstruyen-circulacion-trenes_0_eUhGwI22D.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/coronavirus-argentina-gobierno-admite-problemas-mantener-distanciamiento-trenes_0_CuRtb3zcb.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/coronavirus-argentina-gobierno-monitorea-apertura-refuerza-transporte-publico_0_MlxU9vVO7.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/coronavirus-argentina-podra-viajar-parado-trenes-colectivos-area-metropolitana_0_78SmqZrU.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/coronavirus-flexibilizan-amplian-aforos-transporte-publico-nacion-ciudad_0_2dJenPdLz.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/crisis-ferroviaria-trenes-pujas-politicas_0_H1xbeljivXg.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/cristina-kirchner-trenes-aerolineas_0_Bk2Z8CKcPQe.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/criticas-mendoza-alberto-fernandez-sergio-massa-tren-pasajeros-llego_0_yA9WXW5DVo.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/cuarentena-coronavirus-tomaran-dias-fiebre-camioneros-transporten-alimentos-remedios_0_ALKbE6nBT.html",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.clarin.com/politica/democracia-desarrollo-infraestructura-trenes-micros-larga_distancia_0_rycx2cF5vXl.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/demora-aumento-salarial-colectiveros-uta-amenaza-paro-proxima-semana_0_aTJrwCNIiH.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/demoras-constantes_0_rJlQEnsiDQx.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/despues-piqueteros-uta-marchan-pedir-vacunas-colectiveros_0_UL9bjjiZS.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/politica/dictaron-conciliciacion-obligatoria-paro-colectivos-miercoles-interior_0_EpmJRYsxEv.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/diferencia-tarifas-volvio-perder-usuarios_0_Bk6PwuShwQg.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/empresas-colectivos-advierten-podran-pagar-totalidad-sueldos_0_xQMrZrZOkb.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/ente-porteno-marco-fallas-servicio_0_Hk3z03UnPXe.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/escucharemos-super-oferta-deben-tener-fraternidad-chicaneo-empresas-ferroviarias-reunion-paro-jueves_0_CbDN2xlsGu.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/falencias-trenes-vias_0_rkrX0hIhDmg.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/felipe-miguel-respondio-alberto-fernandez-polemica-colectivos-acuerdo-puede-traspaso-_0_4kxvKyMHh5.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/fin-semana-largo-evaluan-limitar-viajes-micros-media-larga-distancia_0_AxkeM0mv.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/fondos-transporte-nacion-recibe-ciudad-medio-puja-traspaso-32-lineas-colectivos_0_xwKLDNfHAL.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/fraternidad-amenaza-paro-trenes-jueves-consigue-mejoras-salariales_0_OdRqrWbaEC.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/fraternidad-anuncio-paro-nacional-trenes-29-marzo_0_r3oKksuJsQ.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/fraternidad-anuncio-paro-trenes-28-enero_0_UYsD3MiCjA.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/fraternidad-anuncio-paro-trenes-jueves_0_Tqf0m2fqrh.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/fuerte-caida-cantidad-trenes-sarmiento_0_S1Vz3-3DXg.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gobierno-analiza-extender-horario-trenes-metropolitanos-noche_0_qUe2isld.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gobierno-anuncio-mayo-aumento-transporte-publico-rondaria-10-ciento_0_3VxJd2SK.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gobierno-autorizo-procedimiento-privatizacion-total-empresa-trenes-belgrano-cargas_0_27FdIre3lZ.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gobierno-colectivos-confirma-reasignara-subsidios_0_S19US2u3v7g.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gobierno-confirmo-aumento-colectivo-febrero-costara_0_BJUY0uf7G.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gobierno-destina-5-000-millones-subsidios-transporte-publico-provincias_0_BYUuAUKh.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gobierno-dice-pese-paro-jueves-42-lineas-colectivos-funcionaran-amba-advertencia-resto_0_fv5cGmrgec.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gobierno-evalua-abrir-transporte-proxima-etapa-distanciamiento-social_0_LNvkOOUqP.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gobierno-evalua-bloquear-tarjeta-sube-trabajadores-esenciales_0_lx_5qWyRN.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gobierno-iniciara-acciones-empresas-ferroviarias_0_SyWBxpNivXg.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gobierno-modificaciones-tarifas-transporte-publico_0_HkDecapuDme.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gobierno-oficializo-elecciones-transporte-publico-gratuito_0_BV9XsVjY3.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gobierno-repartira-8-500-millones-subsidios-transporte-publico-pasajeros-interior_0_x7mSKpw49.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gobierno-retendra-subsidios-empresas-colectivos-presentaron-irregularidades-salida-secretario-transporte_0_OzDLp6wVG0.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gobierno-transferira-dinero-empresas-colectivos-intentar-frenar-suspension-servicios_0_h7Mr3gXA3I.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/golpe-gobierno-uta-quitan-gremio-exclusividad-capacitaciones-conductores-negocio-11-mil-millones_0_dPFtWIPfTB.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gremios-hicieron-denuncias-trenes_0_BJRSK9UhDXg.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gremios-transporte-amenazan-parar-feriados-gobierno-convoca_0_P4EMsSptd.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gremios-transporte-confirmaron-paro-general-30-octubre_0_bEYs64bu1u.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/gremios-transporte-realizaran-asambleas-martes-20-podria-complicaciones-viajar_0_R_qnujiQq.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/infografia-quedaran-tarifas-nueva-red-sube_0_HycfFxsXG.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/interior-sigue-paro-colectivos-convocan-huelga-nacional_0_zpdme-zmB.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/politica/justicia-dio-curso-amparo-colectivo-rio-negro-gobierno-javier-milei-mantenimiento-ruta-nacional_0_TlUuB01WYQ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/justicia-dio-lugar-medida-cautelar-suspender-aumentos-transporte-publico-amba_0_HPKAV6XC0r.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/politica/larga-distancia-suprimieron-servicios_0_rkQQNhiiDXe.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/politica/largas-filas-ultimo-sube-gratis_0_H1_wp83vXx.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    }
+  ]
+}

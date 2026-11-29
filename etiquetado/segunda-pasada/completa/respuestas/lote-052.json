@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://thedriven.io/2024/04/25/drivers-hit-with-heavy-fines-for-ice-ing-electric-vehicle-charging-bays/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2024/04/25/vehicle-to-grid-trial-to-test-evs-as-batteries-on-wheels-in-remote-off-grid-towns/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://thedriven.io/2024/04/30/ev-crash-victims-could-be-left-to-die-in-battery-fires-without-training-for-responders-inquiry-told/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://thedriven.io/2024/05/04/apprentice-funding-boost-to-repair-shortage-of-electric-car-mechanics/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2024/05/09/chinas-xpeng-to-land-first-electric-vehicles-in-australia-this-year/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2024/05/09/grid-revenue-fantasies-holding-back-rollout-of-electric-car-v2g-technology-in-australia/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://thedriven.io/2024/05/24/batteries-on-wheels-mitsubishi-gets-network-approval-to-export-power-from-cars-to-the-grid/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://thedriven.io/2024/05/30/five-key-steps-that-australia-needs-to-accelerate-switch-to-electric-vehicles/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://thedriven.io/2024/06/04/jeep-unveils-wagoneer-s-electric-suv-on-its-way-to-australian-market-in-2025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2024/06/04/nissan-begins-autonomous-electric-leaf-trials-ahead-of-2027-launch-date/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2024/06/05/price-war-helps-electric-vehicle-sales-rebound-in-may-as-byd-eats-into-tesla-market-share/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2024/06/06/byd-dolphin-test-drive-hitting-the-mark-for-punters-making-first-switch-to-evs/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://thedriven.io/2024/06/11/traffic-is-still-traffic-australia-needs-to-triple-ev-target-and-think-smarter-about-transport/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://thedriven.io/2024/06/20/batteries-on-wheels-energy-retailer-amber-launches-trial-for-bi-directional-ev-charging/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://thedriven.io/2024/06/21/fundamental-rethink-one-third-of-people-willing-to-give-up-car-nearly-half-in-big-cities/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2024/07/12/major-milestone-australia-now-has-more-than-1000-fast-charging-sites/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2024/07/16/the-new-wave-of-chinese-electric-cars-here-is-what-to-expect-in-2024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2024/07/31/german-dealers-says-private-orders-for-electric-cars-have-fallen-by-nearly-half-in-2024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2024/08/01/why-the-next-ride-you-share-could-be-in-an-electric-car/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2024/08/18/geely-xpeng-jaecoo-skywell-some-of-the-little-known-ev-brands-charging-to-australia/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2024/08/20/nullarbor-ev-charging-site-to-be-upgraded-to-fill-in-electric-vehicle-black-spot/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2024/09/03/jeep-cuts-price-for-electric-avenger-before-its-launch-in-australia/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2024/09/05/heavy-truck-drivers-prefer-electric-but-roadblocks-stand-in-their-way/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2024/09/19/new-study-finds-vast-majority-of-ev-batteries-will-outlast-the-vehicle/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://thedriven.io/2024/09/24/mass-retrofit-12-start-ups-selected-to-help-switch-existing-car-fleet-to-fully-electric/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2024/09/25/faraday-future-launches-second-brand-with-promises-of-more-affordable-evs/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2024/09/26/fortescues-6mw-electric-vehicle-charger-stuns-the-ev-and-mining-industries/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2024/09/30/sony-and-honda-become-first-japanese-ev-makers-to-bow-to-teslas-charging-standard/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2024/11/04/ev-batteries-on-wheels-could-save-hundreds-of-billions-in-grid-costs-by-2040-report-finds/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://thedriven.io/2024/11/05/victoria-unveils-roadmap-to-electrify-bus-fleet/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2024/11/18/polestar-says-it-is-good-to-go-on-v2g-as-australia-paves-way-for-batteries-on-wheels/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://thedriven.io/2024/11/21/batteries-on-wheels-electric-cars-may-save-power-grid-if-drivers-let-them/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://thedriven.io/2025/01/13/uber-and-kia-serve-up-20000-free-electric-vehicle-rides/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://thedriven.io/2025/01/28/amber-electric-buys-ev-charging-platform-to-boost-consumer-energy-options/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2025/02/05/electric-vehicle-batteries-can-last-almost-40-pct-longer-in-real-world-than-in-lab-tests/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://thedriven.io/2025/02/06/towing-and-camping-with-an-ev-was-easy-the-weather-was-not/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://thedriven.io/2025/02/20/australias-best-new-and-used-electric-vehicle-buys-under-40000/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2025/03/03/msi-powers-up-australias-ev-future-with-innovative-charging-solutions-at-everything-electric/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2025/03/05/all-the-ev-brands-and-models-on-show-at-everything-electric-sydney-this-weekend/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2025/03/19/australian-start-up-lands-new-funding-for-ai-driven-ev-fleet-management-platform/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://thedriven.io/2025/03/25/byd-leads-unstoppable-charge-to-electric-vehicles-as-tesla-leaves-the-race/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2025/03/31/electric-vehicles-are-not-going-to-blow-up-the-grid-australias-biggest-network-says/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://thedriven.io/2025/04/17/ev-lobby-says-electric-car-owners-want-and-need-a-place-to-charge-at-work/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2025/04/28/sandvik-lands-largest-ever-electric-vehicle-order-from-australian-miner-south32/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2025/05/28/karmo-and-jet-charge-partner-to-combine-evs-and-chargers-in-one-subscription/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2025/06/02/byd-to-roll-out-15000-super-fast-1-mw-electric-vehicle-chargers/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2025/06/04/e-scooters-demonic-machines-or-a-segway-to-a-two-wheeled-transport-heaven/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://thedriven.io/2025/07/01/tritium-finds-new-partner-to-boost-functionality-of-its-ev-fast-chargers/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2025/07/15/uk-offer-big-grants-for-evs-as-it-aims-to-reach-80-pct-ev-market-by-end-of-decade/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2025/07/18/ev-mapping-tool-and-one-stop-shop-launched-to-identify-charging-locations-and-help-buyers/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2025/08/15/electric-vehicle-policy-changes-would-kneecap-net-zero-targets/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://thedriven.io/2025/08/15/what-is-the-cheapest-way-to-charge-your-electric-vehicle/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2025/08/26/all-electric-mercedes-amg-concept-breaks-all-sorts-of-distance-records/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://thedriven.io/2025/08/26/ev-lobby-says-unilateral-road-tax-makes-no-sense-if-australia-serious-about-climate-targets/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://thedriven.io/2025/09/26/volkswagen-announces-prices-for-new-electric-transporter-van-including-camper-option/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2025/10/07/electric-roads-chris-bowen-checks-out-wireless-charging-says-its-probably-not-for-australia/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://thedriven.io/2025/10/14/ev-council-calls-for-gst-exemptions-and-ban-on-new-petrol-and-diesel-registrations/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://thedriven.io/2025/10/24/redearth-announces-prices-v2g-charger-paving-way-for-batteries-on-wheels/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://thedriven.io/2025/11/12/mitsubishi-increase-battery-capacity-and-range-of-outlander-phev/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2026/01/06/byd-leads-december-ev-sales-as-australia-records-more-than-100000-vehicle-sales/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2026/01/12/kia-debuts-ev2-its-most-compact-electric-vehicle-to-date/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2026/02/17/from-byd-to-xiaomi-chinese-evs-are-dominating-no-matter-how-you-look-at-things/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://thedriven.io/2026/02/18/mazdas-second-ev-set-to-land-in-australia-in-july-starting-from-50000/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2026/02/26/which-evs-perform-the-best-in-winter-weather-new-report-lists-best-cars-for-cold-climates/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://thedriven.io/2026/03/04/australia-post-expands-electric-fleet-as-parcel-boom-continues/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2026/03/12/ev-charging-facilities-upgraded-at-two-major-hospitals/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2026/03/12/power-network-installs-first-of-100-power-pole-mounted-ev-chargers/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2026/04/20/australian-start-up-lands-12m-to-challenge-china-dominance-of-ev-battery-recycling/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://thedriven.io/2026/04/21/hyundai-debuts-ioniq-3-electric-hatchback-set-to-arrive-in-australia-in-early-2027/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2026/05/26/stellantis-plans-29-new-evs-by-2030-and-a-new-consolidated-architecture/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2026/06/05/from-new-load-to-flexible-power-electric-vehicles-can-help-keep-the-lights-on-if-we-let-them/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://thedriven.io/2026/06/16/uk-reportedly-set-to-weaken-electric-vehicle-target/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://thedriven.io/2026/06/24/zenobe-secures-landmark-400m-financing-for-heavy-vehicle-electric-fleets-in-australia-and-nz/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://thedriven.io/2026/07/14/australian-logistics-group-takes-delivery-of-its-first-electric-prime-mover/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2026/09/09/dealerships-mechanics-and-repair-shops-offered-rebates-for-ev-chargers-and-electric-vehicle-tools/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2026/09/15/new-chery-backed-ev-brand-lepas-reveals-440km-l6-electric-suv-for-australia/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2026/09/23/youve-heard-from-the-experts-now-an-ev-novice-puts-the-hyundai-elexio-to-the-test-on-1000-km-road-trip-with-two-young-children/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://thedriven.io/2026/09/25/porsche-quietly-unveils-wireless-ev-charging/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://thedriven.io/2026/10/13/what-happens-next-ev-charging-roadmap-to-set-out-priorities-for-next-phase-of-electric-transition/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://thedriven.io/2026/10/21/government-electric-fleet-to-test-grid-support-and-revenues-lines-in-biggest-commercial-v2g-trial-in-australia/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://thedriven.io/2026/10/28/arena-backs-local-pay-per-use-ev-charging-platform-for-apartments-and-car-parks/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://thedriven.io/2026/10/30/beyond-the-early-adopters-the-next-wave-of-battery-electric-passenger-car-adoption-is-going-global/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.abrema.org.br/2024/09/24/combustivel-do-futuro-um-passo-a-frente-na-descarbonizacao/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.abrema.org.br/2025/03/10/biometano-e-a-logistica-sustentavel-podem-revolucionar-o-setor-de-transporte/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.abrema.org.br/2025/03/26/mme-destaca-papel-do-biometano-como-alternativa-sustentavel-para-o-transporte-publico-durante-seminario-em-sp/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.abrema.org.br/2025/04/01/opcao-de-ser-potencia-verde-a-estrategia-brasileira-para-liderar-a-transicao-energetica/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.abrema.org.br/2025/05/16/consciencia-limpa-vai-a-sao-paulo-entender-como-o-lixo-de-manaus-pode-virar-energia-limpa-com-biometano/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.abrema.org.br/2025/07/16/o-gas-natural-na-descarbonizacao-do-transporte/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.abrema.org.br/2025/10/02/estamos-perdendo-a-oportunidade-de-substituir-diesel-por-gas-natural-e-biometano/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.abrema.org.br/2026/07/15/rmc-abriga-a-maior-planta-de-biometano-do-brasil-e-se-consolida-como-polo-da-transicao-energetica/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.abrema.org.br/2026/09/09/biometano-pode-reduzir-em-ate-75-emissoes-do-transporte-pesado-aponta-estudo/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.actualidadambiental.pe/dia-mundial-de-la-bicicleta-5-apps-que-impulsan-la-movilidad-sostenible/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.africanleadershipmagazine.co.uk/africas-electric-motorcycle-revolution-gains-momentum-through-battery-swap-innovation-how-clean-mobility-solutions-are-transforming-transportation-in-urban-centres/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.africanleadershipmagazine.co.uk/africas-leap-into-high-speed-mobility/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.africanleadershipmagazine.co.uk/africas-place-in-the-electric-vehicle-revolution/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.africanleadershipmagazine.co.uk/africas-transport-and-energy-leaders-unite-around-new-mobility-vision-the-continental-frameworks-aiming-to-strengthen-trade-connectivity-and-regional-integration/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.africanleadershipmagazine.co.uk/digital-passports-the-future-of-pan-african-mobility/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.africanleadershipmagazine.co.uk/egypt-fast-tracks-high-speed-rail-and-mega-infrastructure-expansion/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.africanleadershipmagazine.co.uk/ethiopia-goes-electric-leading-africas-transport-transformation/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.africanleadershipmagazine.co.uk/new-technologies-revolutionising-transportation-in-africa/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.africanleadershipmagazine.co.uk/soaring-over-antananarivo-madagascars-cable-car-revolution/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.africanleadershipmagazine.co.uk/the-future-of-urban-mobility-electric-motorcycles-are-transforming-african-cities/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.africanleadershipmagazine.co.uk/the-next-transport-frontier-electric-mobility-and-africas-urban-opportunity/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/avances-tecnologicos-en-puntos-de-recarga-electrica.asp",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/carga-de-vehiculos-electirco-como-evoluciona-la-infraestructura-en-espana.asp",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/eficiencia-energetica/es-barato-cargar-un-coche-electrico-todo-lo-que-debes-saber.asp",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/eficiencia-energetica/la-necesidad-de-desarrollar-una-red-de-recarga-eficiente.asp",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/energia/hidrogeno-verde-para-las-aeronaves.asp",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/9-de-10-espanoles-compraran-coche-electrico-futuro-barometro-de-movilidad.asp",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/coche-compartido-transporte-a-demanda.asp",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/combustible-sostenible-de-aviacion-oportunidad-para-liderar-la-movilidad-aerea-sostenible.asp",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/como-los-coches-electricos-estan-cambiando-el-impacto-medioambiental.asp",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/el-gobierno-lanza-un-mapa-dinamico-de-puntos-de-recarga-para-impulsar-el-vehiculo-electrico-en-espana.asp",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/el-sistema-de-uso-compartido-de-bicicletas-aporta-305-millones-de-euros-al-ano-en-europa.asp",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/el-transporte-publico-reclama-su-papel-protagonista-en-la-movilidad-sostenible.asp",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/faconauto-electrificacion-regulacion-y-talento-femenino-claves-para-la-movilidad-sostenible-del-automovil.asp",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/flotas-empresariales-y-movilidad-electrica-hacia-un-futuro-sostenible.asp",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/galp-y-little-electric-energy-impulsan-la-recarga-ultrarrapida-portatil-en-el-porto-de-vigo.asp",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/innovaciones-en-movilidad-sostenible-un-futuro-mas-verde.asp",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/la-ia-revoluciona-las-bicicletas-compartidas-en-ciudades-medianas.asp",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/la-innovacion-en-la-industria-quimica-y-de-plasticos-como-motor-para-una-movilidad-sostenible.asp",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/la-revolucion-de-las-bicicletas-electricas-y-su-impacto-en-el-medio-ambiente.asp",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/ley-de-movilidad-sostenible-ocu-pide-concrecion.asp",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/los-vehiculos-electricos-ya-ahorran-petroleo-equivalente-al-70-de-las-exportaciones-de-iran.asp",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ambientum.com/ambientum/movilidad-sostenible/moeve-faconauto-transicion-energetica-concesionarios.asp",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    }
+  ]
+}
