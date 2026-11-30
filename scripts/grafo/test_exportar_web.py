@@ -8,7 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from exportar_web import CAMPOS_META, exportar, validar
 
-RAIZ = Path(__file__).resolve().parent.parent
+RAIZ = Path(__file__).resolve().parents[2]
 V1 = RAIZ / "data" / "resultados" / "v1-residuos" / "no_patrones"
 
 

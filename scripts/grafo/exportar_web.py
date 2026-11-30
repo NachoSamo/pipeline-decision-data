@@ -5,7 +5,7 @@ No recalcula nada y solo usa la biblioteca estándar. La v2 de movilidad la arma
 scripts/grafo/grafo_movilidad.py con el mismo contrato y la misma función validar().
 
 Uso:
-    python Frontend/exportar_web.py --dir-resultados data/resultados/v1-residuos/no_patrones --version v1 --tema residuos
+    python scripts/grafo/exportar_web.py --dir-resultados data/resultados/v1-residuos/no_patrones --version v1 --tema residuos
     Agregar --vigente solo si esa versión es la vigente, y --advertencia "texto" (repetible) para los límites conocidos.
 """
 
@@ -15,7 +15,7 @@ import xml.etree.ElementTree as ET
 from datetime import date
 from pathlib import Path
 
-RAIZ = Path(__file__).resolve().parents[1]
+RAIZ = Path(__file__).resolve().parents[2]
 DIR_DATA = RAIZ / "deploy" / "public" / "data"  # lo lee la app React de deploy/
 DIR_RECORRIDOS = Path(__file__).resolve().parent / "recorridos"  # embudo medido por versión, opcional
 

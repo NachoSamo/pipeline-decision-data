@@ -3,7 +3,7 @@
 Usa lo que ya generó scripts/grafo/vacios_movilidad.py en data/resultados/v2-movilidad/vacios/:
 - grupo_por_nota.parquet: el grupo de cada nota de problema (no vuelve a agrupar).
 - emb_*.npy: embeddings cacheados (si faltan, embeber() los recalcula).
-Escribe deploy/public/data/v2-movilidad.json con el contrato de Frontend/exportar_web.py y actualiza index.json.
+Escribe deploy/public/data/v2-movilidad.json con el contrato de scripts/grafo/exportar_web.py y actualiza index.json.
 
 Nodos: un Grupo por grupo de 3 notas o más, y un Solucion por cada solución en el top 5 de algún grupo.
 Aristas: SOLUCION_CERCANA de solución a grupo, con peso = similitud coseno entre la solución y el centro del grupo.
@@ -23,7 +23,6 @@ import pandas as pd
 
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ / "scripts" / "grafo"))
-sys.path.insert(0, str(RAIZ / "Frontend"))
 from vacios_movilidad import ENTRADA, SALIDA, embeber, resumir, texto  # noqa: E402
 from exportar_web import DIR_DATA, actualizar_indice, validar  # noqa: E402
 

@@ -165,7 +165,7 @@ flowchart TB
 | Hay 4 datasets limpios y deduplicados; movilidad además tiene una versión sin el ruido obvio de diarios | Análisis de [residuos](docs/v1-residuos/analisis-dataset-residuos.md), [biodiversidad](docs/analisis-datasets/analisis-dataset-biodiversidad.md), [movilidad](docs/analisis-datasets/analisis-dataset-movilidad.md) y [soluciones](docs/analisis-datasets/analisis-dataset-soluciones.md), y [`data/`](data/) | Leer el análisis y recontar los Parquet; los títulos permiten repetir la lectura de muestra |
 | Cómo se limpió y qué se descartó | [`contexto-pipeline.md`](docs/analisis-datasets/contexto-pipeline.md#limpieza-y-consolidación-8112026) y [`scripts/limpiar.py`](scripts/limpiar.py) | Correr `python scripts/limpiar.py --selfcheck` y leer la tabla de descartes |
 | Cada fuente se lista por una vía que su `robots.txt` no excluye | [`docs/scrapping-webs.md`](docs/scrapping-webs.md) y [`scripts/`](scripts/) | Comparar la sección "Permisos" de cada fuente con su `robots.txt` |
-| La web solo muestra cifras medidas, con los límites a la vista | [`Frontend/exportar_web.py`](Frontend/exportar_web.py), [`Frontend/recorridos/`](Frontend/recorridos) y [`Frontend/web/data/`](Frontend/web/data) | Correr `python Frontend/test_exportar_web.py` y comparar el embudo con los análisis de la v1 |
+| La web solo muestra cifras medidas, con los límites a la vista | [`scripts/grafo/exportar_web.py`](scripts/grafo/exportar_web.py), [`scripts/grafo/recorridos/`](scripts/grafo/recorridos) y [`deploy/public/data/`](deploy/public/data) | Correr `python scripts/grafo/test_exportar_web.py` y comparar el embudo con los análisis de la v1 |
 | Datos del evento y reglas confirmadas | [`CLAUDE.md`](CLAUDE.md) | Comparar con la [fuente oficial](https://cordobatechweek.com/side-events/hack-to-the-future/) y lo informado por la organización |
 
 ---
@@ -184,7 +184,7 @@ flowchart TB
 | CI de Python | **Implementado:** en cada PR corre lint de errores graves, el límite de 100 MB por Parquet y los tests de [`scripts/clasificacion/`](scripts/clasificacion). El test de integración se omite si falta la muestra local. Lean no iniciado |
 | Clasificación y segmentación | **Piloto de residuos (10/11):** Qwen 2.5 3B en Kaggle, en [`scripts/clasificacion/`](scripts/clasificacion), con resultados flojos. **Etiquetado manual hecho (25/11):** Ignacio y Lauti etiquetaron 25 notas por track de movilidad y residuos, en [`etiquetado/`](etiquetado). Coincidieron en todos los campos en 12 de 25 notas de movilidad y en 3 de 25 de residuos. Los dos tracks ya están reconciliados: 4 de 25 notas son relevantes en movilidad y 17 de 25 en residuos. Las reglas están en las guías de [movilidad](etiquetado/guia-movilidad.md) y [residuos](etiquetado/guia-residuos.md), que son la base del prompt. **v2 de movilidad, parte A (26/11):** Haiku etiquetó 300 notas de referencia: 63 relevantes (21 %), con criterios dispares en tarifas, paros y anuncios. Coincidió con el gold en 23 a 24 de 25 notas, cifra inflada porque la guía cita notas del gold. **v2 de movilidad, cierre (29/11):** Qwen2.5-7B en Kaggle marcó 11.847 de 23.203 notas como relevantes, con precisión 0,40 contra la referencia. Haiku revisó esas 11.847 y dejó 3.830; en el piloto, la precisión subió a 0,89 y el recall bajó a 0,67. Detalle en [`docs/v2-movilidad/`](docs/v2-movilidad/README.md). **Parte C (30/11):** embeddings de Qwen3-Embedding-0.6B, 395 grupos de problemas y 21 vacíos relativos (más denuncia que solución publicada), en [`vacios/informe.md`](data/resultados/v2-movilidad/vacios/informe.md). Falta leer los grupos a mano y decidir los criterios pendientes y la taxonomía |
 | Grafo y análisis | **v1 de residuos (10/11), sobre una clasificación floja:** [`scripts/grafo/`](scripts/grafo) arma el grafo (1.169 nodos, 1.838 aristas) y los rankings de no-patrones en [`no_patrones/`](data/resultados/v1-residuos/no_patrones). **v2 de movilidad (30/11):** [`grafo_movilidad.py`](scripts/grafo/grafo_movilidad.py) arma el grafo de 151 grupos y 377 soluciones cercanas, con 755 aristas y 21 vacíos. Los grupos y vacíos todavía no se leyeron a mano |
-| Web del grafo | **Migrada a React (30/11), sin desplegar:** [`deploy/`](deploy) es la app con Vite, React y TypeScript: grafo 3D, paneles, método y límites. Muestra la v2 de movilidad (vigente) y la v1 de residuos (no vigente), elegidas en el selector. El contrato del JSON lo escriben [`Frontend/exportar_web.py`](Frontend/exportar_web.py) (v1) y [`grafo_movilidad.py`](scripts/grafo/grafo_movilidad.py) (v2). La versión estática anterior queda en [`Frontend/web/`](Frontend/web) como referencia. El deploy lo maneja el equipo |
+| Web del grafo | **Migrada a React (30/11), sin desplegar:** [`deploy/`](deploy) es la app con Vite, React y TypeScript: grafo 3D, paneles, método y límites. Muestra la v2 de movilidad (vigente) y la v1 de residuos (no vigente), elegidas en el selector. El contrato del JSON lo escriben [`exportar_web.py`](scripts/grafo/exportar_web.py) (v1) y [`grafo_movilidad.py`](scripts/grafo/grafo_movilidad.py) (v2). El deploy lo maneja el equipo |
 
 ---
 
@@ -256,8 +256,8 @@ python scripts/grafo/test_grafo_movilidad.py
 Para exportar la v1 de residuos (el exportador solo usa la biblioteca estándar):
 
 ```bash
-python Frontend/exportar_web.py --dir-resultados data/resultados/v1-residuos/no_patrones --version v1 --tema residuos --advertencia "Versión no vigente: ..."
-python Frontend/test_exportar_web.py
+python scripts/grafo/exportar_web.py --dir-resultados data/resultados/v1-residuos/no_patrones --version v1 --tema residuos --advertencia "Versión no vigente: ..."
+python scripts/grafo/test_exportar_web.py
 ```
 
 Ambos escriben en `deploy/public/data/`. La web es la app React de [`deploy/`](deploy):
@@ -268,7 +268,7 @@ npm install
 npm run dev
 ```
 
-Después se abre `http://localhost:5173`. Una URL como `?ds=v2-movilidad&nodo=G_60` abre ese dataset con ese nodo seleccionado. Para verificar la compilación: `npm run build` y `npm run lint`. La versión estática anterior sigue en `Frontend/web/` como referencia (`python -m http.server 8765 -d Frontend/web`). El despliegue lo maneja el equipo, y el `og:image` para redes queda pendiente con la publicación.
+Después se abre `http://localhost:5173`. Una URL como `?ds=v2-movilidad&nodo=G_60` abre ese dataset con ese nodo seleccionado. Para verificar la compilación: `npm run build` y `npm run lint`. La versión estática anterior se eliminó (queda en el historial de git). El despliegue lo maneja el equipo, y el `og:image` para redes queda pendiente con la publicación.
 
 Para correr los mismos chequeos que el CI (requiere `pip install -r requirements-ci.txt`):
 
@@ -331,18 +331,13 @@ notas[notas["tracks"].map(lambda t: "agro" in t)]
 │           ├── gate/, gate2/, gate2-revisado/, humo/ Pruebas contra la referencia, con su gate-informe.md
 │           ├── vacios/                              Embeddings (caché), grupos de problemas y informe de vacíos
 │           └── README.md                            Qué hay en cada archivo y cómo se generó
-├── Frontend/                                        Exportador del JSON de la web y versión estática anterior (referencia)
-│   ├── exportar_web.py                              Exporta el GEXF y el reporte de no-patrones (v1) al JSON de la web en deploy/public/data/
-│   ├── test_exportar_web.py                         Comprueba el contrato del JSON
-│   ├── recorridos/                                  Embudo medido de cada versión (notas por etapa), opcional
-│   ├── PRODUCT.md                                   Público, propósito y principios de la web
-│   ├── DESIGN.md                                    Sistema visual de la web: colores, tipografía y reglas
-│   ├── .impeccable/                                 Contrato de diseño y capturas de revisión
-│   ├── web/                                         Versión estática anterior: index.html, style.css, app.js y og.jpg
-│   │   └── data/                                    Copia de la v1 que lee la versión estática
 ├── deploy/                                          App React (Vite + TypeScript) de la web del grafo
 │   ├── src/                                         Grafo 3D, paneles, ensayo y tipos del contrato
-│   └── public/data/                                 index.json y un JSON por versión (v1 residuos, v2 movilidad)
+│   ├── public/data/                                 index.json y un JSON por versión (v1 residuos, v2 movilidad)
+│   ├── public/og.jpg                                Vista previa para redes
+│   ├── PRODUCT.md                                   Público, propósito y principios de la web
+│   ├── DESIGN.md                                    Sistema visual de la web: colores, tipografía y reglas
+│   └── .impeccable/                                 Contrato de diseño (config y design.json)
 ├── docs/
 │   ├── analisis-datasets/
 │   │   ├── analisis-dataset-biodiversidad.md       Pros y contras de las problemáticas de biodiversidad
@@ -384,6 +379,9 @@ notas[notas["tracks"].map(lambda t: "agro" in t)]
 ├── scripts/                                         Scraping por fuente y limpieza (limpiar.py)
 │   ├── clasificacion/                               Filtro de ruido de movilidad, clasificador v2 con vLLM (clasificar_vllm.py), pipeline v1, versión vigente (version.py) y sus tests (test_*.py)
 │   ├── grafo/                                       Grafo de no-patrones (v1), grupos y vacíos de movilidad (vacios_movilidad.py) y grafo de la v2 para la web (grafo_movilidad.py, con su test)
+│   │   ├── exportar_web.py                          Exporta el GEXF y el reporte de no-patrones (v1) al JSON de la web en deploy/public/data/
+│   │   ├── test_exportar_web.py                     Comprueba el contrato del JSON
+│   │   └── recorridos/                              Embudo medido de cada versión (notas por etapa), opcional
 │   └── diccionarios/                                Términos por track y alcance geográfico por fuente (alcance_fuentes.py)
 ├── CLAUDE.md                       Datos del evento e indicaciones para Claude
 ├── requirements-ci.txt             Dependencias mínimas del job de CI

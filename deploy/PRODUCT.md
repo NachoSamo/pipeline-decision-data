@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-App React con Vite y TypeScript en `deploy/`. El grafo se dibuja con three.js (vía `3d-force-graph`) y los datos llegan como JSON desde `deploy/public/data/`. El deploy lo hace el equipo. La versión estática anterior queda en `Frontend/web/` como referencia.
+App React con Vite y TypeScript en `deploy/`. El grafo se dibuja con three.js (vía `3d-force-graph`) y los datos llegan como JSON desde `deploy/public/data/`. El deploy lo hace el equipo. La versión estática anterior se eliminó; queda en el historial de git.
 
 ## Users
 
@@ -31,7 +31,7 @@ No es un dashboard de un dataset público: es el pipeline propio del equipo, de 
 
 ## Capabilities and Constraints
 
-- Lee `data/index.json` y un `<version>-<tema>.json` por versión, con el contrato que generan `Frontend/exportar_web.py` (v1) y `scripts/grafo/grafo_movilidad.py` (v2).
+- Lee `data/index.json` y un `<version>-<tema>.json` por versión, con el contrato que generan `scripts/grafo/exportar_web.py` (v1) y `scripts/grafo/grafo_movilidad.py` (v2).
 - La v2 de movilidad es la **vigente**. La v1 de residuos **no es vigente**: fue un piloto con Qwen 2.5 3B y su ranking tiene ruido. La página tiene que decirlo.
 - La v2 de movilidad pasó su gate con la revisión de Haiku: recall 0,67 y precisión 0,89 contra una referencia armada con el mismo criterio. Las cifras son optimistas, y la página lo dice.
 

@@ -1,4 +1,4 @@
-// Colores, nombres y formatos. Los colores de cada tipo son los de DESIGN.md (Frontend/DESIGN.md).
+// Colores, nombres y formatos. Los colores de cada tipo son los de DESIGN.md (deploy/DESIGN.md).
 
 export const TIPOS: Record<string, { nombre: string; singular: string; color: string }> = {
   Problema: { nombre: 'Problemas', singular: 'Problema', color: '#ff7a6b' },

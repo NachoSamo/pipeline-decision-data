@@ -1,4 +1,4 @@
-// Contrato JSON que escriben Frontend/exportar_web.py (v1) y scripts/grafo/grafo_movilidad.py (v2).
+// Contrato JSON que escriben scripts/grafo/exportar_web.py (v1) y scripts/grafo/grafo_movilidad.py (v2).
 
 export type TipoNodo = 'Problema' | 'Solucion' | 'CausaRaiz' | 'Actor' | 'Categoria' | 'Ubicacion' | 'Grupo';
 export type Destacado = 'vacio' | 'gema' | 'cuello';
