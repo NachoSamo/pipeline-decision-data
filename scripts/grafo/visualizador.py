@@ -1,6 +1,6 @@
 """Módulo de Visualización: proyección UMAP 2D.
 
-El grafo web ya no se genera acá: lo exporta Frontend/exportar_web.py y lo dibuja Frontend/web/.
+El grafo web ya no se genera acá: lo exporta scripts/grafo/exportar_web.py y lo dibuja la app de deploy/.
 
 Genera visualizaciones para la toma de decisiones y presentación del Hackatón.
 """

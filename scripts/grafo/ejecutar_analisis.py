@@ -20,7 +20,7 @@ from visualizador import generar_mapa_umap_2d
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "clasificacion"))
 from version import VERSION
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "Frontend"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from exportar_web import exportar as exportar_web
 
 
@@ -82,7 +82,7 @@ def generar_reporte_markdown(
     md.append("\n---")
     md.append("## 5. Archivos de Visualización Generados")
     carpeta_md = f"data/resultados/{VERSION}-residuos/no_patrones"
-    md.append(f"- **Grafo web interactivo:** `Frontend/web/data/{VERSION}-residuos.json`, que dibuja la web de `Frontend/web/`.")
+    md.append(f"- **Grafo web interactivo:** `deploy/public/data/{VERSION}-residuos.json`, que dibuja la app de `deploy/`.")
     md.append(f"- **Mapa 2D de Desiertos (UMAP):** `{carpeta_md}/mapa_desiertos_2d.png`.")
     md.append(f"- **Exportación estándar de Red:** `{carpeta_md}/grafo_residuos.gexf`.")
     md.append(f"- **Dataset de No-Patrones JSON:** `{carpeta_md}/reporte_no_patrones.json`.")
@@ -178,8 +178,8 @@ def main():
         ruta_md
     )
     
-    # 7. Exportar al contrato JSON de la web (Frontend/web/data/). Se marca no vigente:
-    # para publicarla como vigente, volver a correr Frontend/exportar_web.py con --vigente.
+    # 7. Exportar al contrato JSON de la web (deploy/public/data/). Se marca no vigente:
+    # para publicarla como vigente, volver a correr scripts/grafo/exportar_web.py con --vigente.
     exportar_web(dir_out, VERSION, "residuos")
     
     t_tot = time.time() - t0

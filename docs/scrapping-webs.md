@@ -441,18 +441,17 @@ python scripts/grafo/vacios_movilidad.py [--umbral-grupo 0.35] [--min-notas 3] [
 
 ## Exportar el grafo a la web
 
-[`Frontend/exportar_web.py`](../Frontend/exportar_web.py) convierte la salida de [`scripts/grafo/ejecutar_analisis.py`](../scripts/grafo/ejecutar_analisis.py) (el `.gexf` y `reporte_no_patrones.json`) en el JSON que lee la web de `Frontend/web/`. Solo usa la biblioteca estándar y no recalcula nada.
+[`scripts/grafo/exportar_web.py`](../scripts/grafo/exportar_web.py) convierte la salida de [`scripts/grafo/ejecutar_analisis.py`](../scripts/grafo/ejecutar_analisis.py) (el `.gexf` y `reporte_no_patrones.json`) en el JSON que lee la app de [`deploy/`](../deploy). Solo usa la biblioteca estándar y no recalcula nada. La v2 de movilidad la escribe [`grafo_movilidad.py`](../scripts/grafo/grafo_movilidad.py).
 
 ```bash
-python Frontend/exportar_web.py --dir-resultados data/resultados/v1-residuos/no_patrones --version v1 --tema residuos --advertencia "..."
-python Frontend/test_exportar_web.py
-python -m http.server 8765 -d Frontend/web
+python scripts/grafo/exportar_web.py --dir-resultados data/resultados/v1-residuos/no_patrones --version v1 --tema residuos --advertencia "..."
+python scripts/grafo/test_exportar_web.py
 ```
 
 - **`--vigente`:** marca la versión como vigente. Sin él, la web muestra "no vigente".
 - **`--advertencia`:** un límite conocido que la web muestra en "Qué tan confiable es". Es repetible.
-- **Embudo:** si existe `Frontend/recorridos/<version>-<tema>.json`, se copia a `meta.recorrido`. Tiene la cifra medida de cada etapa.
-- **Salida:** `Frontend/web/data/<version>-<tema>.json`, con `meta`, `nodos`, `aristas` y `rankings`. Además, `index.json` se actualiza con la lista de datasets.
+- **Embudo:** si existe `scripts/grafo/recorridos/<version>-<tema>.json`, se copia a `meta.recorrido`. Tiene la cifra medida de cada etapa.
+- **Salida:** `deploy/public/data/<version>-<tema>.json`, con `meta`, `nodos`, `aristas` y `rankings`. Además, `index.json` se actualiza con la lista de datasets.
 - **Validación:** antes de escribir, comprueba que cada arista apunte a nodos existentes, que los tipos estén en la lista permitida y que `meta` tenga sus campos.
 - `ejecutar_analisis.py` llama al exportador al final, sin advertencias y como no vigente. Para publicar, hay que volver a correrlo a mano con las advertencias.
 

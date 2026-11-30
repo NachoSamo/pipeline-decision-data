@@ -195,12 +195,31 @@ La v1 (Kaggle, 10/11) clasificó 12.714 notas de residuos en 7 h 14 min sobre 2�
 ### Web del grafo (27/11/2026)
 
 - **Qué se decidió:** el grafo se publica como web estática para difundir el análisis en redes, con el foco en **cómo lo hicimos**. Público: comunidad tech y público general.
-- **Contrato de datos:** [`Frontend/exportar_web.py`](../../Frontend/exportar_web.py) lee el `.gexf` y `reporte_no_patrones.json` de una versión y escribe `Frontend/web/data/<version>-<tema>.json`. Ese JSON tiene `meta` (versión, tema, vigente, fechas, totales, advertencias y el embudo de `Frontend/recorridos/`), `nodos`, `aristas` y `rankings`. También actualiza `index.json`. La web solo lee esos JSON, así que una versión nueva se suma corriendo el exportador.
-- **Stack:** HTML, CSS y JS sin build, con `3d-force-graph` (three.js) desde esm.sh. El deploy en Vercel (`Root Directory = Frontend/web`) lo hace el equipo.
+- **Contrato de datos:** [`scripts/grafo/exportar_web.py`](../../scripts/grafo/exportar_web.py) lee el `.gexf` y `reporte_no_patrones.json` de una versión y escribe `deploy/public/data/<version>-<tema>.json`. Ese JSON tiene `meta` (versión, tema, vigente, fechas, totales, advertencias y el embudo de `scripts/grafo/recorridos/`), `nodos`, `aristas` y `rankings`. También actualiza `index.json`. La web solo lee esos JSON, así que una versión nueva se suma corriendo el exportador.
+- **Stack:** HTML, CSS y JS sin build, con `3d-force-graph` (three.js) desde esm.sh. Ese stack se reemplazó el 30/11 (ver abajo).
 - **Diseño:** el estándar de la categoría, con Obsidian Graph View y The Pudding como nivel de referencia. No toma nada de la UI del grafo vis.js anterior, que se eliminó junto con `generar_grafo_html_interactivo`.
 - **Honestidad:** la v1 se exporta como no vigente, con sus límites como advertencias visibles. Las cifras del embudo salen de los análisis medidos, no de estimaciones.
 
-### Plan de scraping
+### Web en React y grafo de movilidad v2 (30/11/2026)
+
+- **Web en React en `deploy/`** (Vite 8, React 19, TypeScript). La app estática anterior se migró con el mismo diseño y comportamiento. La v1 se comparó contra la versión estática en escritorio. El deploy lo maneja el equipo.
+- **Grafo de movilidad v2:** nodos = grupos de problemas (151, con 3 notas o más) y soluciones cercanas (377). Aristas = solución cercana a grupo, con peso de similitud. Las categorías son filtro, no nodos. Ubicación y alcance van en el detalle, no como nodos.
+- **Versiones en el selector:** la v1 de residuos se conserva. La vigencia es una etiqueta y no decide qué versión se muestra.
+- **Textos por versión:** el método, las advertencias, la calidad y los rankings salen del JSON de cada versión. La app no tiene copy fijo de un tema.
+
+### Ajustes de la web: páginas, esfera y filtros (30/11/2026)
+
+- **Páginas por hash:** el grafo (`#/`), el método con el objetivo (`#/metodo`) y los rankings (`#/rankings`). El deploy sigue siendo estático, sin reescribir rutas.
+- **Quitado:** el buscador de texto libre, las etiquetas de versión ("v2 · vigente", "v1 · no vigente") y el botón "Descargar imagen".
+- **Filtros separados:** categorías de problema (grupos) y de solución (soluciones). Cada filtro afecta solo su tipo de nodo.
+- **Esfera:** las direcciones espectrales (eigenvectores 2 a 4 del Laplaciano normalizado) se asignan a puntos repartidos parejo sobre la esfera, con una asignación óptima. La esfera queda llena y los vecinos espectrales quedan cerca. Sin esa asignación la forma era un arco, que no servía para la foto.
+- **Columna de vacíos:** en escritorio, la columna derecha lista los vacíos con su título breve; con un nodo elegido muestra el detalle, con «Vacíos» para volver y anterior/siguiente. En celular queda la barra «Recorrer vacíos».
+- **Categorías:** un selector simple por tipo (problema y solución), con la opción «Todas».
+- **v2:** título «Lo que los medios cuentan sobre movilidad», sin remate. Una sola advertencia visible (los vacíos son relativos). Títulos breves escritos a mano para los rankings.
+- **Traducción:** los tres títulos de vacíos de movilidad que estaban en portugués salen en español (tabla revisada en `scripts/grafo/traducciones_movilidad.json`). Pendiente: la v1 tiene dos títulos en inglés, y los textos de las soluciones en portugués o inglés que aparecen en el detalle de los grupos.
+- **Intro:** se quitó el párrafo de introducción de la v1 y de la v2.
+
+
 
 Cómo funciona cada script: [scrapping-webs.md](../scrapping-webs.md).
 
