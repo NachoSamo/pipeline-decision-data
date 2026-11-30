@@ -179,7 +179,7 @@ flowchart TB
 | Dataset | **Limpio y consolidado (8/11):** un Parquet por dataset, con el mismo esquema: residuos 40.232 notas, biodiversidad 33.620, movilidad 53.029 y soluciones 19.817 con su columna `tracks`. **Movilidad filtrada (25/11):** [`filtrar_movilidad.py`](scripts/clasificacion/filtrar_movilidad.py) deja 18.709 notas sin el ruido obvio de diarios (secciones fuera del track, seguridad vial y notas sin raíces del tema). Falta auditarlo y filtrar los otros tracks |
 | Limpieza | **Hecha:** [`limpiar.py`](scripts/limpiar.py) quitó pies de suscripción, notas sin cuerpo, títulos seriados y duplicados por `id`, título y cuerpo. Se eliminaron las señales de problema y de opinión, poco precisas. El circuito de problemáticas está en [`docs/circuito-problematicas.md`](docs/circuito-problematicas.md) |
 | CI de Python | **Implementado:** en cada PR corre lint de errores graves, el límite de 100 MB por Parquet y los tests de [`scripts/clasificacion/`](scripts/clasificacion). El test de integración se omite si falta la muestra local. Lean no iniciado |
-| Clasificación y segmentación | **Piloto de residuos (10/11):** Qwen 2.5 3B en Kaggle, en [`scripts/clasificacion/`](scripts/clasificacion), con resultados flojos. **Etiquetado manual hecho (25/11):** Ignacio y Lauti etiquetaron 25 notas por track de movilidad y residuos, en [`etiquetado/`](etiquetado). Coincidieron en todos los campos en 12 de 25 notas de movilidad y en 3 de 25 de residuos. Los dos tracks ya están reconciliados: 4 de 25 notas son relevantes en movilidad y 17 de 25 en residuos. Las reglas están en las guías de [movilidad](etiquetado/guia-movilidad.md) y [residuos](etiquetado/guia-residuos.md), que son la base del prompt. **v2 de movilidad, parte A (26/11):** Haiku etiquetó 300 notas de referencia: 63 relevantes (21 %), con criterios dispares en tarifas, paros y anuncios. Coincidió con el gold en 23 a 24 de 25 notas, cifra inflada porque la guía cita notas del gold. **v2 de movilidad, cierre (29/11):** Qwen2.5-7B en Kaggle marcó 11.847 de 23.203 notas como relevantes, con precisión 0,40 contra la referencia. Haiku revisó esas 11.847 y dejó 3.830; en el piloto, la precisión subió a 0,89 y el recall bajó a 0,67. Detalle en [`docs/v2-movilidad/`](docs/v2-movilidad/README.md). Falta decidir los criterios pendientes, la taxonomía y la parte C (embeddings) |
+| Clasificación y segmentación | **Piloto de residuos (10/11):** Qwen 2.5 3B en Kaggle, en [`scripts/clasificacion/`](scripts/clasificacion), con resultados flojos. **Etiquetado manual hecho (25/11):** Ignacio y Lauti etiquetaron 25 notas por track de movilidad y residuos, en [`etiquetado/`](etiquetado). Coincidieron en todos los campos en 12 de 25 notas de movilidad y en 3 de 25 de residuos. Los dos tracks ya están reconciliados: 4 de 25 notas son relevantes en movilidad y 17 de 25 en residuos. Las reglas están en las guías de [movilidad](etiquetado/guia-movilidad.md) y [residuos](etiquetado/guia-residuos.md), que son la base del prompt. **v2 de movilidad, parte A (26/11):** Haiku etiquetó 300 notas de referencia: 63 relevantes (21 %), con criterios dispares en tarifas, paros y anuncios. Coincidió con el gold en 23 a 24 de 25 notas, cifra inflada porque la guía cita notas del gold. **v2 de movilidad, cierre (29/11):** Qwen2.5-7B en Kaggle marcó 11.847 de 23.203 notas como relevantes, con precisión 0,40 contra la referencia. Haiku revisó esas 11.847 y dejó 3.830; en el piloto, la precisión subió a 0,89 y el recall bajó a 0,67. Detalle en [`docs/v2-movilidad/`](docs/v2-movilidad/README.md). **Parte C (30/11):** embeddings de Qwen3-Embedding-0.6B, 395 grupos de problemas y 21 vacíos relativos (más denuncia que solución publicada), en [`vacios/informe.md`](data/resultados/v2-movilidad/vacios/informe.md). Falta leer los grupos a mano y decidir los criterios pendientes y la taxonomía |
 | Grafo y análisis | **No iniciado** |
 
 ---
@@ -234,6 +234,12 @@ La segunda pasada con Haiku (detalle en [`docs/scrapping-webs.md`](docs/scrappin
 ```bash
 python etiquetado/segunda_pasada.py --armar data/resultados/v2-movilidad/movilidad_clasificado.parquet etiquetado/segunda-pasada/completa
 python etiquetado/segunda_pasada.py --unir  data/resultados/v2-movilidad/movilidad_clasificado.parquet etiquetado/segunda-pasada/completa
+```
+
+Grupos de problemas, soluciones y vacíos (requiere `pip install sentence-transformers scikit-learn` y torch para CPU; con la caché de embeddings tarda segundos):
+
+```bash
+python scripts/grafo/vacios_movilidad.py
 ```
 
 Para correr los mismos chequeos que el CI (requiere `pip install -r requirements-ci.txt`):
@@ -295,6 +301,7 @@ notas[notas["tracks"].map(lambda t: "agro" in t)]
 │           ├── movilidad_clasificado_revisado.parquet  Final: 23.203 notas, 3.830 relevantes
 │           ├── movilidad_clasificado.parquet        Salida de Qwen sola
 │           ├── gate/, gate2/, gate2-revisado/, humo/ Pruebas contra la referencia, con su gate-informe.md
+│           ├── vacios/                              Embeddings (caché), grupos de problemas y informe de vacíos
 │           └── README.md                            Qué hay en cada archivo y cómo se generó
 ├── docs/
 │   ├── analisis-datasets/
@@ -336,7 +343,7 @@ notas[notas["tracks"].map(lambda t: "agro" in t)]
 │   └── python-ci.yml                                CI de Python en cada PR: lint, límite de 100 MB y tests
 ├── scripts/                                         Scraping por fuente y limpieza (limpiar.py)
 │   ├── clasificacion/                               Filtro de ruido de movilidad, clasificador v2 con vLLM (clasificar_vllm.py), pipeline v1, versión vigente (version.py) y sus tests (test_*.py)
-│   ├── grafo/                                       Grafo de conocimiento y no-patrones sobre la clasificación
+│   ├── grafo/                                       Grafo de no-patrones (v1) y grupos y vacíos de movilidad (vacios_movilidad.py)
 │   └── diccionarios/                                Términos por track y alcance geográfico por fuente (alcance_fuentes.py)
 ├── CLAUDE.md                       Datos del evento e indicaciones para Claude
 ├── requirements-ci.txt             Dependencias mínimas del job de CI

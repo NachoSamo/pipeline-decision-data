@@ -186,6 +186,12 @@ La v1 (Kaggle, 10/11) clasificó 12.714 notas de residuos en 7 h 14 min sobre 2�
 - **Cómo:** [`etiquetado/segunda_pasada.py`](../../etiquetado/segunda_pasada.py) arma 95 lotes y une las respuestas; 95 subagentes Haiku de Claude Code etiquetaron un lote cada uno con [`prompt-segunda-pasada.md`](../../etiquetado/segunda-pasada/prompt-segunda-pasada.md). Quedan 3.830 relevantes en `movilidad_clasificado_revisado.parquet`.
 - **Descartado:** un filtro con embeddings entrenado sobre la referencia (pocas etiquetas) y correr un modelo más grande en Kaggle (horas sin medir).
 
+### Grupos y vacíos de movilidad, parte C (30/11/2026)
+
+- **Modelo:** Qwen3-Embedding-0.6B en CPU, elegido por tener el mejor puntaje en el benchmark multilingüe MMTEB entre los modelos chicos que se conocían a mediados de 2025. El grafo de la v1 usaba TF-IDF, que no relaciona frases con el mismo significado y palabras distintas.
+- **Qué se embebe:** la frase de problema y la de solución que extrajo Qwen, no la nota entera, para agrupar por problema y no por medio o tema.
+- **Vacío relativo:** 3 notas de demanda o más (tipo problema o ambas) y menos oferta propia que demanda. Primero se probó exigir cero oferta y una similitud menor a 0,55 con la solución más cercana: dio 0 vacíos, porque con este modelo las similitudes quedan entre 0,59 y 0,78 y casi todos los grupos grandes tienen oferta.
+
 ### Plan de scraping
 
 Cómo funciona cada script: [scrapping-webs.md](../scrapping-webs.md).
@@ -289,7 +295,7 @@ Esto da unas 60 notas relevantes por año si se mira solo la URL. La muestra es 
 - **Segundo gate y corrida completa (27/11 al 28/11):** con los ajustes, el gate2 empeoró: precisión 0,40 y recall 0,92 (146 relevantes contra 63). La corrida completa marcó 11.847 de 23.203 (51 %) en 397,8 min, con 0 JSON inválidos en el gate y prefix caching de 85 a 87 %. Detalle en [`docs/v2-movilidad/`](../v2-movilidad/README.md).
 - **Segunda pasada con Haiku (28/11 al 29/11):** ver "Decisiones tomadas". Quedan 3.830 relevantes.
 - **Lanzamientos de producto, criterio dispar:** en la segunda pasada, algunos subagentes contaron los lanzamientos de autos como solución concreta y otros no. Lo resuelve la decisión del equipo sobre anuncios de producto.
-- **Parte C:** embeddings y análisis de vacíos, sobre `movilidad_clasificado_revisado.parquet`.
+- **Parte C (30/11):** hecha con [`vacios_movilidad.py`](../../scripts/grafo/vacios_movilidad.py): 395 grupos, 151 de 3 notas o más, y 21 vacíos relativos. Falta leer los grupos a mano y decidir si los umbrales (`--umbral-grupo 0.35`, `--min-demanda 3`) quedan así.
 
 ### Fuentes
 

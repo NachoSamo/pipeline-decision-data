@@ -15,6 +15,7 @@ Cascada:
 | `gate2/` | Segundo gate, con el prompt ajustado | Celda 1 del notebook, mismo commit que la corrida completa |
 | `gate2-revisado/` | El gate2 después de la revisión de Haiku (piloto) | `segunda_pasada.py --unir` sobre `gate2/` con `etiquetado/segunda-pasada/piloto` |
 | `humo/` | Prueba de humo, 50 notas | Celda 0 del notebook |
+| `vacios/` | Embeddings en caché (`emb_*.npy`), grupos de problemas, grupo por nota e `informe.md` de vacíos | `python scripts/grafo/vacios_movilidad.py`, 30/11 |
 
 Cada carpeta de gate tiene su `gate-informe.md`, de `python scripts/clasificacion/evaluar_movilidad.py --salida <carpeta>`.
 

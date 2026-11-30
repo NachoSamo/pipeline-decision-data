@@ -65,8 +65,34 @@ movilidad de pasada.
 
 Hay muchas más soluciones que problemas: 2.957 notas de tipo solución contra 551 de problema.
 
+## Parte C: grupos, soluciones y vacíos (30/11/2026)
+
+Con [`vacios_movilidad.py`](../../scripts/grafo/vacios_movilidad.py). Informe completo en
+[`data/resultados/v2-movilidad/vacios/informe.md`](../../data/resultados/v2-movilidad/vacios/informe.md).
+
+- **Embeddings** de Qwen3-Embedding-0.6B sobre 3.821 frases de problema y 3.268 de solución.
+- **395 grupos** de problemas. 151 tienen 3 notas o más y cubren la mayoría de las notas. La mitad de los grupos tiene
+  1 o 2 notas.
+- **Hay mucha más oferta que demanda:** 2.830 notas de oferta propia contra 694 de demanda en los grupos de 5 notas o
+  más. Los grupos más grandes son genéricos (emisiones, congestión, carga de autos eléctricos) y casi todo es oferta.
+- **21 vacíos relativos:** grupos con 3 notas de demanda o más y menos oferta propia que demanda. Predominan el mal
+  estado y la falta de mantenimiento de trenes y subtes, las rutas y caminos deteriorados o inundados, y el servicio
+  nocturno.
+- **Por alcance**, notas de demanda en grupos de 3 o más: Córdoba 122 (9 vacíos), nacional 432 (17), Latinoamérica 81
+  (4) e internacional 136 (4). Un vacío cuenta en cada alcance donde tiene demanda.
+
+Límites:
+- **El método es una elección.** Los umbrales (`--umbral-grupo 0.35`, `--min-demanda 3`) son decisiones; si cambian,
+  cambian los grupos.
+- **La similitud no separa bien.** Con este modelo, la similitud con la solución más cercana queda entre 0,59 y 0,78
+  en todos los grupos. Por eso no decide si un grupo es vacío.
+- **Problemas genéricos.** Qwen a veces escribió el nombre de la categoría como problema, y esas notas forman grupos
+  grandes y genéricos.
+- **El desbalance de fuentes.** El dataset de soluciones viene de medios especializados, y eso empuja la oferta hacia
+  arriba.
+
 ## Pendiente
 
 - El equipo define los criterios que la guía no cubre (tarifas, paros, lanzamientos de producto, aviación, proyectos
   sin aprobar). Si cambian, habría que revisar esas notas.
-- Embeddings y análisis de vacíos (parte C).
+- Leer los grupos y los vacíos a mano antes de usarlos como evidencia.

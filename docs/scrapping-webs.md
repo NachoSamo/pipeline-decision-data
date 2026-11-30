@@ -424,6 +424,21 @@ python etiquetado/segunda_pasada.py --unir  data/resultados/v2-movilidad/movilid
 - **Etiquetado:** un subagente Haiku de Claude Code por lote, con [`prompt-segunda-pasada.md`](../etiquetado/segunda-pasada/prompt-segunda-pasada.md). Cada uno escribe `<carpeta>/respuestas/lote-NNN.json` con `id` y `motivo`.
 - **`--unir`:** valida que cada respuesta tenga exactamente los id de su lote y motivos de la lista. Escribe `<clasificado>_revisado.parquet`, con `relevante` y `motivo` de Haiku donde revisó, y las columnas de Qwen guardadas en `relevante_qwen` y `motivo_qwen`, más `motivo_haiku`.
 
+## Problemas, soluciones y vacíos de movilidad (parte C)
+
+[`scripts/grafo/vacios_movilidad.py`](../scripts/grafo/vacios_movilidad.py) trabaja sobre las 3.830 notas relevantes de `movilidad_clasificado_revisado.parquet`. Requiere `pip install sentence-transformers scikit-learn` y torch para CPU.
+
+```bash
+python scripts/grafo/vacios_movilidad.py --selfcheck
+python scripts/grafo/vacios_movilidad.py [--umbral-grupo 0.35] [--min-notas 3] [--min-demanda 3]
+```
+
+- **Embeddings:** Qwen3-Embedding-0.6B en CPU, sobre la frase `problema` (3.821) y la frase `solucion` (3.268) que extrajo Qwen. Los problemas van como consulta ("soluciones que lo resuelvan") y las soluciones como documentos. En una notebook de 12 núcleos tardó unas 4 h 45 min. Quedan en caché en `emb_problemas.npy` y `emb_soluciones.npy`, y solo se recalculan si cambia la cantidad de frases.
+- **Grupos:** aglomerativo por coseno, con enlace promedio y distancia media menor a `--umbral-grupo`.
+- **Demanda y oferta:** la demanda son las notas de tipo problema o ambas; la oferta propia, las de tipo solución o ambas cuyo problema cae en el grupo. También busca las 5 soluciones más parecidas al centro del grupo, de todo el dataset.
+- **Vacío relativo:** `--min-demanda` o más notas de demanda, y menos oferta propia que demanda.
+- **Salida** en `data/resultados/v2-movilidad/vacios/`: `grupos.parquet`, `grupo_por_nota.parquet` e `informe.md`, con vacíos, cruce por alcance y grupos.
+
 ## Pendiente de revisar
 
 - Los términos de uso de Visión Sustentable, Ecomundo, Futuro Sustentable, ECOBIZ, TN, Mongabay, CBA24N, Cadena 3, Resource Recycling, Circular Online, Mongabay en inglés y Grist.
