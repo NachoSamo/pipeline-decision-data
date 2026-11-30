@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://ipsnoticias.net/2026/01/construccion-de-telefericos-suscita-esperanza-y-temores-en-capital-mexicana/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ipsnoticias.net/2026/02/bloqueo-petrolero-de-eeuu-ya-agota-el-turismo-y-el-transporte-en-cuba/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://ipsnoticias.net/2026/02/los-autos-electricos-ganan-terreno-en-costa-rica-de-la-mano-de-marcas-chinas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ipsnoticias.net/2026/03/el-deficiente-transporte-publico-de-nigeria-deja-a-los-pasajeros-a-merced-de-los-ladrones/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ipsnoticias.net/2026/04/reforma-del-transporte-maritimo-mundial-ensombrece-a-comunidades-pesqueras/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ipsnoticias.net/2026/05/crisis-energetica-por-el-cierre-de-ormuz-deja-lecciones-a-america-latina/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://ipsnoticias.net/2026/09/transporte-electrico-la-ilusion-de-las-urbes-medianas-en-mexico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ipsnoticias.net/2026/10/transporte-en-cuba-recobra-algo-de-vida-con-el-regreso-de-buses-a-las-calles/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mamstartup.pl/autonomiczna-mobilnosc-wszedzie-bolt-i-pony-ai-nawiazuja-partnerstwo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mamstartup.pl/autopay-przejmuje-serwisy-winietowe-mamalu-i-poszerza-swoj-udzial-w-rynku/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mamstartup.pl/bolt-ostatnim-bastionem-europejskiej-mobilnosci-amerykanskie-spolki-wypieraja-lokalne-startupy-z-rynku/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mamstartup.pl/bolt-tworzy-najwieksza-platforme-taksowkowa-zjednoczonych-emiratach-arabskich/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mamstartup.pl/citython-2024-szansa-dla-startupow-mobilnosci-miejskiej/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mamstartup.pl/co-nowego-czeka-nas-w-kwestii-mobilnosci-toyota-chce-wspolpracowac-z-tymi-7-startupami/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mamstartup.pl/cyfrowa-rewolucja-w-komunikacji-z-urzedami-e-doreczenia-trafiaja-do-aplikacji-mobywatel/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://mamstartup.pl/jak-nie-zasnac-za-kierownica-arkadiusz-szczepanek-tcr-app-mobility-o-eliminacji-wypadkow-ze-zmeczenia/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mamstartup.pl/kod-innowacji-rusza-konkurs-dla-firm-stawiajacych-na-nowe-technologie-w-komunikacji-z-konsumentami/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://mamstartup.pl/komunikacja-przyszlosci-litewski-startup-rozwija-siec-laserowa-miedzy-satelitami-a-ziemia/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://mamstartup.pl/komunikacja-zbyt-rozwodniona-damian-wielechowski-commly-chce-espresso-nie-latte/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://mamstartup.pl/koniec-diesla-na-torach-wodorowe-mireo-plus-h-od-2026-roku-w-niemieckiej-sieci-kolejowej/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mamstartup.pl/minibus-bez-kierowcy-za-niedlugo-bedziesz-mogl-do-niego-wsiasc-w-parku-slaskim/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mamstartup.pl/nagrody-w-konkursie-innovation-2024-wreczone-pogaduszki-i-speakleash-docenione/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://mamstartup.pl/nowy-fundusz-polestar-capital-przyspieszy-rozwoj-e-mobilnosci-500-mln-euro-na-rzecz-mobilnosci-bezemisyjnej/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mamstartup.pl/polski-deep-tech-wkracza-na-brytyjskie-pole-walki-lacznosc-5g-od-microamp-dla-ministerstwa-obrony-uk/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://mamstartup.pl/polski-zespol-rkkvc-inwestuje-w-wysokowydajne-kompozyty-bcomp-zamyka-runde-serii-c-na-kwote-40-milionow-dolarow/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mamstartup.pl/polskie-nevomo-laczy-sily-z-dp-world-i-deendayal-port-authority-rozpoczna-badania-nad-autonomicznym-transportem-towarow-koleja-magnetyczna-w-indiach/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mamstartup.pl/spire-wierzy-w-potencjal-mooveno-inwestycja-w-mobilne-rozwiazania-dla-firm/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mamstartup.pl/tier-mobility-oraz-dott-lacza-sie-aby-stac-sie-najwiekszym-operatorem-mikromobilnosci-w-europie/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mamstartup.pl/trucks-vc-inwestuje-70-mln-usd-w-przyszlosc-transportu/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mamstartup.pl/w-programie-mobiscale-wygrywa-kombajn-technologiczny-dla-systemu-kaucyjnego/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://mamstartup.pl/warsaw-equity-group-podpisuje-umowe-inwestycyjna-z-vireo-ventures-to-ostatnia-inwestycja-weg-w-fundusz-vc/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mamstartup.pl/wodorowym-autobusem-po-warszawie-orlen-pozyskal-9-milionow-euro-na-projekty-wodorowe/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/01/araraquara-cat-amplia-horarios-de-atendimento-do-transporte-coletivo-a-populacao-aos-finais-de-semana/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/01/brt-sorocaba-oferece-152-pontos-de-acesso-ao-sistema-por-toda-a-cidade/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/01/indrive-chega-ao-top-3-entre-os-aplicativos-de-transporte-compartilhado-mais-baixados-no-brasil-em-2023/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/01/linhas-da-emtu-que-atendem-guarulhos-ganham-10-novos-onibus/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/01/obras-do-corredor-oeste-do-sistema-brt-entram-na-fase-final-e-terminal-ipiranga-passa-por-testes/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/01/passe-livre-escolar-e-meia-tarifa-da-emtu-podem-ser-solicitados-a-partir-desta-segunda-feira/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/01/paulistanos-e-cariocas-ja-podem-transportar-bichinhos-com-o-uber-pet/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/01/transporte-publico-tem-melhorias-e-amplia-oferta-de-onibus-em-sao-jose-dos-campos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/01/uma-das-mais-tradicionais-empresas-de-transporte-rodoviario-do-pais-viacao-cometa-apresenta-nova-identidade-visual/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/01/viacao-campo-belo-e-ambiental-transportes-recebem-15-novos-onibus-eletricos-eletra/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/02/aplicativo-da-emtu-apresenta-instabilidade-nesta-segunda-dia-19/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/02/ccr-metro-bahia-vai-funcionar-24h-durante-o-carnaval/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/02/cittamobi-divulga-pesquisa-sobre-tendencias-do-comportamento-dos-usuarios-de-transporte-publico-em-dias-de-chuvas/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/02/confira-a-operacao-dos-transportes-metropolitanos-no-carnaval/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/02/empresas-de-transportes-de-passageiros-investimentos/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/02/lady-driver-aplicativo-criancas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/02/linhas-da-emtu-que-atendem-mogi-das-cruzes-e-jacarei-ganham-cinco-novos-onibus/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/02/next-cre-que-o-brt-abc-va-transportar-600-mil-passageiros-por-dia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/02/sao-jose-dos-campos-renovacao-frota-onibus/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/02/sistema-de-recarga-do-bilhete-unico-apresenta-problemas-nesta-terca/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/02/transportes-metropolitanos-tem-mudancas-na-operacao-no-fim-de-semana-de-pre-carnaval/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/02/visualizacao-de-linhas-de-onibus-esta-indisponivel-no-aplicativo-da-emtu/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/03/confira-como-deve-funcionar-o-people-mover-no-aeroporto-de-guarulhos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/03/eletra-e-caio-apresentam-primeiros-onibus-escolares-eletricos-100-brasileiros/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/03/emtu-amplia-atendimento-em-linhas-intermunicipais-a-partir-do-dia-11/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/03/emtu-anuncia-mudancas-na-tabela-horaria-de-linhas-do-abc-paulista-e-da-regiao-de-campinas/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/03/fretadao-aluguel-de-onibus-micro-onibus-vans-empresas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/03/jacarei-cittamobi-aplicativo-deficientes-visuais-transporte-publico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/03/linha-2-verde-apresentou-duas-falhas-em-trens-nesta-manha/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/03/motoristas-de-aplicativos-lei-regulamentacao-trabalho/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/03/obras-do-vlt-em-santos-rotas-transporte-transito/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/03/prefeitura-de-mogi-das-cruzes-lanca-aplicativo-para-recarga-de-cartoes-de-transporte-e-recebe-nova-frota-de-onibus/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/03/tarifa-zero-sao-caetano-amplia-a-quantidade-de-onibus-nas-linhas-circular-gerty-e-circular-barcelona/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/03/trem-hyperloop-flutuante-da-china-atinge-velocidade-recorde-de-622-km-hora/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/autolotacoes-morros-santos-integracao-vlt/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/autopass-its-tecnologia-avancada-para-melhorar-o-transporte-publico-na-rmsp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/bauru-recebe-27-novos-onibus-para-transporte-coletivo/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/brasilia-amplia-oferta-de-transporte-publico-com-inauguracao-de-duas-novas-linhas/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/campinas-emdec-piloto-agente-presente/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/carro-voador-tamanho-real-eve-air-mobility/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/china-anuncia-trem-bala-cr450-inovacao-e-velocidade-na-rede-ferroviaria-de-alta-velocidade/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/cittamobi-site-rotas-consulta-linhas-transporte-coletivo/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/comissao-de-transportes-e-comunicacoes-da-alesp-aprova-projetos-e-sabatina-indicado-para-a-artesp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/confira-a-operacao-dos-transportes-metropolitanos-durante-o-feriado-do-dia-do-trabalho/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/diretor-do-metro-df-realizara-viagem-tecnica-aos-estados-unidos-para-estudo-de-modernizacao-de-ferrovias-de-passageiros/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/emtu-altera-tabela-horaria-de-cinco-linhas-intermunicipais-na-regiao-metropolitana-de-sao-paulo/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/emtu-altera-tabela-horaria-de-treze-linhas-de-transporte-na-regiao-metropolitana/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/integracao-do-sistema-de-autolotacao-de-santos-com-o-vlt-beneficia-usuarios-do-transporte-publico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/mercedes-benz-inicia-testes-cruciais-com-o-eactros-600-em-parceria-com-clientes/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/mobilidade-corporativa-sustentavel-fretadao-eletrificacao/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/motoristas-de-aplicativos-realizam-grande-protesto-em-sao-paulo/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/prefeitura-de-jundiai-recebe-veiculos-eletricos-em-parceria-com-grupo-shc-para-teste-de-15-dias/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/prefeitura-de-sao-paulo-adota-medidas-para-proteger-a-vida-no-transito/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/ribeirao-preto-aplicativo-cittamobi-registra-mais-de-5-milhoes-de-visualizacoes-em-marco/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/ribeirao-preto-inicia-teste-de-onibus-chines-em-busca-de-eficiencia-sob-altas-temperaturas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/sorocaba-brt-miniterminal-onibus-jardim-tatiana/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/04/trolebus-em-sao-paulo-uma-questao-de-viabilidade-e-sustentabilidade/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/alesp-da-aval-a-pl-que-torna-obrigatoria-adequacao-de-estacoes-da-cptm-a-pessoas-com-deficiencia/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/bicicletas-publicas-sao-jose-dos-campos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/cartao-especial-da-emtu-agora-pode-ser-solicitado-online/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/comissao-de-transportes-e-comunicacoes-da-alesp-aprova-proposta-de-pagamento-de-passagens-via-pix/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/dia-da-mobilidade-eletrica-em-sao-paulo-rumo-a-um-futuro-sustentavel/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/forum-cnt-mobilidade-sustentavel/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/indrive-crescimento-brasil/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/maio-amarelo-fretadao-seguranca-no-transito/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/moovit-planejador-regionais/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/mudancas-nas-linhas-de-onibus-intermunicipais-durante-a-virada-cultural/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/navio-da-byd-chega-ao-brasil-pela-primeira-vez-e-atraca-no-porto-de-suape/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/next-mobilidade-promete-concluir-brt-abc-ate-2025-e-iniciar-operacoes-em-2026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/nova-frota-de-onibus-em-ribeirao-preto-maior-conforto-e-sustentabilidade/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/people-mover-guarulhos-agosto/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/prefeitos-do-abc-paulista-avaliam-andamento-das-obras-do-brt-abc-em-reuniao-com-a-next-mobilidade/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/prefeitura-de-ribeirao-preto-introduz-adesivos-com-qr-code-para-consulta-de-horarios-de-onibus/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/prefeitura-de-sorocaba-recebera-50-onibus-eletricos-zero-quilometro-atraves-do-pac-selecoes/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/projeto-de-lei-propoe-autorizar-circulacao-de-carros-de-aplicativos-em-corredores-de-onibus-em-sao-paulo/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/renovacao-frota-braganca-paulista/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/saiba-como-funcionara-o-free-flow-sistema-de-cobranca-automatica-de-pedagios/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/secretaria-dos-transportes-metropolitanos-publica-edital-internacional-para-compra-de-44-novos-trens-para-o-metro-de-sao-paulo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/sorocaba-terminal-ipiranga-corredor-oeste-brt/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/summit-mobilidade-2024-debate/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/trolebus-e-reconhecido-em-todo-mundo-e-desvalorizado-no-brasil/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/uber-impacto-brasil/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/05/volksbus-22-260-s/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/06/alstom-e-linhauni-apresentam-o-design-dos-trens-da-linha-6-laranja-de-metro/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/06/aumento-de-10-nas-multas-da-sptrans-contra-empresas-de-onibus-em-sao-paulo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/06/barueri-lidera-em-infraestrutura-e-mobilidade-urbana-no-indice-igma-2024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/06/bicicletas-compartilhadas-chegam-ao-centro-de-sao-jose-dos-campos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/06/campinas-linha-422-tera-novo-trajeto-no-jardim-irmaos-sigrist/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/06/carros-eletricos-crescimento-no-brasil-e-a-participacao-feminina/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/06/concessionarias-do-grupo-ccr-conquistam-cinco-categorias-no-premio-da-artesp/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/06/demanda-por-transporte-fretado-cresce-20-com-retorno-do-trabalho-presencial/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/06/digitalizacao-das-tarifas-de-onibus-no-df-impactos-e-adaptacoes-necessarias/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2024/06/emtu-introduz-novos-onibus-nas-linhas-gerenciadas-pela-viacao-osasco/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    }
+  ]
+}

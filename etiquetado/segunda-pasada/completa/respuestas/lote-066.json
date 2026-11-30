@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.clarin.com/ciudades/via-muerta-usa-tren-rompe-autos-causa-embotellamientos-sacan_0_55qUki3Piu.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/viaducto-tren-belgrano-sur-obra-termina-falta-vias-lleguen-constitucion_0_E03fozDKbD.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/viajan-pasajeros-parados-trenes-colectivos-largas-colas-dudas-debe-hacer-controles_0_YlsosJ0Cu.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/viajar-capital-auto-gba-cuesta-760-dia-gente-pasa-transporte-publico_0_q1B9izRB2.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/viajar-combi-40-caro-usuarios-vuelven-transporte-publico_0_Hy0_UNYbm.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/viajar-cuesta-llegar-palomar-aeropuerto-low-cost_0_Hy7Y1FdIz.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/viajar-mal-convirtio-rutina-estres-incertidumbre-horas-perdidas-fallas-demoras-colectivos-trenes_0_i01ccKmEyo.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/viaje-entranas-subte-c-funciona-sistema-senales-reemplazo-1934_0_iteFwhFa.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/viajes-moto-aplicacion-ganan-terreno-claves-explican-ademas-precio_0_0redi5JZ3A.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/victimas-transito-aumentaron-muertos-autopistas-motociclistas-afectados_0_4Ld3KuqFfN.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/victimas-transito-ciudad-pandemia-muertos-90-peatones-motociclistas-ciclistas_0_G8jXIczu0.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/video-colectivero-cruzo-barrera-baja-jose-c-paz-quedo-medio-vias-pasaba-tren_0_repYc7NgxB.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/video-construyen-nuevas-conexiones-lineas-subte_0_qM1HNxm7C.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/video-muestra-cruza-gente-esquina-peligrosa-retiro_0_Bk0PRzobZ.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/video-pidio-dinero-viaje-andaba-escalera-mecanica-subte-apagada_0_NyEhqmTpu.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/video-seguridad-vial-fotomultas_0_Qb4JzKRoN.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/video-tren-sarmiento-quedo-llegar-once-pasajeros-salir-caminando-vias_0_Yb7MMaLRRc.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/video-viaja-tren-mitre-corre-10-metros-suelo_0_U9qgbyJlG.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/video-viral-muestra-peligro-bajar-tren-hora-pico_0_kGSDzom9sy.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/viernes-aumenta-vez-transporte-suben-trenes-colectivo-va-18_0_KD3GW5f2v.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/viernes-viajar-subte-40-caro-pagar-descuentos-mantienen_0_GwGur2H8PL.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/votacion-masiva-cambia-horario-subte-julio_0_BkKFdWbxW.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/vuelta-clases-dato-sorprendio-viajes-bici-crecieron-colectivos-subtes_0_VYxwkVwx1.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/vuelta-clases-miercoles-transporte-publico-prioritario-alumnos-docentes-colectivos_0_1UJB1ZPGn.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/vuelta-clases-presenciales-transporte-publico-sumo-60-mil-usuarios_0_fgmy2PTRl.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/vuelta-clases-tramitar-permiso-ir-escuela-transporte-publico_0_tJwu9nHTS.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/vuelven-aumentar-colectivos-subtes-peajes-ciudad-nuevas-tarifas-rigen-manana_0_XNpfLJ8pEc.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/vuelven-colectivos-casco-historico-proyecto-sumar-buses-electricos-zona-quedo-transporte_0_YQ0nYj9tmp.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/vuelven-instalar-30-estaciones-ecobici-sacaron-pandemia_0_cdh9xgI85.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/zona-paren-motos_0_HkfQ0iP3wQg.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/cultura/-imaginas-moverte-ciudad-15-minutos-investigador-carlos-moreno-plantea_0_81wUfC0juU.html",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/a-fondo/multas-conductores-vayan-lento-carril-izquierdo_0_S1rpt-Mwb.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/a-fondo/rimac-auto-electrico-veloz-mundo_0_B1vW94zkb.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/auto-electrico-gasta-10-veces-naftero_0_ry-eoRtUz.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/auto-electrico-vendido-mundo-confirmo-llegada-argentina_0_B19HJzlKM.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/autos-electricos-lifan-quiere-traerlos-argentina-dependemos-gobierno_0_ByNbh9GjW.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/autos-hibridos-electricos-confirmada-llegada-argentina_0_H1nF-PttM.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/autos-hibridos-electricos-vendran-pais_0_HkzneptWZ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/china-funciona-redes-autos-electricos-compartidos-grandes-mundo_0_rkzG5yysZ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/crean-sendas-peatonales-tridimensionales-llamar-atencion-conductores_0_SJ_prj9o-.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/finalmente-vende-primer-auto-electrico-pais_0_Skf4kEvKf.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/ford-general-motors-electricos-autos-pickups-suv_0_H1wG5tGhZ.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/francia-quiere-deshacerse-autos-combustion_0_SJjD1gn4W.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/industria/autos-electricos-impuesto-saca-mercado_0_By4rSeqb-.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/industria/experto-aspiradoras-fabricante-autos-electricos_0_ry_GqWDPX.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/industria/gobierno-impuestos-importacion-autos-ecologicos_0_BJe5MuQgZ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/lo-nuevo/modelo-electrico-listo-venderse-pais_0_BkyVPix-W.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/lo-nuevo/nissan-apuesta-auto-solo-pedal_0_Hy5TWoXUW.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/lo-nuevo/tesla-saca-mercado-semana-esperado-model_0_Sku_pTw4W.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/multas-peatones-crucen-mirando-telefono-celular_0_ryL9ugZAZ.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/pagani-planea-fabricar-auto-electrico_0_HyzopOOPM.html",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/precio-auto-electrico-vendera-argentina_0_SkZWCuL4M.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/renault-kangoo-ze-anda-primer-vehiculo-electrico-vendera-pais_0_Bk7QUHx5-.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/salon-del-automovil/audi-tron-sportback_0_rkUF0U7xZ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/salon-del-automovil/autos-hibridos-electricos-vendran-pais_0_rJfmcI_MW.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/salon-del-automovil/futuro-movilidad-vez-cerca_0_BJki4vH7-.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/seguridad-vial-control-estabilidad-auto-costo-60-dolares_0_ByjwlBS2Z.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/seguridad-vial-pasajeros-abrocha-cinturon-plazas-traseras_0_ByqDlcEtW.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/tecnologia/auto-movido-energia-solar-existe-puede-reservar_0_r181RnnLZ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/tecnologia/eficiente-kilometros-equivalente-litro-nafta_0_ByiFpuIu.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/tecnologia/movilidad-futuro-electrica-autonoma-conectada_0_ByFLhb6Eb.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/de-autos/tesla-analiza-adonde-instalar-cargadores-autos-electricos-argentina_0_BytUMSt-Q.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/deportes/ascenso/campana-une-futbol-ascenso-uso-casco-moto_0_9G5N91TbQ.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/deportes/seleccion-nacional/paro-subtes-lineas-afecta-horarios_0_3G33ChiRKL.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/-revolucion-renault-crea-nueva-empresa-englobar-vehiculos-electricos_0_ywiX4xnANq.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/economia/Colectivos-vez-amenazas-gasoil_0_By--AVbpvQx.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/Presentaron-verde-feria-tecnologia-Vegas_0_B1fw4yOTDQe.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/Roggio-grupo-chino-subte-cordobes_0_BJfS1x8aPXe.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/Sorpresa-operadores-estatizacion-trenes_0_BJeqK7qvme.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/Trabajadores-liberan-molinetes-Linea-subte_0_S1HddtUaPQx.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/activar-beneficio-permitira-personas-discapacidad-viajar-gratis-cud-funcionara_0_ZmW53YoB7T.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/amba-queda-3-4-pesos-destinan-subsidios-colectivos_0_ibLtDlIA8K.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/economia/ano-podra-pagar-transporte-publico-tarjetas-billeteras-codigos-qr-pais_0_wOesxxB2RZ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/argentina-comprara-trenes-electricos-rusos-us-864-millones-san-martin-dicen-podrian-usarse-ramales_0_u8ppl7nGm.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/arranca-pago-qr-subte-plena-tension-mercado-pago-banco-tomo-delantera_0_kBzFuOl3MN.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/aumenta-miercoles-precio-tarjeta-sube_0_8ZhBFQwA3I.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/aumentan-trenes-costara-viajar-partir-mayo_0_zf30OKQtmb.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/aumentaran-subsidios-colectivos-capital-conurbano_0_SyulpY2sDmg.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/aumento-7-colectivos-nacionales-amba-18-junio-nuevas-tarifas-lineas-afectadas_0_97YKZkfWmv.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/aumento-boleto-tren-amba-cuesta-viajar-partir-hoy_0_eyDoFAtLQo.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/aumento-boleto-trenes-costara-viajar-lunes_0_eSCjnAZWtk.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/aumento-trenes-mayo-queda-boleto-tarifa-social_0_Qc7FdPta1i.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/aumentos-transporte-intento-recortar-cuenta-subsidios-100-000-millones_0_p0hs8h6r3.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/economia/autos-electricos-apuesta-alemana_0_HyHkTouvmx.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/economia/autos-hibridos-electricos-representan-15-todas-ventas-0km_0_xgRAj30BFq.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/autos-voladores-conductor-coches-generadores-energia-portatil-ve-futuro-mayores-automotrices-china_0_iQcdAYq0b1.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/economia/bicicleta-electrica-nueva-estrella-movilidad-urbana_0_Br003SlZo.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/bicicletas-mayor-marca-europea-ensamblara-modelos-pais_0_VMFzO5C50.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/bmw-electrico-reemplazable-viajes-largos_0_ryY82SowXx.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/boleto-1500-pesos-advertencia-camara-empresaria-quita-subsidios-colectivos-interior_0_zmUoBZkyW6.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/economia/boleto-colectivos-aumenta-10-amba-semana_0_v1CYGX3wkp.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/boleto-minimo-colectivo-800-gobierno-prepara-salto-teme-efecto-inflacion_0_YfT7IZ4lCy.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/burbuja-bicicletas-pincho-ventas-precios-derrumban_0_6L98MgUZe5.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/economia/cambios-sube-gobierno-modifico-tarifa-social-descuento-deja-seguir-subas-boleto_0_3eaI9EPrjs.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/economia/caputo-pone-subsidios-colectivos-aleja-paros_0_n7wQaYu6Mg.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/economia/cargadores-autos-electricos-30-locales-mcdonald-s_0_UeLuInPxN.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/caso-piloto-salta-puede-pagar-transporte-publico-celular_0_FCKcbNJlt.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/catt-aclaro-lunes-paro-transporte-haran-asambleas-9-11_0_tPod5XSL8X.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/chery-promete-inversion-us-400-millones-producir-autos-electricos-argentina_0_Ik4zIhAi8g.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/ciudad-anuncio-vagones-metro-madrid_0_r16C2rsvmg.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/colectivos-china-ingresa-negocio-solo-amba-mueve-us-6500-millones_0_urRZc0tB2y.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/colectivos-frecuencias-nacion-quiere-correr-decisiones-tarifas_0_E3Zril0iVX.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/colectivos-gobierno-dara-subsidios-evitar-paros-podria-seguir-congelamiento-tarifas_0_Jg0Ho0DmTP.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/economia/colectivos-interior-amenazan-suspender-servicios-gobierno-aumenta-subsidios-contemplados-presupuesto_0_f_QdCSO3h.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/economia/colectivos-subte-peajes-prepagas-alquileres-aumentos-vienen-partir-enero-2024_0_RWmBHf7hWJ.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/comienza-funcionar-codigo-qr-pagar-subte-celular-solo-usuarios-billetera_0_4XFoCQil0K.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/compra-vagones-nuevo-cuento-chino_0_H18fnGaTwme.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/cordoba-investigar-contrato-construir-subtes_0_ByqmrTSTw7e.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/coronavirus-argentina-empresas-transporte-automotor-alertan-podran-pagar-salarios-choferes_0_QVdGELwMq.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/economia/credito-us-160-millones-transformar-50-kilometros-ruta-40-san-juan_0_sS79ISnVWZ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/crisis-aumentos-tarifas-caen-pasajeros-subtes-colectivos_0_RNlkA5FLYU.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/crisis-colectivos-boleto-deberia-1400-sistema-funcione-normalidad_0_6DsdPN88Qm.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/economia/cumple-pide-gobierno-nacional-precios-realizar-mismo-viaje_0_qcgQeG1B9W.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/economia/deuda-interna-trenes-carga-proyectos-incrementar-actividad_0_nCRhIpBrAI.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/dias-comprar-bicicletas-18-cuotas-interes_0_KLZvcVPRQv.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/economia/-tren-caro-pais-cobran-170-3-kilometros_0_zC4jwHse.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/economia/bicis-alternativa-transporte-publico-esperan-boom-ventas-termine-cuarentena_0_yJ-jpPBe7.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/economia/economia/boris-johnson-lanza-revolucion-productividad-gran-bretana_0_le0-ChFy.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/economia/economia/subsidios-transporte-boleto-colectivo-cubre-solo-10-costos-operativos_0_OTpKbkZzeB.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/economia/economia/eliminan-renovacion-automatica-permisos-empresas-colectivos_0_e7e2cuTW4.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/economia/gobierno-subsidiara-compra-camiones-colectivos_0_SJl00FwNX.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/economista-fabrica-bicicletas-inclusivas-rosario_0_45yLMcSi.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/economia/efectivo-manda-80-argentinos-usa-aplicaciones-pagar_0_iVzvwapPV1.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/electricos-preparan-copar-mercado-mundial_0_r1z6eiuP7e.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/economia/empresa-argentina-operara-tren-historico-peru-inversion-millonaria_0_eoav7qQfSw.html",
+      "motivo": "problema_o_solucion_concreta"
+    }
+  ]
+}

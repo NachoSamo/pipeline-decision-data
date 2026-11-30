@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "I4Z5XOKQURG2FKZWSSIG6LCU6I",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "I5A2HD2WQOTXADT6DSQZ5LIS2Y",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "I5LPP3NBGJBIVDALG54YBYWGKE",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "I6VPH4TPTNHHRJ376CXQJ3TENI",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "I7SW7XCHLGH6UCXGACMNUGM3FQ",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "I7ZS5PBP7FEZDMWI3XAKEF7434",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "IAFNKB74P5EHFCOFNKM4NAWCMA",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "IALH7ZXQQZDSJBGXPXEM6IRW5Y",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "IBFFVHJXV5DL3EQHPJW2ZC7NVQ",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "IC7VFFZQXJA6TC2U3SGNZL6WEI",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ICUQGZMGVFFMZP2RYDUARS24CI",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ICWCXHBIZZGITESEM2LEQ36OTY",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "ID2OFG47ASWNHYZISWQ723NFRA",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IDITBM2WDZFDBODQS3HTR5PNJA",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "IDQKLSLF2NGQDFVECRXARQU3XY",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IDUOFX7M2NG4HCMFOBTSZQJZWY",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IE7ABKOKCI4GSZWADWFC4PINWU",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "IEVRUNQPT5GUJPDYKGJDMV44C4",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "IF2PJWVKDJETHAT5PFPJDXJBJI",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IF4I2JYAUBG65BQC5TEWXD4YXQ",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IFGH55IXHLRWYEFTOZ6RILRU74",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "IFMQD43QF5G4ZMIVLPTOG5KMP4",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "IFOIUFWPIJDT3KIR2FLUUW7254",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "IFPGWDT64ZBDRIZHBY2GMVJF7M",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IFRRZ352H5CCTKXOL4SF7HBG2A",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "IFTNT7DYM2YGGHSW42YH6DYGVA",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "IFW7UMLLGRHMHJWJKSS4HJNQXM",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "IG4QZDWMIVBF5BJDXUZ5P2XNYA",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "IGCVMHO55FDM3NX4WGTJII3A7Q",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "IGFAEAKF5VD77J75AU65RDV3C4",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "IGXYQIFC7ZEIPPMVYDZVT7E5YM",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "IGY5URMFVFAWTCDC5N2DPJMJIE",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IHA45WQOARHD7OE6DIUXYHIA6Q",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IHUCPZTXS5GF7ATDR7AQYM6ZKY",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IHW7IFB2ANFPJFJQ6N7ACKP2SA",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "IHWVDA2NP5DYHGOTRI4GOBPOJE",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "IHXBDNV42FBS7JT4JJOICIUOJU",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "IHYYVRLY6RFJXDSGLMI24C7SZY",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "IIJLTUOUWVC6TJUB7NZ23FX5MU",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IIKFZTE5UBHQ7M5MPLRLGCG6NM",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "IIRHP6MPPFO2QSQ4J3FQIJHQH4",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "IJAEH5RDNVDQTGBRW7ZNB65IWE",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IJFG4ACBLZCIZDEZ63Q2DDYDUA",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IJINBRF45VBQDGQMFPP3RL35RQ",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IJKOOHPY3NFWRASQJ256BB33KA",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "IKTMDR6QJ5B4JMPE62JBABVYDQ",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "IKVCTSYL2NB2PJTAK2BL3R2G2M",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "ILPDHCBBMKF5CV3VFEYWEBDDOA",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "ILQMJG5PLRAG5EPOBJLSDNDZOI",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ILUECIJ2DRDZDDQXFB3F4MRGII",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ILVJVEMMSBCTTEDX37JCU6N7R4",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "ILXJZS7ZRLFQVYKV6RRB4JAFWQ",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "ILY377YTQNFSTA25WV3AF3NNWM",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IMAPXXSMFNH7HHOHAMERKZBUXI",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "IMM6NSFLHBEUJLBVIQQAVQ4JLU",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "IN5MCXO5DFACPL37UJ3QNZ22CM",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "INILNNKDDVBQLPX7DMRK3IXTDQ",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "INK7TTPZKRCHFMRKWBWEYNLXBI",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "INM5QTDJTNHUDJDUOHEULPVD6U",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "INO4IFPZKRHJXCQUAPKZCE7ZSI",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IOTWOYWSUVHYFPWDDFW7GTDVVA",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "IOU6BP6VI5AF3IDEHYVZLEVHIA",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IPP5WRUS5BAH7GLG66FG53V4RA",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "IQ35G2N6YZGKLDU3SHRPUXQKZA",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "IQAF4FJFBOBD2NKGAZ6VHGTGY4",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "IQNZRFOGDNCUJBTS6VR5JVUZGM",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IQYURTRTTBAFRH6FULEHQMFPCA",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "IRUCQ7DIW5FACU6MCQBICLYFJM",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IS7HOD77UZDRNJS3AVLVHNKZUY",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IT35SALWNVHFHBGB2IGO6CB2EA",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IT55HQQX6BGCNB2PJJ6NY3Z2JE",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IU56JF4PUND2NPQE2ONDCNXELU",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "IUP2C7WY4BHMVBQS4IQBLPAXFY",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IURLOY5UDZHUZEAJBSKLWN4TBM",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IVPPEXXCEVBPRJLOUK2V4HYUAQ",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IWE6T5KBOBDHTASN3NAAN36FWE",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "IWKCIY62ENHIFO7RE7LKIDOSR4",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "IWS4U3UFXNBYFOVTIM6Q5MX3UY",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "IWZLL6LP5ZAMVO4BSUG5XCQ2PY",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "IX5JBVRPD5CKLLIP3VWM2EM47A",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "IXIGEQCL45A6FI5LRZHVYLGWZM",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IY4IE56FBZHYJN42HZSKQEQIWQ",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "IY6IW3GV6ZBHZKMHWMWRYC6ZUU",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IYIASV5PCVBW3AA4ANPRBR7VBY",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IYKRJ24CD5CMTNNORQ6PHYVLN4",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IYRSDUMV2FC4NBWKLV6WFAJCCI",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IYVAQ47PGZESHAQG67BQOYFR2Y",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "IZB5CBMVZN4BIPL3VYWV6BADZU",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "IZF2K7QC3RGCPGYGH2OW2DFTNM",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "IZFF6XI3ONCHVOU44SZP7RW35Y",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "IZN2XR22KNABOCQXI6JDVDMEMA",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "J2I73HI6Q5EWJCZKZKQQ2AVIHE",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "J36JBDNS6NGBTOVM6J26QNSTRE",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "J3KW4EAQL672W2V4ABY74NH6HY",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "J3UU4O3FRZC6BMBZ4QJLXAH434",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "J3XJE5CHK5ACRKADMGFZZCC57E",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "J3XNUFBFXFH3VBCJE4G6OTDAUY",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "J42WQWWLVJGUJHGCFFKR76YWRE",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "J455G5WB4ZAKPH3AAHP4EUTHSQ",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "J4GFIEQQDZCLTEEIVETL2P5GJU",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "J4QQ6NJHDJCM7I7OCJBHHFMPMM",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "J5MWVIB2U5FMFELLWU4N6GDNDA",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "J5R4A4LVO5GB3LAL4X6BY5GWV4",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "J5TGGYFBANDQJC6XS3ZCDJOCJM",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "J5XJF3T63RGHVBQGR2QAK7EHPE",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "J63NJ3CRNFA7LFNELVUR7X56HI",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "J67UAKAXDZD57KSN6QNMOW2WSI",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "J7TTT5N74FFZVN6PG7DAZV7QRI",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "J7U7WXHXTBEQNDRQERQXNER6RI",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "JA3T6WRPTFFMTAJGVJ4WKZ4554",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "JAWFUBLNEZ4WIBJRU5DH7JWURI",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "JAX4BKY2XMOREMW4TOBDSMI3IE",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "JBGY33BXQ5F7RDTEO4LPQK44DA",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "JBPEQMJ2TFDBBELZ43ZUMHRJC4",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "JBQYKW2GRJFP3LOGII7RCBBGR4",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "JBU5NJL3YZBKTMUIISHEOEP5ZY",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "JC3KTJ5L45EPTFQLRIXTKRMX4M",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "JC5XMYEUX4T3IT4TQAHLSJ4EYU",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "JCCGAVOFBZEJ5KJWB4RZUFEMWY",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "JCJR7ZKT2FC3VHGYBVJ2DV6RBU",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "JCKPBJ4TRTQDSJFIIAOBJ4XSRE",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "JCW7CTR4TFEVTFQMJYNYXNOPIA",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "JCWXL5FZSVFP5PIHO7DMFRO3J4",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "JE5OAWWLS5A7BJX3G3ADSU7NVE",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "JEJ3URUQSJBXJM7WQBXP5266QU",
+      "motivo": "problema_o_solucion_concreta"
+    }
+  ]
+}

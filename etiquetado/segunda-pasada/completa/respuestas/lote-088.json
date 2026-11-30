@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.lanacion.com.ar/economia/de-los-trenes-a-la-jardineria-comenzo-el-ajuste-en-una-de-las-empresas-mas-dificiles-de-privatizar-nid09052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/desde-este-lunes-aumenta-el-boleto-de-los-colectivos-en-el-amba-casi-un-10-nid17112025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/despues-de-la-oficializacion-de-la-eliminacion-de-la-doble-licencia-para-el-transporte-de-carga-los-nid28032025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/el-bcra-definio-el-sistema-para-permitir-el-pago-de-boletos-con-codigos-qr-nid27022025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/el-boleto-de-colectivos-aumenta-1116-desde-este-lunes-en-la-provincia-de-buenos-aires-como-quedan-nid03052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/el-gobierno-adjudico-el-cupo-anual-para-importar-autos-electricos-e-hibridos-sin-aranceles-nid28072025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/el-gobierno-analiza-aumentar-el-boleto-de-colectivos-en-el-amba-y-girara-fondos-para-aliviar-la-nid30042026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/el-gobierno-aprueba-un-nuevo-reglamento-para-evitar-congestion-de-vuelos-en-el-aeroparque-jorge-nid27082025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/el-gobierno-aumentara-18-el-boleto-de-tren-en-el-amba-y-2-el-de-colectivos-desde-la-proxima-semana-nid11052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/el-gobierno-busca-renovar-trenes-para-el-amba-con-una-inversion-millonaria-nid20112025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/el-gobierno-convoco-a-las-empresas-de-colectivo-para-destrabar-el-paro-de-colectivos-en-amba-nid09042026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/el-gobierno-destina-2800-millones-por-dia-para-sostener-trenes-argentinos-en-2025-nid05082025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/el-gobierno-dijo-que-eliminara-la-licencia-interjurisdiccional-para-el-transporte-de-carga-nid18022025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/el-gobierno-establecio-un-nuevo-esquema-para-los-subsidios-de-las-lineas-de-colectivo-en-el-amba-nid05112024/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/empresas-de-colectivos-del-interior-advierten-que-podrian-recortar-servicios-nid21062026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/ferrocarriles-de-carga-sin-canon-y-con-varios-interesados-el-gobierno-redacta-los-capitulos-finales-nid20062025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/hay-menos-colectivos-en-la-calle-por-el-aumento-del-gasoil-nid06042026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/ia-al-volante-como-las-apps-de-movilidad-usan-tecnologia-para-prevenir-delitos-nid01052025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/la-ciudad-pidio-autorizacion-de-endeudamiento-por-us1350-millones-para-financiar-la-linea-f-de-subte-nid11032026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/la-suba-en-el-boleto-del-tren-en-el-amba-fue-menor-a-la-anunciada-finalmente-el-pasaje-aumento-107-nid18052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/negocios/benito-roggio-transporte-participara-en-la-modernizacion-del-tren-huancayo-huancavelica-en-peru-nid03062025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/negocios/concentracion-sobre-ruedas-la-empresa-que-pico-a-dos-competidores-y-cambia-el-mapa-de-colectivos-en-nid24062025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/negocios/creo-un-modelo-de-acceso-al-credito-para-solucionar-uno-de-los-grandes-problemas-de-movilidad-nid27122024/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/negocios/del-credito-a-la-autopista-como-se-reconfigura-la-movilidad-argentina-nid10092025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/negocios/inversion-de-us45-millones-incorporan-la-mayor-flota-a-gnc-del-transporte-urbano-de-pasajeros-nid25112025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/negocios/mucho-mas-que-una-bicicleta-electrica-nid18072026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/negocios/mundial-2026-uber-suma-hospedaje-movilidad-y-experiencias-para-hinchas-nid24062026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/no-funcionan-los-trenes-de-retiro-que-ramales-estan-interrumpidos-cuales-limitados-y-hasta-cuando-nid16062025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/polemica-en-formosa-cobran-un-nuevo-impuesto-a-camiones-y-colectivos-no-registrados-en-la-capital-nid11112025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/privatizacion-del-belgrano-cargas-obras-obligatorias-un-fondo-por-la-venta-de-trenes-y-nid20082026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/se-podra-pagar-con-mercado-pago-el-boleto-de-colectivo-nid11082025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/sturzenegger-anuncio-la-desregulacion-del-transporte-maritimo-y-dio-de-baja-trabas-sindicales-nid21052025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/sturzenegger-explico-los-cambios-del-gobierno-para-descongestionar-vuelos-en-aeroparque-nid27082025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/tasa-vial-doble-imposicion-y-castigo-al-trabajo-y-la-movilidad-nid31032026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/todos-los-aumentos-que-llegan-en-noviembre-cuanto-subiran-la-luz-el-gas-el-transporte-la-prepagas-y-nid30102026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/transporte-publico-pese-a-los-aumentos-el-boleto-cubre-menos-de-un-tercio-del-costo-del-sistema-nid23052026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/trenes-los-detalles-del-plan-oficial-de-mas-de-300-obras-para-enfrentar-la-emergencia-ferroviaria-nid13012025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/trenes-un-sistema-que-vive-en-emergencia-y-que-no-puede-revertir-el-deterioro-nid11112025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/ushuaia-suma-el-pago-con-tarjeta-de-credito-y-de-debito-para-viajar-en-colectivo-como-funciona-nid09032026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/viajar-con-descuento-cada-vez-mas-pasajeros-usan-tarjetas-y-billeteras-virtuales-en-el-transporte-nid12062025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/vuelve-a-aumentar-el-pasaje-de-colectivo-en-el-amba-el-minimo-llegara-a-700-nid16032026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/economia/ya-son-mas-de-100000-los-viajes-diarios-en-colectivo-que-se-pagan-con-tarjeta-y-qr-en-todo-el-pais-nid30052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/editoriales/autopistas-peligrosas-y-congestionadas-nid03052025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/editoriales/conductores-y-peatones-respeto-nid20022026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/editoriales/el-ferrocarril-de-cargas-la-cenicienta-del-transporte-nid09072025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/editoriales/el-futuro-del-ferrocarril-de-cargas-nid06072026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/editoriales/el-monopatin-un-vehiculo-mas-nid15102026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/editoriales/en-bicicleta-por-la-inclusion-nid05122025/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/editoriales/proteger-al-peaton-nid21082026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/editoriales/seguridad-en-el-transporte-nid05062026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/editoriales/transporte-automotor-y-desregulacion-nid11052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/el-mundo/como-un-pais-petrolero-como-noruega-se-convirtio-en-el-lider-mundial-de-los-autos-electricos-nid14012025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/el-mundo/el-gobierno-britanico-le-declara-la-guerra-a-los-que-usan-celulares-sin-auriculares-en-el-transporte-nid22102026/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/el-mundo/encontraron-una-bomba-de-la-ii-guerra-mundial-cerca-de-paris-y-paralizaron-la-estacion-de-trenes-nid07032025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/el-mundo/eurostar-suspendio-todos-los-servicios-de-trenes-desde-y-hacia-londres-en-plena-temporada-por-las-nid30122025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/el-mundo/la-emblematica-oxford-street-de-londres-se-volvio-peatonal-los-detalles-nid26102026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/el-mundo/polemica-y-malestar-en-francia-por-los-nuevos-trenes-sin-ninos-prohiben-el-ingreso-a-menores-de-12-nid25012026/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/el-mundo/se-incendio-un-ave-madrid-barcelona-y-hay-demoras-en-los-trenes-de-alta-velocidad-nid12102026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/el-mundo/sin-combustible-y-con-menos-transporte-cuba-aplica-un-plan-de-emergencia-para-evitar-el-colapso-nid09022026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/el-mundo/un-neumonologo-explico-en-detalle-el-impacto-de-la-alerta-por-calidad-del-aire-en-nueva-york-sobre-nid17072026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/el-mundo/un-robo-de-cables-paralizo-los-trenes-de-alta-velocidad-en-espana-a-una-semana-del-apagon-masivo-y-nid05052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/espectaculos/personajes/timothee-chalamet-fue-al-estreno-de-su-pelicula-en-bicicleta-y-termino-con-un-multa-nid16012025/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/adios-autos-walmart-vende-en-eeuu-una-bicicleta-electrica-ultrarapida-a-us606-nid12102025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/agencia-de-seguridad-vial-de-eeuu-abre-investigacion-sobre-el-cybercab-de-tesla-nid04092026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/alivio-para-elon-musk-claudia-sheinbaum-revelo-la-realidad-detras-de-olinia-el-miniauto-electrico-nid17122025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/amtrak-bajo-la-lupa-la-seguridad-de-los-trenes-en-eeuu-esta-en-duda-tras-el-ataque-fallido-a-trump-nid30042026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/amtrak-reemplaza-toda-su-flota-de-larga-distancia-con-800-vagones-cuando-llegan-los-nuevos-trenes-nid03052026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/ano-nuevo-como-funciona-el-transporte-los-bancos-y-supermercados-este-31-de-diciembre-en-eeuu-nid30122024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/arizona/la-nueva-regla-de-transito-de-arizona-que-establece-multas-mas-fuertes-para-peatones-nid03012026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/asi-es-el-lucid-air-grand-touring-el-auto-electrico-que-rompio-el-record-guinness-del-viaje-mas-nid12072025/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/asi-es-la-bicicleta-electrica-de-us1500-que-walmart-vende-ahora-a-us540-nid06022025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/bloqueo-presupuestario-en-eeuu-podria-provocar-cierres-del-espacio-aereo-secretario-de-transporte-nid04112025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/boleto-de-tren-de-nueva-york-al-estadio-de-nueva-jersey-sera-12-veces-mas-caro-en-el-mundial-nid17042026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california-intervendra-si-trump-elimina-incentivos-fiscales-a-vehiculos-electricos-nid25112024/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california-lidera-demanda-por-cambio-en-la-financiacion-de-la-recarga-de-vehiculos-electricos-nid07052025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/alerta-california-la-ley-que-busca-exigir-registro-en-el-dmv-y-placas-para-las-bicicletas-electricas-nid03042026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/asi-es-el-plan-de-tesla-en-california-para-poner-en-marcha-su-flota-de-taxis-robot-nid16032025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/autos-electricos-mas-baratos-en-california-newsom-ofrece-reembolsos-instantaneos-para-quienes-nid18072026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/california-ofrece-us2000-para-comprar-una-bicicleta-electrica-como-aplicar-al-beneficio-nid15122024/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/comienza-la-construccion-en-disneyland-resort-de-un-nuevo-centro-de-transporte-con-miles-de-espacios-nid25082026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/dio-a-luz-en-un-auto-electrico-en-california-el-vehiculo-la-asistio-durante-el-parto-y-la-llevo-al-nid13122025/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/el-plan-de-newsom-para-reinventar-el-sistema-de-transporte-de-california-frente-a-las-amenazas-nid06092026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/en-san-diego-asi-se-puede-pasar-por-la-tsa-del-aeropuerto-sin-boleto-de-avion-para-despedir-a-nid24112025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/gavin-newsom-anuncia-us1100-millones-para-modernizar-el-transporte-en-california-nid12122025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/golpe-para-elon-musk-donald-trump-firmo-estas-resoluciones-que-eliminan-los-vehiculos-electricos-en-nid12062025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/guia-de-transporte-en-santa-clara-como-llegar-al-estadio-y-zonas-restringidas-por-el-servicio-nid07022026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/ice-en-california-tiene-ciudadania-americana-circulaba-en-bicicleta-y-denuncio-que-agentes-le-nid19102026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/la-cbp-cambia-las-reglas-para-cruzar-en-bicicleta-o-scooter-por-la-frontera-a-partir-del-15-de-junio-nid10062026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/la-ley-de-transito-de-california-que-no-todos-conocen-y-genera-multas-hasta-de-us500-nid13042025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/la-mala-noticia-de-california-para-los-conductores-de-vehiculos-electricos-que-puede-llegar-en-nid16082025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/la-mta-ofrece-us600-a-conductores-de-los-angeles-para-que-usen-el-transporte-publico-hasta-nid11082026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/la-regla-de-los-us100-que-se-aplica-en-california-si-se-evade-a-la-corte-por-una-multa-de-transito-nid29062025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/ley-ab-1942-la-propuesta-en-california-que-exigiria-matriculas-para-algunas-bicicletas-electricas-nid23022026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/llega-el-transporte-del-futuro-a-california-newsom-destina-us900-millones-a-trenes-puertos-y-nid25032026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/multas-en-california-el-dmv-aprobo-geofencing-y-nuevas-sanciones-de-transito-para-estos-vehiculos-nid05052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/mundial-2026-amtrak-suma-trenes-y-exige-reserva-obligatoria-en-el-pacific-surfliner-de-los-angeles-nid04062026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/newsom-vs-elon-musk-lo-llamo-gran-decepcion-y-lo-acuso-del-retraso-de-eeuu-con-los-autos-electricos-nid30032026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/no-es-un-retraso-que-paso-con-los-trenes-bart-en-california-y-por-que-se-detuvieron-nid09052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/no-todos-lo-saben-estas-son-las-nuevas-leyes-de-transito-que-entraran-en-vigor-en-california-en-2025-nid30122024/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/oficial-en-california-el-plan-de-newsom-para-agilizar-la-conduccion-y-mejorar-el-transporte-publico-nid19072026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/oficial-y-confirmado-california-cambia-las-reglas-para-autos-electricos-con-una-nueva-ley-firmada-nid26092026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/oficial-y-confirmado-el-nuevo-programa-que-ofrece-us3500-de-descuento-para-autos-electricos-en-nid16082026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/california/que-cambia-con-la-ley-de-las-bicicletas-electricas-que-entro-en-vigor-e-1-de-enero-en-california-y-nid03012026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/carolina-del-norte/asi-es-el-nuevo-programa-de-vehiculos-electricos-compartidos-en-charlotte-con-transporte-a-precio-nid06052025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/carolina-del-norte/aumenta-el-transporte-en-carolina-del-norte-las-nuevas-tarifas-que-afectan-a-uber-lyft-y-los-taxis-nid05072025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/carolina-del-norte/es-oficial-la-nueva-ley-de-transito-en-carolina-del-norte-que-entra-en-vigor-este-1-de-diciembre-nid27112025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/colorado/en-colorado-la-nueva-ley-en-denver-que-impacta-en-quienes-se-trasladen-en-bicicletas-y-patinetas-nid03062025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/colorado/jared-polis-lo-hara-realidad-asi-lucira-la-pasarela-peatonal-de-colorado-que-unira-dos-puntos-claves-nid07062025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/como-en-fast-and-furious-la-nueva-tactica-de-la-policia-de-michigan-en-las-persecuciones-de-transito-nid03092025/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/cual-es-la-bicicleta-electrica-mas-economica-para-hacer-repartos-de-comida-en-chicago-en-2025-nid11102025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/cuales-son-los-autos-electricos-que-se-pueden-comprar-a-credito-antes-de-fin-de-ano-en-eeuu-nid24112024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/cuanto-cuesta-cargar-un-tesla-en-estados-unidos-la-realidad-de-estos-vehiculos-electricos-nid29112024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/departamento-de-transporte-de-eeuu-cancela-etapa-extra-de-revision-que-pudo-haber-causado-retrasos-nid28022025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/el-boleto-de-tren-para-el-estadio-de-la-final-del-mundial-se-reduce-a-us-105-nid07052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/el-mensaje-de-claudia-sheinbaum-sobre-el-tren-lecheria-aifa-que-promete-cambiar-el-transporte-en-nid24122025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/el-nuevo-tunel-peatonal-de-us10-millones-que-pasara-bajo-siete-carriles-de-trafico-en-michigan-nid13052026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/el-transporte-que-impulso-fidel-castro-en-los-90-y-que-trump-sin-querer-reactivo-bajo-la-bahia-de-la-nid13042026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/empresa-china-byd-se-encamina-a-superar-a-tesla-en-ventas-de-vehiculos-electricos-en-2025-nid29122025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/en-carolina-del-norte-asi-se-transformara-esta-importante-ruta-de-charlotte-para-evitar-congestiones-nid10022025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/en-chicago-cta-revela-cual-sera-el-horario-de-los-autobuses-y-trenes-navidenos-nid25112025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/en-chicago-tuvo-una-idea-brillante-y-ahora-revoluciona-el-transporte-escolar-en-eeuu-nid17122024/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/en-eeuu-cinco-reglas-de-transito-que-entran-en-vigor-para-los-conductores-en-noviembre-nid01112025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/en-estados-unidos-cuales-son-las-mejores-ciudades-para-caminar-y-andar-en-bicicleta-nid05102025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/en-estados-unidos-los-seis-autos-electricos-usados-que-los-expertos-recomiendan-comprar-antes-de-que-nid07092025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/estados-unidos/encuentran-90-agujeros-subterraneos-en-una-utopista-de-nueva-jersey-esto-es-lo-que-se-sabe-nid19022025/",
+      "motivo": "problema_o_solucion_concreta"
+    }
+  ]
+}

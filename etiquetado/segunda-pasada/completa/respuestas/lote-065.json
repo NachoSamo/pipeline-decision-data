@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.clarin.com/ciudades/suman-4-3-kilometros-red-ciclovias-ciudad-avenidas-van_0_QxQZTgMzG.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/suman-46-cuadras-ciclovias-barrios-ciudad_0_NJZRag60n.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/suman-colectivos-gratuitos-unir-trenes-san-martin-mitre_0_B1AO6HnxQ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/suman-colectivos-unir-trenes-san-martin-mitre_0_B1xmPBae7.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/suman-trenes-nocturnos-trenes-metropolitanos-frecuencias-adicionales_0_PzY1tcev.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/suman-vehiculos-reforzar-control-transporte-rutas-terminales-omnibus_0_rkg_c3YH.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/suspenden-nuevo-aumento-subte-viaje-seguira-costando-19_0_VdOwqlhq3.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/suspenden-tren-pinamar-obras-vias-salen-venta-pasajes-abril-ir-mar-plata_0_2rbQx8ST1P.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/suspenderan-licencia-conductores-acumulen-10-multas-transito-graves_0_MYyV4egha8.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/suspendieron-3-000-tarjetas-sube-viajes-esenciales-hacer-evitar-problemas_0_VERcOxHua.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/suspendieron-chofer-colectivo-hizo-viral-manejar-nino-regazo_0_UTaaPqlE07.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/suspension-vuelos-advierten-podria-demoras-cancelaciones-trenes-ola-contagios-covid_0_oOVkaQ631.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tarifa-subte-porteno-sigue-barata-region_0_Bygnx7JRz.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tarifazo-subte-confirmaron-regiran-nuevos-aumentos_0_bwmH2sARQf.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tarjeta-bicicletas-competira-sube-monedero_0_ry6N8jzjw7l.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tarjeta-sube-20-puntos-venta-nuevos-sumaron-ciudad-conurbano-quejas-usuarios_0_Bck0wELPee.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tarjeta-sube-advierten-puede-habar-problemas-compra-acreditacion-recargas_0_2VmpM08PT2.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tarjeta-sube-devuelven-dinero-cobrado-viajeros-frecuentes-subte_0_BksVoHyLf.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tarjeta-sube-pagan-tarifa-plena-trenes-colectivos-registraron-diferencia-subte_0_t6yCekWZ86.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tarjeta-sube-suman-opciones-carga-puede-pagar-debito-subte_0_PGXDaVqno.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/taxis-bicicletas-publicas-uber-escasas-opciones-trasladarse-mayo_0_FWOUTuGZF.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/taxis-vs-uber-convivencia-enemigos-intimos-oportunidades-trajo-pandemia_0_fPEX1oZR6.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/taxista-obstruia-ciclovia-agredio-ciclista-escracho-video_0_kUVhmSb7S.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/telemetria-sensores-digitalizacion-plan-metrovias-seguir-operando-subte-porteno_0_kUqsjyM8.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/temporal-interrumpieron-servicio-trenes-linea-subte_0_BZqVnvbZp.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tension-constitucion-empleados-encerraron-oficina-intervino-policia-bronca-pasajeros-demoras-tren-roca_0_ZIK4lflSrX.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tercer-dia-demoras-caos-viajar-quejas-pasajeros-buscan-destrabar-conflicto-gobierno-empresas_0_8tbb9rw5Xm.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/terminal-fantasma-lleva-ano-abierta-recibe-solo-micro_0_r1SiSfKR-.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/terminal-retiro-ley-destrabo-renovacion_0_GR9t47oTz.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/terminan-habilitar-playa-subterranea-ganan-lugar-calle_0_9FGBPtr-s.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/terminaran-viaducto-tren-belgrano-sur-financiacion-internacional_0_FKRvmblv.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/termino-reunion-empresas-colectivos-gobierno-va-ir-normalizando-servicio_0_JoV7CzkHTA.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tire-bicicleta-vieja-grupo-acondiciona-darselas-necesitan_0_HkpKObUUQ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tolerancia-cero-alcohol-manejar-ahora-avanza-ley-esperan-diputados-apruebe-ano_0_1w6qYlLtbz.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/toneladas-hormigon-gatos-hidraulicos-funcionara-tren-sarmiento-fin-semana-pascuas-obras-paso-nivel_0_HKPGhZp0SQ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trambus-funciona-nuevo-medio-transporte-ciudad-recorridos_0_EfIAtPkG7G.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/transformaron-calles-barrio-autos-puedan-ir-30-km_0_3ndYOMgEv.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/transit-funciona-app-viajar-transporte-publico-exito-mundo_0_c0RvrZOXI.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/transito-2-anos-inicio-cuarentena-recupero-pasa-transporte-publico_0_3WHjECwKT4.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/transito-fatal-mueren-doce-personas-dia-pais-mantiene-grupo-victimas_0_zqc3CWvVYA.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/transito-primera-semana-cuarentena-medios-transporte-semivacios-demoras-entrar-ciudad_0_9HVC4PQJ-.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/transporte-ecologico-lanzan-prueba-piloto-poner-colectivos-electricos_0_Hkjn7ZLOM.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/transporte-ecologico-micro-turistico-antecedentes_0_HkiRjWLdz.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/transporte-feriado-9-julio-funcionaran-trenes-electricos-linea-roca_0_VLopaWDEUB.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/transporte-mira-coronavirus-contagio-paralizo-tren-sarmiento-resurgen-dudas-miedo_0_glJaGKBNB.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/transporte-mira-coronavirus-viaje-esenciales-filas-gente-usa-mal-barbijo-miedo-contagiarse_0_eai0wG1AR.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/transporte-pasajeros-amba-redujo-43-ciento-viernes-53-sabado_0_5VPVzgI_7.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/transporte-publico-vuelve-solo-esenciales-pasara-permisos-circulacion_0_21T5vtdwz.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/transporte-vuelta-clases-plan-chicos-lleguen-escuela-pandemia_0_pek6EnCon.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tranvia-puerto-madero-arrumbado-deposito-destino-incierto_0_PTf8yroaw.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-belgrano-norte-andara-domingo-renovacion-estaciones_0_r1N_s_Zym.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-belgrano-norte-andara-renovacion-estaciones_0_Bku_O171X.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-belgrano-norte-andenes-estaciones-munro-retiro_0_ryi7IizxQ.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-belgrano-norte-vuelve-funcionar-domingo-servicio-corto-retiro-munro_0_ryWDDsxlm.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-belgrano-sur-viaducto-termino-debera-completar-proximo-gobierno_0_0oagl-22.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-belgrano-sur-volvio-funcionar-ataque-formaciones_0_rJv2j6s5M.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-mitre-circulara-lunes-diagrama-especial_0_Ld-grFA0jm.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-mitre-horario-trenes-nuevos_0_r1JlgRP9vQe.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-mitre-hoy-ramales-linea-vuelven-salir-llegar-retiro_0_oX4Wy3uJAq.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-mitre-postergan-vez-fin-obras-retiro-siguen-filas-combinar-belgrano_0_LZyHxfxFXO.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-mitre-ramales-ferrocarril-van-funcionar-dias-obras-sabado-30-agosto_0_lZzIHtOlfg.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-mitre-ramales-ferrocarril-van-funcionar-dias-obras_0_4pAq25xSX4.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-mitre-ramales-linea-vuelven-salir-llegar-retiro-partir-lunes_0_c7EmNkLQgM.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-mitre-tigre-sigue-servicio-toma-terrenos-cronograma-micros-viajar_0_i_4cjl5U1.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-mitre-vuelve-funcionar-domingo-tigre-belgrano-haran-recorrido-completo-ramales_0_oVkETctV4P.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-recupera-pasajeros-sigue-lejos-mejor-momento_0_B1MWxE9P-.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-roca-demoras-quejas-primeros-dias-servicios-directos_0_T2Q5KULED.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-roca-plata-funcionara-fin-semana_0_Skaeqgr2-.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-san-martin-funcionan-micros-van-villa-parque-palermo_0_rJBnqzqNz.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-san-martin-horarios-estaciones-y-recorrido_0_pwVaqIrc.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-san-martin-volvio-llegar-retiro-vivieron-pasajeros-primer-viaje-traves-nuevo-viaducto_0_WwmQE89K5.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-sarmiento-encuentra-demoras-falta-guardas_0_-MFASq0o7.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-sarmiento-funcionara-21-jueves-medio-ola-contagios-empleados_0__K1O_v5HC.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tren-sarmiento-horarios-estaciones-y-recorrido_0_abc09bBu.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-Linea_Roca-demoras_0_B1v-RxgpP7l.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-Premetro-complicados-tormenta_0_H18mtKB2v7l.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-aire-pruebas-viaducto-mitre_0_w10ZvbXi8.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-arrollan-auto-capital-gba_0_HJSLV_awmg.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-circulan-demoras-cancelaciones-inusual-medida-fuerza_0_xU5HLTYQvn.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-circulan-lento-amba-medida-fuerza-demoras-quejas-pasajeros_0_zzkmaMGKRw.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-colectivos-1-enero-suben-tarifas-marzo-ajustes-meses_0_PTosTmCT0R.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-colectivos-congelados-subte-aumenta-domingo-va_0_BpQ3zLdNUx.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-colectivos-gratuitos-paso-generales_0_GlipMbDOjN.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-exigidos-hoy-transportan-54-pasajeros-2015_0_BJUAn1lZX.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-gente-viaja-sacar-boleto_0_S1GU4GGTvmx.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-lentos-servicios-tardan-doble-hace-30-anos_0_nHcChTxQKo.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-linea-mitre-llegaran-estacion-retiro-vacaciones-invierno_0_UdaeWGkQ6c.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-linea-mitre-llegaran-retiro-viernes-lunes_0_ghjlGYOhca.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-linea-mitre-volvieron-llegar-retiro-semanas-obra_0_n6ajfxUtn3.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-nuevos-sarmiento-comenzaron-funcionar_0_rkqHkXscPme.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-nuevos-sarmiento-funcionar_0_Sy0ldki9w7g.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-prometida-san-martin-termina_0_SkqAjBiPml.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-reestatizacion-empresas_0_ByV_EQ5w7g.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-roca-mitre-coches-nuevos-quejas-estaciones-cerradas-andenes-provisorios_0_Eyue6k26e.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-san-martin-demoras_0_Sk49xI5PQl.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes-subtes-colectivos-gratuitos-domingo-gente-vaya-votar_0_7I_N4WAWy.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/trenes_0_B1ZRCRA1m.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tuneles-calle-subastan-10-vagones-subte-podrian-usarse-bares-restaurantes_0_wPgggmWFKH.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/tuneles-nuevo-acceso-combinacion-lineas-subte-obelisco_0_wxPosfa3J.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/turismo-bicicleta-circuitos-conocer-secretos-14-barrios-ciudad-buenos-aires_0_mQ1IkmliGc.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/uber-ano-750-ataques-conductores_0_HI4z6vK8c.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/uber-expande-gran-buenos-aires-ilegal-supera-millon-usuarios_0_RnclJaxgZ.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/uber-pide-avanzar-legalizacion-servicio-carta-usuarios-conductores-legisladores_0_YVlT2qmYW.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/ultima-milla-distribucion-mercaderia-vehiculos-electricos-bicis-cargo-llega-buenos-aires_0_2jegfAAKYZ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/ultimo-aumento-subte-ahora-justicia-portena-da-dias-ciudad-fije-tarifa-baja_0_GOYAQe9w6j.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/ultimo-viaje_0_BkAiR0rm-.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/usar-app-saber-llega-colectivo_0_OSDVfP4_P.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/usuarios-quejan-eliminacion-20-estaciones-ecobici_0_kOnwHxXL.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/va-centro-trasbordo-barrio-liniers_0_ByBfSGCNf.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/va-pasar-subte-porteno-ahora-queda-solo-oferente-licitacion_0_YuxXXXY_.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/va-pasar-transporte-publico-restriccion-circulacion-nocturna_0_YwdWktusc.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/vandalismo-robos-eliminaron-20-estaciones-ecobici_0_DXhTXWDV.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/vandalismo-trenes-dispositivo-grafitis-policia_0_SyD7YYtPme.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/vecinos-podran-denunciar-faltas-transito_0_BkVz-N-Rw7e.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/velocidad-tiempo-vida_0_ryt_98PaDmx.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/venden-pasajes-tren-rosario-cordoba-tucuman-furor-mar-plata-diferencia-micros_0_3pnhFhfQ33.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/verano-2023-salen-venta-pasajes-trenes-temporada-cambio-importante-usuarios_0_euL4RKEc5V.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/verano-ciudad-lineas-colectivos-aire-acondicionado-micro-climatizado_0_LgXdsUoKW.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/verano-ciudad-lineas-colectivos-mayor-cantidad-micros-aire-acondicionado_0_Hkl_4QA4G.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/verano-obra-ciudad-desvios-demoras-trabajos-avenidas-calles_0_QbwR0VVgRr.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/verdadero-valor-viaje-subte-boleto-subsidiado_0_pYSHdNhsWq.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/vez-aumenta-subte-costara-viaje-rige-nueva-tarifa_0_LTuSb2dsQO.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/vez-cayo-puente-corrientes-ruta-quedo-agua_0_SJUO0OCE-.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/vez-desperfectos-tecnicos-pasajeros-caminando-vias-subte_0_L7WqwUyuv0.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/ciudades/vez-vehiculos-invaden-ciclovias-triplicaron-multas_0_eAAH_56nR.html",
+      "motivo": "problema_o_solucion_concreta"
+    }
+  ]
+}

@@ -177,6 +177,20 @@ La v1 (Kaggle, 10/11) clasificó 12.714 notas de residuos en 7 h 14 min sobre 2�
 - **Qué se decidió:** los resultados de la clasificación van por versión. La v1 (piloto de Qwen 2.5 3B del 10/11) queda en [`data/resultados/v1-residuos/`](../../data/resultados/v1-residuos/) y su análisis en [`docs/v1-residuos/`](../v1-residuos/). Se conserva para comparar, no se borra.
 - **Cómo:** la versión vigente es `VERSION` en [`scripts/clasificacion/version.py`](../../scripts/clasificacion/version.py). Cada versión escribe en `data/resultados/<version>-<tema>/`, así que la v2 no pisa la v1.
 - **Qué no se versiona:** los Parquet limpios de `data/` (`residuos.parquet`, etc.) son la entrada compartida y quedan en su lugar.
+- **v2 de movilidad (29/11):** escribe directo en [`data/resultados/v2-movilidad/`](../../data/resultados/v2-movilidad/) y su análisis está en [`docs/v2-movilidad/`](../v2-movilidad/README.md). `VERSION` sigue en `"v1"` porque la usan los scripts de residuos, y cambiarla los mandaría a una carpeta `v2-residuos/` que no existe.
+
+### Clasificación v2 de movilidad, cierre (29/11/2026)
+
+- **Qué se decidió:** la v2 final es una cascada. Qwen2.5-7B en Kaggle marca la relevancia en las 23.203 notas, y Haiku revisa las 11.847 que Qwen marcó como relevantes: puede bajarlas, nunca subirlas. Tipo y categorías siguen siendo los de Qwen.
+- **Por qué:** Qwen solo no pasó el gate (precisión 0,40). En el piloto sobre las 146 relevantes del gate2, la revisión de Haiku subió la precisión a 0,89 y bajó el recall a 0,67, con kappa 0,71. Para agrupar problemas y soluciones se prefirió poco ruido a cobertura. Las cifras son optimistas, porque Haiku también armó la referencia.
+- **Cómo:** [`etiquetado/segunda_pasada.py`](../../etiquetado/segunda_pasada.py) arma 95 lotes y une las respuestas; 95 subagentes Haiku de Claude Code etiquetaron un lote cada uno con [`prompt-segunda-pasada.md`](../../etiquetado/segunda-pasada/prompt-segunda-pasada.md). Quedan 3.830 relevantes en `movilidad_clasificado_revisado.parquet`.
+- **Descartado:** un filtro con embeddings entrenado sobre la referencia (pocas etiquetas) y correr un modelo más grande en Kaggle (horas sin medir).
+
+### Grupos y vacíos de movilidad, parte C (30/11/2026)
+
+- **Modelo:** Qwen3-Embedding-0.6B en CPU, elegido por tener el mejor puntaje en el benchmark multilingüe MMTEB entre los modelos chicos que se conocían a mediados de 2025. El grafo de la v1 usaba TF-IDF, que no relaciona frases con el mismo significado y palabras distintas.
+- **Qué se embebe:** la frase de problema y la de solución que extrajo Qwen, no la nota entera, para agrupar por problema y no por medio o tema.
+- **Vacío relativo:** 3 notas de demanda o más (tipo problema o ambas) y menos oferta propia que demanda. Primero se probó exigir cero oferta y una similitud menor a 0,55 con la solución más cercana: dio 0 vacíos, porque con este modelo las similitudes quedan entre 0,59 y 0,78 y casi todos los grupos grandes tienen oferta.
 
 ### Web del grafo (27/11/2026)
 
@@ -268,7 +282,28 @@ Esto da unas 60 notas relevantes por año si se mira solo la URL. La muestra es 
 
 - **Criterios que la guía no cubre:** tarifas y subsidios, paros gremiales, anuncios de producto, aviación eléctrica y proyectos sin aprobar. Hay que decidirlos y, si cambian, volver a etiquetar esas notas de la referencia.
 - **Qué categorías sugeridas entran a la taxonomía,** después de leer el informe de la referencia.
-- **Parte B:** el evaluador del gate ([`evaluar_movilidad.py`](../../scripts/clasificacion/evaluar_movilidad.py)) y el paquete para Kaggle están listos (26/11); falta subirlo y correrlo. Fijar la versión de vLLM que corra en T4 con AWQ y salida guiada; correr el gate contra la referencia (umbrales propuestos: recall de relevancia ≥ 0,85, precisión ≥ 0,70, 100 % de JSON válidos, corrida completa estimada ≤ 4 h); corrida completa; embeddings y análisis de vacíos.
+- **Prueba de humo en Kaggle (27/11):** vLLM corrió Qwen2.5-7B AWQ en las 2 T4 con salida guiada. Clasificó 50 notas en 6,5 min, incluida la descarga y la carga del modelo, sin JSON inválidos. Salida en `data/resultados/v2-movilidad/humo/`. Las 50 son de Clarín de 2010 (`--limite` toma las primeras), así que no sirven para medir calidad. Lo que se ve al leerlas:
+  - marcó 24 de 50 como relevantes, y entre ellas hay seguridad vial (pasos a nivel, límites de velocidad) y paros;
+  - las categorías se marcan de más, con tipo y categorías a veces inconsistentes (tipo `solucion` con categorías de problema);
+  - a veces el campo `problema` repite el nombre de la categoría, y `solucion` trae texto cuando no hay solución;
+  - algunas ubicaciones están mal (la Línea B del subte quedó en La Plata).
+- **Primer gate en Kaggle (27/11):** Qwen sobre las 300 notas de referencia. Informe en `data/resultados/v2-movilidad/gate/gate-informe.md`. **No pasa:**
+  - recall 0,89 (≥ 0,85, pasa) y precisión 0,45 (≥ 0,70, no pasa), con kappa 0,44: marcó 125 relevantes contra 63 de la referencia;
+  - tipo coincide en 73 % y Jaccard de categorías 0,39;
+  - 1 JSON inválido, cortado en la etapa 2.
+  - **Los falsos relevantes:** sobre todo notas que la referencia toma como gestión sin problema ni solución (27), política sin medida (13), notas de color y otro tema. Muchos son errores claros de Qwen (un pato en una peatonal, un robot que viste personas, premios de telecomunicaciones); otros caen en los huecos de la guía (tarifas, paros, lanzamientos de producto).
+  - **Velocidad, medida sin contar la carga del modelo (~1 min por etapa):** etapa 1, 42 y 45 notas/min por GPU; etapa 2, 30 y 35 notas/min, con vLLM 0.34.0 (atención Triton, porque la T4 no soporta FlashAttention 2). A ese ritmo, las 23.203 notas llevarían unas 4,3 h de etapa 1, más 1,5 h de etapa 2 si un 25 % sale relevante: cerca de 6 h, arriba del umbral de 4 h.
+  - **Tipo y categorías:** en 60 de las 76 notas de tipo `solucion` marcó también categorías de problema, y la guía dice que ahí el problema es solo contexto.
+- **Ajustes para la segunda vuelta (27/11):**
+  - Etapa 1 más estricta: primero escribe el `planteo` (el problema o la solución concreta, o null) y después el motivo. La guía del prompt suma como no relevantes las guías prácticas, los avisos de cortes u horarios, los informes sin problema ni solución y las notas donde la movilidad es escenario.
+  - 12 ejemplos few-shot, 4 de ellos nuevos (Messi, una guía de cómo llegar, una guía de multas y una nota viral con bicicleta), todos fuera de la referencia. Sin ejemplos de tarifas, paros ni lanzamientos, porque esos criterios los define el equipo.
+  - Etapa 1 más liviana: el cuerpo se corta a 1.000 caracteres (la etapa 2 sigue en 2.000).
+  - Etapa 2 coherente: si el tipo es `solucion`, se vacían las categorías de problema; si es `problema`, la solución y sus categorías. `max_tokens` sube a 600.
+  - Estadísticas de vLLM activadas, para ver si el prefix caching funciona.
+- **Segundo gate y corrida completa (27/11 al 28/11):** con los ajustes, el gate2 empeoró: precisión 0,40 y recall 0,92 (146 relevantes contra 63). La corrida completa marcó 11.847 de 23.203 (51 %) en 397,8 min, con 0 JSON inválidos en el gate y prefix caching de 85 a 87 %. Detalle en [`docs/v2-movilidad/`](../v2-movilidad/README.md).
+- **Segunda pasada con Haiku (28/11 al 29/11):** ver "Decisiones tomadas". Quedan 3.830 relevantes.
+- **Lanzamientos de producto, criterio dispar:** en la segunda pasada, algunos subagentes contaron los lanzamientos de autos como solución concreta y otros no. Lo resuelve la decisión del equipo sobre anuncios de producto.
+- **Parte C (30/11):** hecha con [`vacios_movilidad.py`](../../scripts/grafo/vacios_movilidad.py): 395 grupos, 151 de 3 notas o más, y 21 vacíos relativos. Falta leer los grupos a mano y decidir si los umbrales (`--umbral-grupo 0.35`, `--min-demanda 3`) quedan así.
 
 ### Fuentes
 

@@ -378,7 +378,7 @@ python etiquetado/calibrar.py --unir
 
 ## Clasificación v2 de movilidad (vLLM en Kaggle)
 
-[`scripts/clasificacion/clasificar_vllm.py`](../scripts/clasificacion/clasificar_vllm.py) corre la cascada: etapa 1 (motivo y relevancia) en todas las notas y etapa 2 (problema, solución, tipo, categorías y ubicación) en las relevantes. Lanza un proceso por GPU, con Qwen2.5-7B-Instruct AWQ y salida JSON guiada. Guarda un checkpoint en Parquet por tanda de 500 notas y, al relanzar, saltea lo hecho. Se usa desde [`notebooks/kaggle_movilidad_v2.ipynb`](../notebooks/kaggle_movilidad_v2.ipynb). **Todavía no se corrió.**
+[`scripts/clasificacion/clasificar_vllm.py`](../scripts/clasificacion/clasificar_vllm.py) corre la cascada: etapa 1 (motivo y relevancia) en todas las notas y etapa 2 (problema, solución, tipo, categorías y ubicación) en las relevantes. Lanza un proceso por GPU, con Qwen2.5-7B-Instruct AWQ y salida JSON guiada. Guarda un checkpoint en Parquet por tanda de 500 notas y, al relanzar, saltea lo hecho. Se usa desde [`notebooks/kaggle_movilidad_v2.ipynb`](../notebooks/kaggle_movilidad_v2.ipynb). Se corrió completo el 27/11 y el 28/11/2026; resultados en [`docs/v2-movilidad/`](v2-movilidad/README.md).
 
 ```bash
 python scripts/clasificacion/clasificar_vllm.py --selfcheck
@@ -386,7 +386,9 @@ python scripts/clasificacion/clasificar_vllm.py --armar-ejemplos
 ```
 
 - **`--selfcheck`:** sin GPU. Verifica que las categorías coincidan con `etiquetado/config.js` y los motivos con `calibrar.py`, la partición por GPU y que el prefijo del prompt sea igual para todas las notas.
-- **`--armar-ejemplos`:** escribe `ejemplos_movilidad.json` con 8 notas del gold como ejemplos few-shot.
+- **`--armar-ejemplos`:** escribe `ejemplos_movilidad.json` con 12 ejemplos few-shot (9 del gold y 3 del filtrado, ninguno de la referencia).
+- **Etapa 1:** devuelve `planteo` (el problema o la solución concreta, o null) y `motivo`, con el cuerpo cortado a 1.000 caracteres. **Etapa 2:** 2.000 caracteres, y una limpieza fija deja las categorías coherentes con el tipo.
+- **Checkpoints:** el script saltea los id que ya tienen checkpoint en la carpeta de salida. Para repetir una corrida con otro prompt, hay que usar otra carpeta.
 - **En Kaggle:** `--entradas`, `--salida`, `--ids` (solo las notas de un JSON, como la referencia), `--limite`, `--gpus` y `--etapa`. Sale `movilidad_clasificado.parquet`.
 
 ### Cómo correrlo en Kaggle (a mano, en la web)
@@ -405,7 +407,37 @@ python scripts/clasificacion/evaluar_movilidad.py
 
 [`evaluar_movilidad.py`](../scripts/clasificacion/evaluar_movilidad.py) compara con la referencia y escribe `gate-informe.md`: relevancia (recall, precisión y kappa, en total y por dataset), tipo, Jaccard de categorías, notas sin respuesta, JSON inválidos, motivos cruzados y desacuerdos con el comentario de Haiku. Umbrales propuestos: recall ≥ 0,85, precisión ≥ 0,70 y 0 JSON inválidos.
 
-7. Solo si el gate pasa: corrida completa (celda 2). Si se corta, relanzar la celda retoma desde los checkpoints.
+7. Solo si el gate pasa: corrida completa (celda 2). Correrla con **Save Version → Save & Run All (Commit)**: corre en la nube sin el navegador, hasta 12 h. Una sesión interactiva se corta si la compu se bloquea.
+8. **Reanudar después de un fallo:** cada commit arranca con `/kaggle/working` vacío. Con **Add Input → Your Work → Notebooks**, sumar como input este mismo notebook (su salida, incluso la de una versión fallida) y volver a hacer commit. La celda de configuración copia `resultados/v2-movilidad/` de ese input y cada celda saltea las notas que ya tienen checkpoint.
+
+### Segunda pasada de relevancia con Haiku
+
+[`etiquetado/segunda_pasada.py`](../etiquetado/segunda_pasada.py) arma lotes con las notas que Qwen marcó como relevantes y, después, une las respuestas de Haiku. Haiku solo puede bajar una nota a no relevante.
+
+```bash
+python etiquetado/segunda_pasada.py --selfcheck
+python etiquetado/segunda_pasada.py --armar data/resultados/v2-movilidad/movilidad_clasificado.parquet etiquetado/segunda-pasada/completa
+python etiquetado/segunda_pasada.py --unir  data/resultados/v2-movilidad/movilidad_clasificado.parquet etiquetado/segunda-pasada/completa
+```
+
+- **`--armar`:** escribe `<carpeta>/lotes/lote-NNN.json`, con hasta 125 notas por lote (`--lote`) y el cuerpo cortado a 2.000 caracteres. Los lotes quedan fuera de Git y se regeneran igual.
+- **Etiquetado:** un subagente Haiku de Claude Code por lote, con [`prompt-segunda-pasada.md`](../etiquetado/segunda-pasada/prompt-segunda-pasada.md). Cada uno escribe `<carpeta>/respuestas/lote-NNN.json` con `id` y `motivo`.
+- **`--unir`:** valida que cada respuesta tenga exactamente los id de su lote y motivos de la lista. Escribe `<clasificado>_revisado.parquet`, con `relevante` y `motivo` de Haiku donde revisó, y las columnas de Qwen guardadas en `relevante_qwen` y `motivo_qwen`, más `motivo_haiku`.
+
+## Problemas, soluciones y vacíos de movilidad (parte C)
+
+[`scripts/grafo/vacios_movilidad.py`](../scripts/grafo/vacios_movilidad.py) trabaja sobre las 3.830 notas relevantes de `movilidad_clasificado_revisado.parquet`. Requiere `pip install sentence-transformers scikit-learn` y torch para CPU.
+
+```bash
+python scripts/grafo/vacios_movilidad.py --selfcheck
+python scripts/grafo/vacios_movilidad.py [--umbral-grupo 0.35] [--min-notas 3] [--min-demanda 3]
+```
+
+- **Embeddings:** Qwen3-Embedding-0.6B en CPU, sobre la frase `problema` (3.821) y la frase `solucion` (3.268) que extrajo Qwen. Los problemas van como consulta ("soluciones que lo resuelvan") y las soluciones como documentos. En una notebook de 12 núcleos tardó unas 4 h 45 min. Quedan en caché en `emb_problemas.npy` y `emb_soluciones.npy`, y solo se recalculan si cambia la cantidad de frases.
+- **Grupos:** aglomerativo por coseno, con enlace promedio y distancia media menor a `--umbral-grupo`.
+- **Demanda y oferta:** la demanda son las notas de tipo problema o ambas; la oferta propia, las de tipo solución o ambas cuyo problema cae en el grupo. También busca las 5 soluciones más parecidas al centro del grupo, de todo el dataset.
+- **Vacío relativo:** `--min-demanda` o más notas de demanda, y menos oferta propia que demanda.
+- **Salida** en `data/resultados/v2-movilidad/vacios/`: `grupos.parquet`, `grupo_por_nota.parquet` e `informe.md`, con vacíos, cruce por alcance y grupos.
 
 ## Exportar el grafo a la web
 

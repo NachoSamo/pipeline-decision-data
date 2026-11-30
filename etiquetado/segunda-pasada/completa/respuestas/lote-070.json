@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.clarin.com/informacion-general/viajar-mascota-trenes-larga-distancia-buenos-aires_0_ZuN4JZv3l5.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/viajas-jueves-31-paro-colectivos-estado-subtes-trenes-buenos-aires_0_UtbOEUvWyv.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/viaje-tren-bonito-mundo-joya-ferroviaria-recorre-lugares-inolvidables_0_PpUX4hK7iP.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/viaje-tren-largo-argentina-precio-pasajes-detalles-recorrido_0_YVfVCcVuiO.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/volvio-historica-linea-colectivos-amba-despues-meses-ramales-barrios-conecta_0_73SN5yq4NG.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/informacion-general/vuelve-linea-historica-colectivos-recorridos_0_pLoHNFlga1.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/innovacion/apple-adelanta-presentacion-auto-electrico_0_B1nNhGtwXg.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/10-ciudades-bike-friendly-mundo-ranking-internacional_0_Pd0eyHrUHp.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/18755-kilometros-21-dias-13-paises-viaje-tren-largo-mundo_0_fawM6UctVP.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/27-lineas-mayor-recorrido-mundo-tomar-subte-china_0_OwkkixZqZT.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/7-kilometros-largo-682-vagones-tren-carga-largo-mundo_0_qTJ0Ok0GkO.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/albert-sagarra-compraron-coches-hibridos-enchufables-luego-arrepienten-ido-directamente-electrico-ver-ahorro-kilovatio-frente-gasolina_0_0q9V1X6vbL.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/amlo-anuncio-tren-unira-ciudad-mexico_0_ZPRbWOAtR.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/atraviesa-desierto-sahara-200-vagones-transporta-tren-peligroso-mundo_0_uIOMODS9Me.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/auto-barato-mundo-pide-internet-llega-casa-caja_0_ReH0pLeIrb.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/autos-electricos-paneles-solares-techo-recargar-baterias_0_iP3CoIGe5p.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/barco-transportador-vehiculos-grande-mundo-lleva-10800-autos_0_k2EcYfD7xN.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/celeste-amarillo-verde-sistema-bicis-chino-cambio-siempre-experiencia-viajar_0_V4giw8NyuG.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/chicago-san-francisco-tren-recorrido-extenso-estados-unidos_0_244uGnarcG.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/china-enviara-600-autobuses-pequeno-pais-latino-convertira-potencia-transporte-region_0_zmDHW5XUBQ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/china-inicia-fiesta-primavera-venderan-539-millones-pasajes-tren_0_GatC90FuUF.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/ciudad-llego-pagar-boleto-transporte-20-sentadillas_0_XFOM2Fz9Up.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/conductores-ebrios-deberan-mantener-hijos-victimas-fatales_0_8GvnecmRGz.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/coronavirus-chile-suman-medidas-prevencion-obligatorio-usar-barbijo-tipo-transporte_0_UDr8NxyIF.html",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/coronavirus-hablar-comer-gritar-lugares-cerrados-aumenta-50-veces-emision-aerosoles-propagan-virus_0_lXQToP_tF.html",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/creo-bicicleta-funciona-rueda-partida-medio-hizo-viral-monstruosidad-_0_Y8Oj2lMUXv.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/embotellamiento-trafico-largo-historia-duro-12-dias-extendio-100-km_0_AzQIXlZe4G.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/estacion-metro-arabia-saudita-funciona-espejo-gigante-refleja-riad-360-grados_0_TlqKY3R6YQ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/evacuan-280-personas-tren-ave-espana-incendio-formacion-sigue-servicio_0_oS8jkN7Jlw.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/funcionan-estacionamientos-subterraneos-bicicletas-japon_0_PobfHAQUkI.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/futuro-llego-china-fabrica-masa-primeros-autos-voladores-mundo_0_IIluUsmSzb.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/hallazgo-china-pone-jaque-diesel-baterias-1600-km-autonomia_0_Jb8NV3jH7b.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/inauguran-primer-tren-bala-sudamerica-alcanzara-350-kmh_0_Vq7EKiQ3J2.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/increible-maquina-creo-china-construir-puentes-horas_0_0mekyj2Go9.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/increible-marca-tren-bala-chino-alcanzo-800-kmh-apenas-53-segundos_0_6co70gLnWA.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/insolito-colectivo-pasajeros-solo-viajan-dormir-siesta_0_jo95ZBYI7.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/japon-trenes-retrasan-promedio-96-segundos-metodo-poka-yoke-explica_0_H4M2xF55ej.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/madrid-tren-quedo-hora-pasajeros-completaron-camino-pie-visto_0_KxTuwg4slY.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/marca-china-recibio-40000-pedidos-dia-ahora-lanza-suv-1730-km-autonomia_0_WBcG1TGDGs.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/matrix-aeronave-electrica-promete-futuro-taxis-voladores_0_c9Pmy1MDXr.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/mexico/-cargue-payaso-campana-metro-cdmx-viajar-cubrebocas_0_Mn8lfRY4H.html",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/mexico/ciudad-mexico-crece-expectativa-futuro-trolebus-elevado_0_qg4mvpFuj.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/mexico/coronavirus-obligatorio-uso-mascarillas-viajar-metro-ciudad-mexico_0_bYgiz_MTT_.html",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/mexico/mexico-detectan-ruta-polemico-tren-maya-pasa-2-000-sitios-arqueologicos_0_mrNHptmhv.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/mexico/video-batalla-campal-policia-vendedores-ambulantes-metro-ciudad-mexico_0_yO_8KyHLt.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/mujer-regalo-miles-bicicletas-ninos-ultimos-14-anos-causa-conmovedora-solo-ver-alegria-sonrisa-merece-pena_0_c3omdgc2Ew.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/negaba-vender-casa-impidio-anos-proyecto-ferroviario-us-5500-millones_0_EluZ2eVca4.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/nuevo-bus-electrico-digital-busca-revolucionar-movilidad-sudamerica_0_KLelxrr4Fj.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/nuevo-tren-conectara-miami-orlando-inaugura-estaciones-demora-llegar_0_Qzu1Ms5xYZ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/optimiza-viaje-electrico-consejos-carga-eficiente-imprevistos_0_kqvl8qYZMu.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/original-venganza-mujer-luego-robaran-auto-tesla-70-000-dolares_0_Iq7AdWdus.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/pais-europeo-mejores-trenes_0_JyxUJGuwB5.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/pais-inaugura-trenes-pisos_0_lC9Cfu2lpE.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/pais-multara-escuchen-musica-volumen-miren-videos-auriculares-colectivos_0_HEPjxxPF0h.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/paises-puede-llegar-tren-roma_0_yWfKrpKBv7.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/paro-trenes-manana-1-marzo-amba-lineas-afectadas-impacto-subtes-colectivos_0_a0AmVxsO5D.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/peligrosa-ruta-prohibido-usar-cinturon-seguridad-circular-baja-velocidad_0_z7GOyTlP1G.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/peor-rotonda-mundo-puede-girar-pasar-encima-costo-us-180-000_0_kQ6a2CkpKx.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/polemica-estrategia-seguridad-implemento-new-york-evitar-salten-molinetes-metro_0_DcW9wv4VW8.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/portugal-acelera-espana-queda-ranking-europeo-anticipa-llega-primero-fin-motor-combustion_0_QOwzJlnsSU.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/precision-suiza-tren-empinado-mundo-subir-monte-pilatus_0_SvBWVjOJKx.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/presentaron-primera-bicicleta-electrica-bateria-dura-decada_0_dDv1Yy2XMx.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/primer-tren-britanico-bateria-lleva-pasajeros-londres-22-meses-prueba-recorrio-320-kilometros-sola-carga-puede-marcar-principio-fin-ramales-diesel_0_l3dDlBXwZe.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/recorre-100-kilometros-atraviesa-edificio-residencial-tren-extravagante-china_0_RhhMROn1ul.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/regresa-mitico-delorean-auto-volver-futuro-renovado-fecha-lanzamiento_0_a68pnfOJ2g.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/rotonda-loca-mundo-inglaterra-solo-entendidos_0_PX6Snbhm8z.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/sabes-ciudad-transporte-eficiente-mundo_0_gs90UtoRWb.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/solo-18-meses-china-duplico-red-puede-cargar-40-millones-autos-electricos-infraestructura-grande-planeta_0_7q1Oe44Ltx.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/solo-9-horas-1000-obreros-china-construyo-estacion-tren_0_UAgpeIPJzt.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/solo-japon-dejo-bicicleta-pinchada-parte-lugar-robarsela-arreglan_0_lalv135vm.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/suiza-puso-paneles-solares-vias-tren-primer-resultado-sorprendio-ingenieros_0_6shgFpzhDq.html",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/supertecnologica-bicicleta-antirrobos-imposible-robar_0_4TQY4c1YOR.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/termino-primer-campeonato-mundial-conductores-tranvia-pais-gano_0_yKOwWnVAlb.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/trabajaba-agencia-viajes-ahora-repara-bicicletas-gana-2500-euros-mes-tiempo-libre-contento_0_elRt2rQOzo.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/trasladan-lugar-estacion-tren-720-toneladas-construida-1868_0_EkSmaIwaPm.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/tren-carga-largo-historia-76-kilometros-largo-compuesto-696-vagones_0_BuLyBFzPyr.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/tren-infinito-necesita-combustible-jamas-detiene_0_HtljCxmian.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/tunel-moderno-mundo-megaobra-china-ultima-generacion-reduce-4-horas-viaje-solo-20-minutos_0_yA39nnt58L.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/ultima-prueba-tren-bala-rapido-mundo-alcanza-453-kmh_0_iHIfxJ9QWG.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/unidos-obliga-empresa-tren-toxico-limpiar-zona-contaminada-amenaza-multas-millonarias_0_DwZig4o7Wy.html",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/viajar-colectivo-chofer-volante-pedales-vivir-contarlo_0_p8ycDCfyt3.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/viajar-ferrocarril-rapido-mundo-tren-bala-va-350-km-hora_0_eOdmJPhdIx.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/video-iba-200-km-h-bmw-cruzo-carriles-mata-policia_0_bzjp6uxBew.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/video-viral-bicicleta-prueba-robos-promete-99-efectividad_0_AoWuVYTpVT.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/internacional/vuelve-tren-historico-recorre-desfiladeros-lagos-montanas-89-kilometros-belleza_0_0AXctsr2gp.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/lo-nuevo/autos-electricos-llegaron-pais_0_B1VYyqKvXx.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/lo-nuevo/silla-infantiles-cumple-exigencias-ley_0_rkxv5QtPXl.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/mi-auto-y-yo/adolescentes-reflexionan-seguridad-vial_0_r1To0xcD7l.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/mi-auto-y-yo/autos-seguros_0_r1UU1l5DXl.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/alemania-podria-ofrecer-transporte-publico-gratuito-combatir-contaminacion_0_rkOpS_QPz.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/apagon-espana-dejo-varadas-30-mil-personas-viajaban-tren_0_E0xBnImhE4.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/auto-electrico-mueve-greta-thunberg-madrid_0_xkzS-hxU.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/auto-queda-casa-colectivos-gratis-revolucionando-ciudad-francia_0_dIJE3JX7o.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/autos-electricos-gran-bretana-autopistas-electricas_0_H1gluCXtPXx.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/bicisendas-solucion-pesadilla-bruselas-atascos-transito-bicicleta_0_W8zDY3Zj9i.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/caos-bicicletas-paris-guerra-alcaldesa-autos-control_0_52VBCTArP0.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/caos-trenes-espana-sabotaje-ave_0_rkkx7lztvme.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/china-estreno-linea-larga-mundo_0_rydQNP2svml.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/colectivos-rio-janeiro-primera-linea-fuego-guerra-narcotraficantes-policia_0_eQwo7xbG1w.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/coronavirus-espana-miedo-contagio-transporte-dispara-uso-autos-viejos-contaminan_0_jaL-N16Cp.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/crisis-climatica-convierte-subtes-mundo-zonas-inundables_0_KZ6R6slnZ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/descarrilo-tren-alta-velocidad-francia-20-heridos_0_iBJinuJM.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/egipto-fuerte-aumento-boleto-subte-desperto-inusuales-protestas_0_B1psooS0G.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/espana-sabotaje-deja-trenes-alta-velocidad-miles-pasajeros-horas-vuelta-fin-semana-largo_0_MfhU1OtUDq.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/europa-vuelve-sonar-trenes-nocturnos_0_KOuRnNJNt.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/francia-prohibio-vuelos-cabotaje-cortos-impulsan-uso-trenes-excepciones_0_cdJObOxKB6.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/good-bye-stalin-metro-moscu-abandona-estilo-sovietico_0_Kl6Thgu5h.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/guerra-iran-aumento-combustibles-encarecen-autos-electricos-usados-estados-unidos_0_GsPR2QSSiJ.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/hacer-tren-londres-desentierran-45-000-esqueletos-resurge-terror-negro_0_HWM7nvyiB.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/insolito-eurostar-cancelo-trenes-alta-velocidad-tunel-inundado-londres-30-mil-varados-horas-fin-ano_0_bJIfkazk9E.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/irak-revive-tren-guerra-tanques-quemados-autos-abandonados-edificios-derrumbados_0_S1G8qEt_Q.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/luxemburgo-primer-pais-europeo-transporte-publico-gratuito_0_LwCes4b83.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/nueva-york-autos-electricos-eeuu_0_Nyg1rJONe.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/paris-hidalgo-scooter-bicicletas_0_ByylqrwYv7x.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/precio-cobre-nubes-unidos-roban-cables-carga-autos-electricos_0_67CsGcVN5G.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/san-pablo-infierno-trenes-subtes_0_r1dUm6mhPXl.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/san-pablo-ubra-va-uber-quiere-ir-puede-pagar-nafta_0_BJvo5KIuX.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/servicio-bicis-urbanas-dolor-cabeza-parisinos_0_rJfuXZr4M.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/suiza-aprobo-referendum-incorporar-bicicleta-constitucion_0_tZ-sB-gjl.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/mundo/vagones-exclusivos-mujeres-paris-estalla-debate-proteccion-separatismo-transporte-publico-frances_0_nOg1263iFI.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/-auto-volador-_0_fIqYpxOhy.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/ahora-bicicleta-autonoma-quiere-aprender_0_mgU2QsbiK.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/baterias-zinc-clave-impongan-autos-electricos_0_YLo0ooc41i.html",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/breve-apagon-revelo-fragilidad-sistema-nueva-york_0_S3V7JaDiI.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/new-york-times-international-weekly/coches-electricos-amaneciendo-previsto_0_v0E0r4mcp.html",
+      "motivo": "politica_o_economia_sin_medida"
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/mira-transportes-ampliacao-cobertura-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/mobilidade-urbana-mapeamento-dados-emissoes-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/motiva-sorocabana-transformacao-mobilidade-interior-paulista/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/motiva-trilhos-app-informacoes-tempo-real/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/mulheres-setor-mobilidade-cresce-minoria-motoristas/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/nova-mogilar-mudancas-viarias-mobilidade-mogi-cruzes/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/novo-pac-renovacao-frota-transporte-privado/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/onibus-eletricos-ampliacao-frota-sao-paulo-transporte-sp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/onibus-guarulhos-amplia-frota/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/passagem-de-onibus-em-piracicaba-tecnologia-economica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/pedagios-aumento-nova-raposo-rota-sorocabana-sp/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/programa-de-inovacao-aberta-motiva-transforma-rodovias/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/riosp-avancos-seguranca-tecnologia-rodovias/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/rodovia-anhanguera-base-operacional-eletrica-motiva-autoban/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/rota77-app-transporte-crescimento-130-cidades/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/squad-amplia-operacao-lollapalooza-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/tempo-de-espera-cancelamento-corridas-app/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/tic-eixo-norte-inovacao-transporte-ferroviario/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/transporte-escolar-barueri-digitalizacao-servicos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/transporte-turistico-itanhaem-sistema-online/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/03/trem-intercidades-obras-avancos-mobilidade-sp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/99moto-em-sao-paulo-fim-servico-parcerias-seguranca/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/abrigos-de-onibus-praia-grande-novos-investimentos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/aeromovel-de-guarulhos-operacao-expansao/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/capacetes-doacao-motociclistas-grande-sao-paulo-indrive/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/carregadores-para-veiculos-eletricos-guia-escolha-modelo/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/comunicacao-visual-urbana-case-metro-sao-paulo/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/condominios-de-sao-paulo-bicicletas-mobilidade-gratuita/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/conectcar-empresas-gestao-frotas-corporativas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/cptm-estrategia-digital-engajamento-transporte-publico/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/cptm-sustentabilidade-mobilidade-urbana-baixo-carbono/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/deslocamentos-no-brasil-desafios-mobilidade-feminina-seguranca/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/estacao-palmeiras-barra-funda-embarque-preferencial-acessibilidade/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/estacao-varginha-linha-9-esmeralda-fluxo-novo-terminal/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/expo-de-transportes-do-abcd-logistica-automotiva-26-edicao/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/feriado-da-pascoa-de-2026-crescimento-delivery-mobilidade/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/feriado-de-tiradentes-praias-trafego-rodovias-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/forum-paulista-de-secretarios-e-dirigentes-publicos-de-mobilidade-urbana-projetos-campinas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/frota-eletrica-crescimento-impacto-mobilidade-brasil/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/frota-eletrica-sptrans-mobilidade-sustentavel-fiscalizacao/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/gravacao-de-audio-corridas-seguras-indrive/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/grilo-mobilidade-inovacao-sustentabilidade-logistica-ultima-milha/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/grupo-jca-campanha-desconto-passagens-rodoviarias/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/henrique-e-juliano-em-rio-preto-alteracoes-transito/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/higer-bus-company-expansao-onibus-eletricos-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/horarios-de-onibus-em-caraguatatuba-trafego-sp-055/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/hubees-maior-plataforma-estacionamentos-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/infraestrutura-de-transporte-convenio-artesp-usp/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/intermodal-south-america-2026-anptrilhos-avancos-inovacao/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/linha-17-ouro-do-metro-44-4-mil-visitantes-primeira-semana/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/linha-17-ouro-do-monotrilho-nova-mobilidade-sp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/linha-17-ouro-inovacao-transporte-ferroviario-sao-paulo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/linha-de-metro-17-ouro-digitalizacao-e-inovacao/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/linhas-de-onibus-de-maua-mudancas-itinerario-2026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/linhas-de-onibus-em-sao-paulo-ampliacao-horarios/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/locacao-de-carros-em-campinas-revolucao-digital/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/luminator-crescimento-tecnologias-transporte-urbano-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/mapa-dos-trens-linha-17-ouro-sao-paulo/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/metro-de-sao-paulo-historia-inovacao-sustentabilidade/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/mobilidade-ativa-cresce-e-impulsiona-mercado-de-bikes/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/mobilidade-ativa-whoosh-esporte-brasil/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/mobilidade-eletrica-eletra-avancos-trolebus/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/mobilidade-eletrica-no-brasil-parceria-greenv-gac/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/mobilidade-urbana-em-guarulhos-avancos-e-parcerias/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/motiva-autoban-modernizacao-sistema-anhanguera-bandeirantes/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/motiva-transporte-sao-paulo-150-milhoes-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/obras-do-trem-intercidades-avancos-e-impactos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/obras-na-cptm-no-feriado-e-fim-de-semana-alteracoes-circulacao/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/onibus-eletrico-da-mascarello-nova-fase-transporte-urbano/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/patinete-eletrico-da-whoosh-10-milhoes-de-viagens-mobilidade-urbana/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/patinetes-em-peruibe-aluguel-mobilidade-urbana/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/pedagio-ecovias-noroeste-paulista-atualizacao-maio/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/placas-de-veiculos-volta-nomes-cidades-estados/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/plataforma-da-anac-agiliza-reclamacoes-direitos-passageiros/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/premio-senatran-2025-guarulhos-reducao-obitos-transito/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/procura-por-carros-eletricos-crescimento-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/relatorio-strava-tendencias-deslocamento-ciclovias-2025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/rodovia-regis-bittencourt-venda-concessionaria-desconto-tarifa/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/santos-500-debate-mobilidade-urbana-futuro-santos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/semaforos-inteligentes-ampliacao-sao-jose-transito/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/sertran-transportes-celebra-30-anos-renovacao-frota/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/sistema-de-automacao-linha-17-ouro-metro-sp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/sistema-olho-vivo-da-sptrans-manutencao-melhorias/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/solucoes-em-mobilidade-urbana-guarulhos-cet-sp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/sptrans-feriado-operacao-especial-pascoa-sao-paulo/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/sptrans-no-feriado-de-tiradentes-operacao-especial/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/sptrans-operacao-especial-feriado-1o-maio/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/transporte-coletivo-horarios-diferenciados-feriado-sp/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/transporte-fretado-regras-uso-aplicativos-brasil/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/transporte-metropolitano-no-feriado-operacao-especial-dia-do-trabalhador/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/transporte-metropolitano-programacao-feriado-tiradentes/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/transporte-publico-de-ilhabela-fiscalizacao-melhorias/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/transporte-publico-de-itapevi-pesquisa-satisfacao-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/transporte-publico-de-sao-jose-dos-campos-ampliacao-melhorias/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/transporte-publico-pagamento-inovador-biometria-facial/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/transporte-sustentavel-legado-cop30-cidades-brasileiras/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/up-brasil-acelera-app-mobilidade-urbana-sao-paulo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/uso-de-bicicletas-eletricas-reducao-co2-mobilidade-urbana/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/vaidebus-inovacao-recarga-whatsapp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/viacao-boa-esperanca-vendas-whatsapp-crescimento/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/viacao-campo-belo-amplia-frota-onibus-eletricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/viacao-jundiaiense-moderniza-transporte-coletivo-jundiai/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/viacao-lirabus-amplia-frota-onibus-vissta-buss-365/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/04/viagens-de-onibus-feriado-de-tiradentes-venda-passagens/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/antt-projeta-8-leiloes-r-656-bilhoes-ferroviario/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/antt-recorde-historico-concessoes-ferrovias/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/bertioga-amplia-mobilidade-terminal-riviera/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/brt-sorocaba-mobilidade-inclusiva-metas-onu/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/calcadas-em-sao-paulo-projetos-e-desafios/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/carros-chineses-crescimento-transporte-aplicativo-brasil/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/carros-eletricos-consorcio-nova-logica-mobilidade/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/chacara-urbana-jundiai-mudancas-viarias/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/espaco-maternidade-conforto-apoio-maes-transporte-publico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/evolucao-uso-patinetes-eletricos-brasil/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/faixas-exclusivas-onibus-fretamento-projeto-camara/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/jamef-investimento-renovacao-frota-cavalos-mecanicos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/jundiai-amplia-horarios-linhas-onibus-maio/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/linha-10-turquesa-testes-wi-fi-gratuito-trem/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/linha-2-do-vlt-de-santos-operacao-plena-mobilidade/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/linha-323-campinas-ampliacao-trajeto-solar-campinas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/maio-amarelo-2026-tecnologias-seguranca-transporte-coletivo/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/marco-legal-do-transporte-publico-coletivo-novas-regras-subsidios/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/mobilidade-inclusiva-campinas-rampas-semaforos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/mortes-por-acidentes-transporte-brasil-2024/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/05/motiva-transporte-ferroviario-64-milhoes-abril/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    }
+  ]
+}

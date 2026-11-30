@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/anas-green-road-mobilita-elettrica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/bosch-ebike-systems-bagoo-insieme-nuova-ciclologistica-urbana-mobilita-sostenibile-hospitality-viaggiatori/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/byd-rilancia-tema-mobilita-senza-confini/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/edison-next-finanziamento-dellue-per-potenziare-la-rete-di-ricarica-elettrica-ultraveloce-in-italia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/energia-e-mobilita-elettrica-una-visione-chiara-del-futuro-energetico/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/fronius-wattpilot-flex-wallbox-efficienza-design/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/gee-2025-milano-la-fiera-internazionale-della-mobilita-verticale/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/gewiss-key-2026-ecosistema-integrato-transizione-energetica/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/hydrogen-hub-trieste-polo-idrogeno-verde/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/latitude-eleven-brand-mobilita-elettrica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/micromobilita-solaredge-e-mobility-italia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/mobilita-alstom-investe-63-mln-euro-italia/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/mobilita-elettrica-edison-next-curtatone/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/mobilita-elettrica-torna-la-fiera-e-tech-europe/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/mobilita-sostenibile-a-milano-repower-call-for-ideas-per-nuovi-progetti/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/nidec-conversion-e-y3k-inaugurano-il-primo-progetto-di-smart-e-mobility-solution/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/recepimento-red-iii-te-litalia-rischia-di-stravolgere-la-norma-europea/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/ricarica-intelligente-go-e-supera-quota-500-000-colonnine-consegnate/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/schneider-charge-pro-ricarica-semplificata/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/scooter-sharing-a-torino-arrivano-i-veicoli-green-di-pikyrent/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/startup-della-mobilita-varta-automotive/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/tages-mobilita-elettrica-stazioni-di-servizio-hub-di-ricarica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/le-aziende-informano/telepass-repower-partnership-ricarica-elettrica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/politiche-e-normativa/auto-connesse-non-sono-smartphone-appello-acea-ue/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/politiche-e-normativa/bozza-ectrification-plan-auto-elettriche/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/politiche-e-normativa/energia-alternativa-esportazioni-cina-energia-pulita-guerra-iran/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/politiche-e-normativa/italia-record-europeo-di-ztl-466-sulle-500-attive-sono-nel-nostro-paese-quali-benefici/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/politiche-e-normativa/ridurre-emissioni-gas-serra-trasporti-edifici/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/rd/fluido-termico-all-in-one-per-le-auto-elettriche/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/startup/most-mobility-challenge-programma-di-finanziamento-startup/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/aeronautica/fiscalita-trasporti-in-italia-esenzioni/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/aeronautica/in-usa-approvate-le-nuove-regole-per-i-veicoli-elettrici-volanti/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/aeronautica/piano-investimenti-ue-trasporti-sostenibili/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/auto-elettrica-europa-cambia-regole/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/auto-elettriche-cosa-frena-gli-italiani/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/auto-idrogeno-resilienza-indipendenza-europea/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/batterie-auto-materiali-sempre-piu-critici-la-transizione-rischia-di-fermarsi/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/battery-swap-in-italia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/bmw-1-stabilimento-automobilistico-al-mondo-collegato-a-una-pipeline-per-lidrogeno/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/elli-trasforma-il-ruolo-dellauto-da-mezzo-a-prodotto-energetico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/emissioni-auto-ue-le-richieste-acea-frenano-i-veicoli-elettrici/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/emissioni-settore-trasporti-ue/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/kei-car-piccole-auto-giapponesi/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/leapmotor-brand-stellantis-auto-elettrica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/leasys-visione-sostenibile-andrea-pertica/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/mobilita-elettrica-in-italia-2035-scenari/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/mobilita-elettrica-la-nuova-era-del-mercato-cinese-cosa-sta-cambiando/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/mobilita-elettrica-su-due-ruote-askoll-una-storia-tutta-italiana/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/nasce-il-primo-full-service-provider-europeo-per-la-mobilita-autonoma-ecco-cose/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/nissan-lancera-la-ricarica-bidirezionale-in-europa-nel-2026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/piattaforma-multi-energia-stellantis/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/reti-elettriche-e-auto-elettriche-leuropa-rischia-il-black-out/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/ricarica-auto-wireless-primo-test-mondo-autostrada/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/ricarica-domestica-condivisa-come-funziona-il-metodo-byd/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/ricarica-veicoli-elettrici-prorogata-sperimentazione-arera/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/scania-centro-di-produzione-svedese/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/sungrow-sfide-e-criticita-della-mobilita-elettrica-in-europa/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/automotive/tecnologia-vipv-veicoli-solari-supportare-rete/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/biocarburanti/biocarburanti-protagonisti-nella-decarbonizzazione-dei-trasporti/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/biocarburanti/g7-ambiente-di-torino-biofuel/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/ferrovie/stabilimento-hitachi-rail-hagerstown-0-emissioni/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/ferrovie/ulderigo-zona-digitalizzazione-sostenibilita-hitachi-rail/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/la-prima-motoslitta-elettrica-vuole-rivoluzionare-la-mobilita-sulla-neve/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/logistica/battery-swap-catl-il-colosso-cinese-punta-sui-mezzi-pesanti/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/logistica/camion-frigo-elettrico-come-funziona/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/logistica/camion-guida-autonoma-il-test-in-germania-con-lidl/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/logistica/cybersecurity-trasporti-sempre-piu-colpiti-in-5-anni-attacchi-aumentati-del-48/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/logistica/ecomondo-2026-tutte-le-novita-della-mobilita-pesante/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/logistica/mobilita-pesante-cina-pronta-allo-sbarco-in-europa-per-difenderci-dobbiamo-imparare-dai-piu-bravi/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/mobilita-sostenibile-torna-a-roma-eco-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/navigazione/trasporti-su-nave-gnl/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/auto-a-guida-autonoma-la-tecnologia-di-stellantis/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/auto-elettrica-a-3-ruote/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/bici-elettrica-coperta-una-startup-tedesca-alla-prova-del-mercato/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/byd-altavilla-incentivi-statali-per-le-elettriche-sono-una-droga-i-nostri-sono-per-tutti-come-le-colonnine-che-stiamo-costruendo-in-italia/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/car-pooling-in-italia/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/e-parking-digitale/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/mobilita-sostenibile-8-soluzioni/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/mobilita-sostenibile-digitale-decarbonizzazione/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/mobilita-sostenibile-italia-tra-ritardi-e-tagli-alle-politiche/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/mobiliy-as-a-service-maas-mobilita-urbana/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/most-2025-innovazione-guida-mobilita-sostenibile/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/pcb-ricarica-veicoli-elettrici-evc/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/piste-ciclabili-orbis-e-lapp-italiana-con-ia-per-la-mobilita-urbana/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/pneumatico-pirelli-tecnologia-cyber-tyre/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/ricarica-autonoma-per-veicoli-elettrici-test-bosch-cariad/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/scooter-elettrico-bagagliaio-120-litri/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/sicurezza-informatica-e-auto-elettriche-i-rischi-nella-ricarica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/smart-mobility-in-italia-impatto-lavoro-e-report-eurispes/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/tangenziale-napoli-prima-smart-road-italia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/v2g-vehicle-to-grid-tecnologia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mobilita/smart-mobility/vehicle-to-grid-700-auto-elettriche-stabilizzano-rete/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.todoagro.com.ar/biocombustibles-la-clave-para-descarbonizar-la-aviacion-sin-cambiar-la-infraestructura/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.todoagro.com.ar/metalfor-gano-el-premio-ternium-expoagro-por-la-innovacion-robotica/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.todoagro.com.ar/scania-lanzara-su-nuevo-motor-super-11-litros/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.todoagro.com.ar/swagbot-el-aliado-robotico-de-la-ganaderia-moderna/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/01/05/toyota-lanzo-en-japon-un-vehiculo-electrico-ultra-compacto-a-bateria/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/01/14/alianzas-para-realizar-viajes-mas-seguros/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/01/28/herramienta-novedosa-para-medir-eficiencia-energetica/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/03/17/grupo-san-cristobal-concientiza-sobre-movilidad-sustentable/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/04/28/el-canal-de-panama-en-proceso-hacia-la-descarbonizacion/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/05/06/general-motors-apunta-hacia-un-futuro-de-cero-emisiones/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/06/08/nativa-seguros-lanza-su-campana-de-educacion-vial/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/06/15/zurich-lanza-seguros-para-movilidad-sustentable/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/06/16/28-7-feria-nacional-de-emprendedores-verdes-en-villarino/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/08/05/anticiparse-al-riesgo-y-ser-creativos-clave-en-seguridad/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/09/09/la-primera-bicicleta-fija-que-recicla-botellas/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/09/20/andreani-sigue-la-tendencia-en-movilidad-sustentable/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/09/21/5-5-millones-de-argentinos-utilizan-medios-de-transporte-alternativos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/09/23/aumento-un-133-el-patentamiento-de-vehiculos-electricos-e-hibridos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/09/23/los-desafios-de-la-movilidad-sustentable-con-una-matriz-energetica-fosil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/09/29/toyota-inauguro-una-pista-de-educacion-vial/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/09/30/keko-el-primer-carsharing-sustentable-de-la-argentina/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/10/06/honda-impulsa-sus-programas-de-educacion-vial/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/11/01/inclusion-social-y-financiera-para-repartidores/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/11/16/booking-com-lanzo-un-sello-para-viajes-sustentables/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/12/03/nueva-ruta-verde-en-el-norte-argentino/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2021/12/22/ya-esta-en-marcha-canadon-leon-el-tercer-parque-eolico-de-ypf-luz/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2022/01/06/unidos-por-la-profesionalizacion-del-transporte-de-hidrocarburos/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2022/02/16/ualabee-lanza-una-funcion-ecologica-para-usuarios/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2022/03/08/mujeres-las-nuevas-protagonistas-en-el-transporte-de-carga/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2022/04/12/toyota-un-enfoque-diverso-para-alcanzar-la-neutralidad-de-carbono/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2022/04/18/turkish-airlines-en-campana-contra-los-problemas-ambientales/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2022/05/18/cabify-anuncia-inversion-de-mas-de-44-millones-de-dolares-para-acelerar-en-su-nueva-estrategia-de-negocio-sostenible-hasta-2025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2022/06/10/shell-inaugura-garitas-sustentables/",
+      "motivo": "seguridad_vial"
+    }
+  ]
+}

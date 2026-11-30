@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/protesta-de-empleados-de-cabinas-de-peaje-bloquean-carriles-en-la-riccheri-y-hay-caos-de-transito-nid11042025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/prueba-piloto-como-es-el-trambus-y-cual-sera-el-recorrido-del-nuevo-medio-de-transporte-electrico-nid15112025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/prueba-piloto-extenderan-el-horario-de-apertura-de-una-linea-de-subte-estrategica-durante-los-nid05122024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/puente-labruna-hasta-cuando-seguira-la-obra-que-afecta-el-transito-en-avenida-lugones-nid20112025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/que-cambios-habra-en-la-linea-f-de-subte-nid19112025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/que-es-una-alerta-violeta-el-fenomeno-que-complica-el-transito-y-obligo-a-suspender-vuelos-este-nid26052026/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/que-estaciones-de-la-linea-a-b-y-d-del-subte-cierran-por-obras-nid27032025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/que-lineas-de-colectivos-estan-de-paro-hoy-jueves-9-de-abril-nid09042026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/que-lineas-de-colectivos-se-sumarian-a-la-medida-de-fuerza-de-la-uta-de-este-jueves-nid08042026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/que-paso-con-los-trenes-de-retiro-nid17062025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/que-paso-en-constitucion-funcionan-los-trenes-tras-el-foco-de-incendio-nid01102026/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/que-se-sabe-de-la-falta-de-colectivos-en-el-amba-y-los-miles-de-usuarios-afectados-nid08042026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/que-son-los-bitrenes-el-medio-de-transporte-de-carga-que-circulara-por-las-rutas-argentinas-nid20082025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/ramal-por-ramal-todos-los-trenes-que-paran-este-martes-28-de-enero-nid27012025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/renovacion-integral-a-partir-del-lunes-y-por-tres-meses-cerraran-una-estacion-del-subte-porteno-nid06122024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/retiro-se-transforma-para-siempre-nuevos-espacios-hub-de-transporte-y-mas-comercios-segun-el-ultimo-nid27042026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/rotonda-y-circunvalacion-esta-es-la-obra-que-reconfigura-el-acceso-al-gran-polo-productivo-cordobes-nid04062026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/se-complica-el-transito-por-la-general-paz-hasta-cuando-estan-cortados-los-carriles-por-obras-en-la-nid15092026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/se-define-hoy-que-pasara-con-las-acciones-de-ypf-ya-se-puede-pagar-el-colectivo-con-mercado-pago-nid12082025/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/se-inundaron-varias-calles-en-caballito-por-un-arreglo-de-aysa-hay-corte-de-transito-nid14082026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/se-puede-pagar-el-colectivo-con-tarjeta-y-con-el-celular-donde-y-como-se-hace-nid28032025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/se-puede-pagar-el-subte-con-qr-nid03122024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/se-rompio-un-cano-de-agua-en-recoleta-cortaron-el-servicio-y-el-transito-esta-cerrado-nid17042026/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/seguridad-vial-tras-ocho-meses-cerrado-reabriran-al-transito-un-puente-clave-entre-dos-ciudades-nid23112024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/siempre-pasa-lo-mismo-el-sorpresivo-paro-total-de-subtes-afecta-a-380000-pasajeros-muchos-irritados-nid20102026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/sigue-el-paro-de-subtes-el-estado-de-todas-la-lineas-este-20-de-octubre-nid20102026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/siguen-las-negociaciones-por-la-reforma-laboral-el-gremio-del-transporte-se-une-a-la-marcha-de-la-nid10022026/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/sin-horario-nocturno-estas-son-las-lineas-de-colectivo-que-dejaran-de-funcionar-despues-de-las-22-nid10022026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/sube-digital-ya-se-puede-usar-en-el-subte-como-pagar-con-el-celular-sin-tarjeta-fisica-nid14022025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/subte-dieron-el-primer-paso-para-la-construccion-de-una-nueva-linea-nid21052025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/subte-luego-de-tres-meses-de-obras-reabre-el-lunes-la-estacion-pueyrredon-de-la-linea-b-nid19042025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/subte-otra-estacion-en-una-zona-de-alta-afluencia-cierra-durante-tres-meses-por-obras-de-renovacion-nid08112025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/subte-porteno-cierra-por-tres-meses-una-estacion-de-recoleta-por-obras-pero-extienden-horarios-por-nid30082025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/subtes-adjudicaron-un-proyecto-clave-para-la-construccion-de-la-nueva-linea-entre-palermo-y-barracas-nid30072025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/subtes-confirmaron-cuando-reabriran-la-estacion-aguero-nid06022026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/subtes-presentaron-una-aplicacion-movil-con-informacion-del-servicio-en-tiempo-real-nid05052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/suspendieron-los-servicios-de-trenes-a-tucuman-y-cordoba-por-el-mal-estado-de-las-vias-nid30092025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/suspendieron-los-trenes-de-larga-distancia-desde-buenos-aires-a-cordoba-y-a-tucuman-nid01102025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/tambien-afecta-al-transporte-un-intenso-temporal-de-nieve-tiene-en-vilo-al-turismo-por-el-feriado-nid16062025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/tengo-medico-y-no-voy-a-llegar-el-paro-de-trenes-se-anuncio-para-las-9-pero-desde-mucho-antes-nid28012025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/transito-cierran-la-autopista-perito-moreno-por-obras-nid23052025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/transito-seguro-reabren-al-turismo-un-paso-fronterizo-que-estuvo-cerrado-34-dias-por-intensas-nid21082026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/transporte-las-cuatro-ciudades-en-las-que-se-puede-pagar-el-colectivo-con-tarjetas-de-credito-y-nid27032025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/trenes-de-retiro-que-ramal-dejara-de-funcionar-por-9-dias-y-cuando-se-reanudaran-los-servicios-nid14072025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/trenes-del-amba-cuando-vuelve-a-hacer-el-recorrido-completo-la-linea-mitre-nid25012026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/ubicacion-clave-los-tres-proyectos-ganadores-del-concurso-para-una-nueva-estacion-de-trenes-en-la-nid08082025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/un-sistema-fortalecido-las-estaciones-de-ecobici-con-mayor-demanda-los-dias-que-mas-se-usan-y-el-nid22122024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/un-teleferico-y-un-subte-en-la-plata-el-proyecto-de-estilo-parisino-para-aliviar-el-transito-de-la-nid23072026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/una-de-las-estaciones-de-subte-mas-transitadas-de-la-linea-c-cierra-desde-este-lunes-por-renovacion-nid11092026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/una-linea-de-colectivos-que-sale-de-constitucion-podria-desaparecer-que-se-sabe-nid20052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/una-medida-de-fuerza-provoco-demoras-y-cancelaciones-en-los-trenes-del-amba-y-podria-extenderse-nid02122024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/una-mujer-quedo-atrapada-en-la-puerta-del-subte-y-le-tuvieron-que-amputar-una-pierna-nid31032025/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/una-por-una-estas-son-las-lineas-de-colectivo-que-estan-de-paro-hoy-martes-11-de-noviembre-nid11112025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/una-por-una-las-lineas-de-colectivo-que-estan-de-paro-este-viernes-6-de-febrero-nid06022026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/vacaciones-el-estado-del-transito-rumbo-a-la-costa-atlantica-y-el-telepeaje-que-se-implementara-a-nid04012026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/viajar-con-mascotas-en-trenes-y-micros-de-larga-distancia-todo-lo-que-tenes-que-saber-nid23122025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/volvio-a-funcionar-pero-el-malestar-siguio-como-vivieron-los-usuarios-el-paro-de-subte-nid20102026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/ya-rige-el-aumento-del-transporte-en-el-amba-gano-begrano-y-define-el-apertura-con-river-nid18052026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/sociedad/ya-tiene-fecha-la-reapertura-de-la-estacion-palermo-de-la-linea-d-del-subte-nid24032025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/tecnologia/como-pagar-el-colectivo-con-la-sube-digital-nid01042026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/tecnologia/como-sera-el-polo-ia-de-la-ciudad-desde-colectivos-que-se-manejan-solos-a-pedidos-que-llegaran-por-nid05052026/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/tecnologia/con-solo-ocho-camaras-con-inteligencia-artificial-detectaron-casi-29000-infracciones-de-transito-nid20012026/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/tecnologia/el-algoritmo-de-didi-la-nueva-estrategia-de-tecnologia-y-seguridad-con-mapas-propios-y-una-clave-nid18082026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/tecnologia/google-maps-suma-la-mejor-funcion-de-waze-los-reportes-de-transito-de-la-comunidad-nid03122024/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/tecnologia/los-trucos-en-google-maps-que-ayudan-a-evitar-el-transito-nid22092026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/tecnologia/ni-motitos-ni-furgonetas-en-china-los-paquetes-los-lleva-un-robot-en-el-subte-nid24102025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.lanacion.com.ar/transito/nuevos-cortes-en-puente-labruna-como-funcionara-el-transito-del-20-de-julio-al-1-de-agosto-nid20072026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.recoverweb.it/a-milano-la-seconda-tappa-di-h2incomune/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.recoverweb.it/abb-a-expo-ferroviaria-2025-soluzioni-per-una-mobilita-ferroviaria-avanzata/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.recoverweb.it/abb-acquisisce-brightloop-e-promuove-lelettrificazione-nella-mobilita/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.recoverweb.it/allison-transmission-lancia-allison-ventures-e-annuncia-il-primo-investimento-in-niron-magnetics/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.recoverweb.it/blu-mobility-iveco-e-iveco-orecchia-un-trasporto-piu-sostenibile/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.recoverweb.it/brigade-a-transpotec-logitec-2026-con-un-truck-dimostrativo-attrezzato/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.recoverweb.it/e-on-apre-il-piu-grande-centro-per-i-test-e-linnovazione-delle-mobility/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.recoverweb.it/e-tech-europe-fiera-su-batterie-e-veicoli-elettrici-a-bolognafiere/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.recoverweb.it/e-tech-europe-la-fiera-su-batterie-e-veicoli-elettrici/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.recoverweb.it/liugong-guida-nelle-soluzioni-sostenibili/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.recoverweb.it/progetto-co-smart-la-mobilita-sostenibile-prende-forma-dai-rifiuti/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.recoverweb.it/renault-nuovo-master-al-transpotec-logitec-2024/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.recoverweb.it/scania-a-ecomondo-2024-con-il-future-energy-hub/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.residuosprofesional.com/almacenamiento-de-energia-hidrogeno-liquido-biomasa/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.residuosprofesional.com/asfalto-autorreparable-aceite-cocina-reciclado/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.residuosprofesional.com/biocombustibles-aceite-cocina-eficiente-diesel/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.residuosprofesional.com/carreteras-que-se-autorreparan/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.residuosprofesional.com/handia-plan-trafico-calidad-aire-ruido/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.residuosprofesional.com/nuevas-tecnologias-reciclar-materias-primas-criticas-baterias-de-vehiculos-electricos/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.residuosprofesional.com/planta-convierte-residuos-plasticos-combustible-sostenible-para-aviacion/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.residuosprofesional.com/reciclaje-de-baterias-abastecer-coches-electricos-europa/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.residuosprofesional.com/reciclaje-de-baterias-eficiente-sostenible/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.residuosprofesional.com/residuos-agroalimentarios-biometano-transporte/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.residuosprofesional.com/residuos-e-naranja-hidrogeno-verde/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.residuosprofesional.com/robot-reciclaje-baterias-vehiculos-electricos/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.residuosprofesional.com/sddr-pales-implica/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.residuosprofesional.com/signus-2025-neumaticos/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.residuosprofesional.com/ue-26-millones-planta-reciclaje-de-baterias/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.residuosprofesional.com/valencia-debate-reciclaje-de-baterias-movilidad-electrica/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.rinnovabili.it/clima-e-ambiente/cultura/batterie-al-sodio-la-rivoluzione-che-puo-rendere-la-mobilita-elettrica-davvero-accessibile/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/clima-e-ambiente/intermodalita-marittima-italia-1-mln-t-co2-in-meno/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/economia-circolare/riciclo/recupero-litio-batterie-esauste/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.rinnovabili.it/energia/accumulo/batteria-a-doppio-catione/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/energia/accumulo/batterie-allo-stato-solido-2023/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/energia/accumulo/batterie-litio-zolfo-auto-elettriche-stellantis/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/energia/accumulo/batterie-senza-anodo-nuova-tecnologia-che-raddoppia-lautonomia-delle-elettriche/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/energia/accumulo/catl-presenta-la-batteria-garantita-per-1-milione-di-km-come-possibile/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/energia/accumulo/cella-betavoltaica-perovskite/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.rinnovabili.it/energia/accumulo/naxtra-batteria-al-sodio-catl-mercato/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/energia/accumulo/prezzi-celle-batteria-litio/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.rinnovabili.it/energia/idrogeno/hy2move-quarto-ipcei-sull-idrogeno-ottiene-ok-europeo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/energia/idrogeno/idrogeno-verde-storo-impianto-h2_polytech/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.rinnovabili.it/energia/idrogeno/mobilita-a-idrogeno-decarbonizzare-trasporti/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/energia/infrastrutture/esi-resource-aggregation-terna-sperimenta-le-risorse-aggregate/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.rinnovabili.it/energia/infrastrutture/microgrid-in-scatola/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.rinnovabili.it/green-building/smart-city/citta-a-emissioni-zero-2050-a-italia-serviranno-270-mld/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.rinnovabili.it/green-building/smart-city/citta-sostenibili-bando-dut-44-mln-per-resilienza-urbana/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.rinnovabili.it/green-building/smart-city/dubai-green-spine-corridoio-fotovoltaico-verde-64-km/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/green-building/smart-city/mobilita-aerea-urbana-dublino-lancia-la-prima-flotta-di-droni/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.rinnovabili.it/green-building/smart-city/se-luk-adottasse-i-gemelli-digitali-per-il-trasporto-guadagnerebbe-856-milioni/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/green-building/smart-city/smart-city-berlino-txl-sara-mitsubishi-electric-a-fornire-la-tecnologia/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.rinnovabili.it/green-building/smart-city/smart-mobility-venezia-sceglie-le-10-soluzioni-piu-innovative/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/green-building/smart-city/sustainable-cities-challenge-venezia-i-5-finalismi-della-mobility/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.rinnovabili.it/green-building/smart-city/trasporti-piu-ecologici-top-10-delle-capitali-europee/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/green-building/smart-city/woven-city-completata-la-prima-fase-della-smart-city-di-toyota/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/aziende/eve-energy-innovazione-sviluppo-batterie/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/consigli-e-curiosita/mobilita-elettrica-e-connessa-dati-e-prospettive/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.rinnovabili.it/mercato/consigli-e-curiosita/veicoli-elettrici-ricreativi-sostenibilita-frontiera-esplorazione-a-basso-impatto/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    }
+  ]
+}

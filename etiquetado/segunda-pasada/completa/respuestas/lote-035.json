@@ -1,0 +1,504 @@
+{
+ "etiquetas": [
+  {
+   "id": "https://grist.org/transportation/basically-everyone-in-florida-is-united-against-these-new-highways/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/biden-administration-1-billion-electric-school-buses/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/biden-administration-could-finally-define-what-clean-manufacturing-is/",
+   "motivo": "movilidad_de_pasada"
+  },
+  {
+   "id": "https://grist.org/transportation/biden-administration-unveils-roadmap-for-a-greener-more-equitable-transportation-sector/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://grist.org/transportation/biden-epa-vehicle-emissions-rules-electric/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/bidens-500000-ev-charging-stations-get-a-5-billion-start/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/big-three-automakers-join-biden-in-electric-car-promises/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://grist.org/transportation/bike-share-programs-are-shifting-gears-and-prioritizing-equity/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/billions-spent-miles-to-go-the-story-of-californias-failure-to-build-high-speed-rail/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/broken-ev-charger-electric-vehicles-nevi-repair-biden-trump/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/california-gas-car-ban-electric-vehicles/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/california-installs-10000-ev-fast-chargers-needs-quadruple-that/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/california-is-racing-to-electrify-trucks-can-the-industry-keep-up/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/california-rolls-on-with-electric-trucks-despite-trumps-roadblocks/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/californias-new-tire-efficiency-rules-could-save-drivers-1b-a-year/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/can-farm-waste-clean-up-worlds-dirty-cargo-ships-biomethane-maersk/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/can-the-epa-actually-make-school-buses-greener-electric-vehicles/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/cargo-ship-congestion-is-bringing-more-dirty-air-to-southern-california/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/cargo-ships-are-cleaning-up-smog-by-dumping-pollution-into-the-seas/",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://grist.org/transportation/cleaning-up-what-cant-plug-in/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/congress-is-poised-to-fix-electric-vehicle-tax-creditsout-buying-an-electric-car/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://grist.org/transportation/disabled-drivers-cant-use-many-electric-car-chargers-it-doesnt-have-to-be-this-way/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/e-bikes-could-cut-carbon-congestion-and-costs-if-cities-take-them-seriously/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/electric-buses-are-passing-a-brutal-cold-weather-test-in-wisconsin/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/electric-school-buses-are-a-breath-of-fresh-air-for-children/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/electric-vehicles-are-a-climate-solution-with-a-pollution-problem-tire/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/electrify-everything-california-regulations-trucks-trains/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/empty-roadside-land-solar-energy/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/epa-updating-emission-standards-for-heavy-duty-trucks/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/ev-chargers-coming-highway-near-you/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/ev-tax-credit/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://grist.org/transportation/ever-given-container-ship-stuck-in-suez-canal/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/feds-latest-fuel-efficiency-standards-would-cut-900m-tons-of-co2/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/gas-prices-are-rising-so-is-public-transit-ridership/",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://grist.org/transportation/hertz-just-made-the-biggest-electric-vehicle-purchase-ever/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/high-gas-prices-have-a-lot-more-people-searching-for-electric-vehicles/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://grist.org/transportation/how-electrifying-a-bay-area-rail-system-made-trains-faster-cleaner-and-more-frequent/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/how-ensure-theres-electric-car-equity/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/how-evs-could-solve-a-problem-with-americas-rickety-grid/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/how-nycs-new-congestion-pricing-system-will-reduce-traffic-and-cut-carbon/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/how-to-build-a-highway-in-the-age-of-climate-change/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/infrastructure-funding-is-bringing-zero-emission-buses-to-communities-that-need-them-most/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/los-angeles-turns-most-polluting-world-cup-into-olympic-rehearsal-in-bid-for-climate-legacy/",
+   "motivo": "movilidad_de_pasada"
+  },
+  {
+   "id": "https://grist.org/transportation/michelle-wu-boston-free-public-transit/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://grist.org/transportation/michigan-plans-to-build-the-countrys-first-wireless-ev-charging-road/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/nasa-leads-push-for-electric-planes-in-next-frontier-of-cutting-emissions/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/new-jersey-passes-the-act-rule-for-trucks/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/new-rule-proposed-by-biden-administration-to-cut-truck-emissions/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/new-york-state-bans-sales-new-gas-powered-cars-2035/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/next-stop-for-californias-high-speed-rail-finding-private-investors/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://grist.org/transportation/norway-is-all-in-on-electric-cars-what-can-the-u-s-learn/",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://grist.org/transportation/oakland-electric-school-buses-battery-storage/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/passenger-rail-finally-arrives-in-honolulu/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/racial-disparities-traffic-accidents-black-americans-covid/",
+   "motivo": "seguridad_vial"
+  },
+  {
+   "id": "https://grist.org/transportation/rapid-shift-electric-cars-save-89000-lives-renewables/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/rural-new-england-needs-ev-chargers-to-keep-tourism-revenue-flowing-the-trump-administration-is-making-it-harder-to-build-them/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/san-francisco-proposition-k-great-highway-closed-cars-election/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/super-bowl-commercials-electric-cars-gm-bmw-chevy-kia/",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://grist.org/transportation/tesla-and-rivian-signed-a-right-to-repair-pact-repair-advocates-are-skeptical/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://grist.org/transportation/tesla-lithium-refining-plant/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://grist.org/transportation/the-biden-administration-aims-to-make-ev-charging-as-easy-as-filling-up/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/the-climate-benefits-of-nycs-hard-won-congestion-pricing-plan/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/the-ev-battery-tech-thats-worth-the-hype-according-to-experts/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/the-ev-shift-could-prevent-millions-of-childhood-asthma-attacks/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/the-government-wants-to-cut-funding-for-safer-streets-heres-who-would-be-hurt-most/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/the-hidden-cost-of-owning-an-ev-expensive-insurance/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://grist.org/transportation/the-market-for-used-evs-is-so-hot-right-now/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://grist.org/transportation/the-push-to-ban-new-gas-stations-is-coming-to-los-angeles/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/the-secret-to-a-better-grid-electric-vehicles/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/think-apartment-hunting-is-frustrating-try-doing-it-with-an-electric-car/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/this-tech-could-keep-evs-from-stressing-the-grid-and-save-everyone-money/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/trump-moves-to-halt-5b-ev-charging-program/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/uber-shared-route-buses/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/walmart-chargers-electric-vehicles-mainstream/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/washington-electric-vehicles-gas-cars-2030/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/why-e-bike-companies-love-battery-recycling-but-hate-independent-repair/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://grist.org/transportation/why-plugging-in-all-those-evs-could-actually-save-the-power-grid/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/why-the-slowest-ev-chargers-may-be-the-fastest-way-to-get-people-into-evs/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/will-the-ford-f-150-lightning-turn-middle-america-onto-evs/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/transportation/zero-emission-vehicles-save-100000-lives/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://grist.org/wildfires/can-burying-power-lines-prevent-california-next-wildfire-pge/",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://grist.org/wildfires/how-drones-and-ai-are-changing-the-way-we-fight-wildfires/",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://grist.org/wildfires/wildfire-prevention-roads-trump-repeal-roadless-rule-usda-forest-service/",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://india.mongabay.com/2025/03/bengaluru-trapped-in-tunnel-vision-underground-road-project-may-increase-congestion/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://india.mongabay.com/2025/12/planning-gaps-and-modern-construction-keep-vulnerabilities-alive/",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://india.mongabay.com/2026/02/experts-divided-over-reintroducing-captive-bred-gharials-in-rivers/",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://infoamazonia.org/2025/02/24/estiagem-no-amazonas-agrava-desafios-de-transporte-e-expoe-a-ausencia-do-estado-na-construcao-do-plano-nacional-de-logistica/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://infoamazonia.org/2025/12/04/regiao-metropolitana-de-belem-falha-em-integrar-mobilidade-entre-ruas-rios-e-ilhas/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://infrastructurenews.co.za/2025/06/10/electric-vehicles-are-the-future-of-south-african-transport/",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://infrastructurenews.co.za/2025/06/25/putting-the-rapid-back-in-bus-rapid-transit/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://infrastructurenews.co.za/2025/09/12/changing-gear-eskom-introduces-first-electric-vehicle-fleet/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://infrastructurenews.co.za/2025/11/03/advancing-urban-mobility-saices-perspective-on-integrated-public-transport-in-sa/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://infrastructurenews.co.za/2026/04/28/how-infrastructure-can-help-sa-achieve-ambitious-road-fatality-goals/",
+   "motivo": "seguridad_vial"
+  },
+  {
+   "id": "https://infrastructurenews.co.za/2026/09/03/city-of-johannesburg-launches-bus-electric-bus-trial-programme-on-metrobus-routes/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://infrastructurenews.co.za/2026/09/10/golden-arrow-buses-the-move-to-electric-mobility/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/01062024/toyota-north-carolina-ev-battery-megasite/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/03042026/virginia-gas-costs-tax-relief-electric-vehicles/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/04012025/electric-vehicle-improvements-for-cold-climates/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/04092024/wyoming-electric-vehicle-adoption/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/05122024/inside-clean-energy-sodium-ion-batteries-ev/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/09102025/inside-clean-energy-us-ev-industry-future/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/09112025/the-ev-battery-tech-thats-worth-the-hype-according-to-experts/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/13022025/trump-national-ev-charging-program/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/17022026/retired-ev-batteries-bolster-texas-grid/",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/20012024/pete-buttigiegs-vision-for-americas-ev-future/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/20032024/vehicle-carbon-pollution-epa-proposal/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/20092024/todays-climate-electric-vehicle-charging-outpost/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/21022025/illinois-utility-electric-vehicle-rebate/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/21022025/trump-wants-to-disconnect-federal-ev-charging-stations/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/22022024/inside-clean-energy-electric-vehicle-adoption-going-well-renewable-energy-deployment-not-so-much/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/22082024/inside-clean-energy-ev-solid-state-batteries/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/29102026/inside-clean-energy-ev-ranges/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/30042026/inside-clean-energy-national-ev-charging-program/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://ipsnoticias.net/2024/01/alarma-comercial-por-el-mar-rojo-el-negro-y-el-canal-de-panama/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://ipsnoticias.net/2024/02/los-cubanos-esperan-por-un-mayor-impulso-a-la-movilidad-de-bajas-emisiones/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://ipsnoticias.net/2024/04/logistica-el-embotellamiento-fosil-de-brasil/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://ipsnoticias.net/2025/02/a-los-vehiculos-electricos-mexicanos-les-cuesta-acelerar/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://ipsnoticias.net/2025/02/los-taxis-aereos-y-autos-autonomos-son-el-futuro-segun-la-ompi/",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://ipsnoticias.net/2025/02/transporte-urbano-en-crisis-enferma-ciudades-en-brasil/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://ipsnoticias.net/2025/03/america-latina-lidia-para-bajar-emisiones-contaminantes-en-centros-urbanos/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://ipsnoticias.net/2025/03/desarrollo-de-una-prospera-cadena-de-valor-de-vehiculos-electricos-en-africa/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://ipsnoticias.net/2025/08/la-movilidad-electrica-de-america-latina-en-la-ruta-china/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://ipsnoticias.net/2025/10/crisis-del-transporte-en-cuba-resiliencia-con-apoyo-de-las-redes/",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://ipsnoticias.net/2025/11/chile-busca-afianzar-su-transicion-hacia-los-vehiculos-electricos/",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://ipsnoticias.net/2025/12/promesas-sobre-ruedas-es-viable-el-transporte-impulsado-a-hidrogeno-verde-en-chile/",
+   "motivo": "problema_o_solucion_concreta"
+  }
+ ]
+}

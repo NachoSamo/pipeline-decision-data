@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.clarin.com/arq/nueva-york-estacion-trenes-recupera-grandeza-perdida_0_0shXSPQiQ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/arq/parque-urbano-cultural-traza-sarmiento_0_o7b900kWhB.html",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.clarin.com/arq/urbano/ciudad-borde-ataque-nervios-ruido-afecta-6-10-portenos_0_LU1epDhGVy.html",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.clarin.com/arq/urbano/mal-Area-Metropolitana_0_HJH_YcL2D7e.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/automovilismo/formula-ecologica_0_BJnDTWV6DXg.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/autos/-autos-electrificados-vendieron-argentina-2020-_0_nH-q3Pm4-.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/10-ingenio-innovador-sistema-carga-inalambrica-autos-electricos-desarrollado-estudiantes-argentinos_0_qjiapCNw9j.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/10-mandamientos-autos-electricos-punto-punto-mitos-verdades-nueva-movilidad_0_TSURPRcLQM.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/2-cv-futuro-imaginan-reedicion-clasicos-carismaticos_0_M2tvNESFzm.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/autos/400-kilometros-5-minutos-china-byd-cargador-autos-electricos-rapido-poner-nafta_0_FHHyV5pa3k.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/adelanto-proximos-modelos-hibridos-electricos-llegaran-argentina_0_uBCda0DSUy.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/ademas-importacion-barcos-byd-traera-pais-50000-autos-fabricados-brasil_0_QkjF9hKx7m.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/autos/agencia-nacional-seguridad-vial-podra-retener-licencia-conductores-temerarios_0_4YhJKMizs.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/autos/alberto-fernandez-presento-proyecto-ley-movilidad-sustentable-toyota-promociono-honda_0_I1gQ4U06A.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/alertan-escaso-avance-argentina-materia-autos-electricos_0_T7-pvuamN.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/analisis-byd-song-pro-anda-suv-hibrido-puede-hacer-olvides-cargar-nafta_0_MBmi1n9qTi.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/analisis-nueva-byd-shark-anda-camioneta-enchufa-abre-nueva_0_vbr7hlAnov.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/anticipan-reencarnacion-legendario-fitito-regreso-fiat-600_0_X0GYJoFE5T.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/argentina-elimino-cedula-azul-europa-comenzara-exigir-pasaporte-auto-sirve_0_9r1eNa0gXt.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/argentinos-ee-uu-invertiran-us-4-000-millones-hacer-autos-electricos-brasil_0_r_YJBLgsz.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/autos/aumentaron-multas-transito-provincia-grave-ahora-llega-157-000-pesos_0_qDdxJAbLUj.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/autos/auto-0-km-barato-argentina-precio-ahora-cuesta-us-2000_0_8PNcNF2L7U.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/auto-clasico-renault-reinventa-electrico-volver-popular_0_UZIvl38GQ.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/auto-electrico-causo-embotellamiento-china-actualizacion-software_0_RZp1oyWtJ.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/autos/auto-electrico-chino-podria-llegar-renovar-flota-taxis-portenos_0_Kdh0Soyz5z.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/auto-electrico-lujo-cuyo-sonido-hizo-cano-ventilador-destornillador_0_h6bWeaesx.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/autos/auto-electrico-paneles-solares-recorre-700-kilometros_0_yArrKvpqo.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/auto-electrico-podra-cargar-enchufarlo_0_BMuUEQwH2.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/auto-electrico-porsche-5-minutos-enchufado-puede-andar-100-kilometros_0_qyyTdJZzk.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/auto-electrico-us-4-300-arrasa-china-vende-tesla-model-3_0_R1q-jGCxc.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/auto-pequeno-mundo-controla-telefono-puede-andar-bicisenda_0_5fRj8BGMK9.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/auto-solar-causa-furor-ruedas-acelera-deportivo_0_oyFifXTJir.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/automotriz-china-producira-vehiculos-electricos-santa-fe-modelo-podria-fabricar_0_NFVFUx0ANL.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/autos/automotriz-produce-exporta-adelanta-futuro-movilidad-electrica-pais_0_1gb3sAK3c6.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/autos-0-km-venden-argentina-hibrido-electrico-elegidos_0_A9tnaRFE6i.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/autos-electricos-argentina-cuantas-ventas-proyectan-5-anos-impacto-red-electrica-mayor-desafio_0_D7nQIPjXlk.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/autos-electricos-audi-puso-fecha-vencimiento-modelos-nafteros-diesel_0_0SQ9WqWHF.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/autos/autos-electricos-baratos-nafteros-tiempo-esperado_0_jp84o0U6N.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/autos/autos-electricos-cambia-movilidad-argentina-quiere-quedar-afuera_0_nIo_-HuKC.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/autos-electricos-estaciones-reemplazan-baterias-minutos_0_8uEuYiGDT.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/autos-electricos-mision-papa-francisco-vaticano-cero-emisiones_0_qGujWdMMq.html",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.clarin.com/autos/autos-electrificados-aceleran-ventas-argentina-representan-patentamientos_0_vBIunuSyKa.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/autos-electrificados-desaceleran-crecimiento-argentina-representan-patentamientos_0_aL1vRr2LmI.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/autos-hibridos-electricos-arancel-importacion-requisitos-beneficio-hecho-medida-modelos-chinos_0_hd0LMkDtVT.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/autos/autos-hibridos-electricos-autorizan-nueva-tanda-importacion-vehiculos-7-automotrices_0_cO4Jl7GiF.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/autos/autos-hibridos-electricos-siguen-creciendo-contramano-mercado-marcas-modelos-lideran_0_ySEIbRGSLd.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/autos-tesla-venden-uruguay-precios-bajos-estados-unidos-europa_0_ebqW6iX43S.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/barco-byd-capacidad-dejar-7000-autos-sola-vez-llegara-semana-viene-argentina_0_4xCbgHHw4K.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/barco-llamas-bateria-auto-electrico-chispa-desato-incendio_0_qNX1Z79mWU.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/autos/biden-podria-convertir-bestia-super-limusina-electrica_0_awdq6-rFy.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/autos/bmw-invierte-instalar-cargadores-argentina-suv-electrico-llegara-pronto_0_sdP9URpRlR.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/bolsonaro-propone-ablandar-penas-castigan-infractores-transito_0_YMIaURhBH.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/autos/bordo-volvo-ex30-materiales-reciclables-unica-pantalla-maneja_0_vqoWASJhYI.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/bts-reyes-k-pop-ponen-ritmo-videoclip-marca-autos-electricos_0_PnUJ10xkL.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/autos/byd-vende-primer-sedan-argentina-seal-5-hibrido-enchufable_0_Ghulr9tn5X.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/cargador-rapido-ruta-2-autos-electricos-podran-llegar-costa_0_uxJQrNwPWv.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/chiki-tito-cuesta-mini-auto-electrico-fabricado-argentina_0_UnbnZCG6VQ.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/cientificos-auto-innovador-mundo-electrico-tesla_0_6QYQiuvjI.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/ciudad-buenos-aires-9-10-conductores-dan-prioridad-paso-peaton-esquinas_0_ZUkdaNYvP.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/autos/clasico-recargable-hicieron-electrico-citroen-2cv-50-anos_0_siOpigfejc.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/autos/colectivo-futuro-electrico-hecho-botellas-recicladas-recargable-10-minutos_0_Vt9ucxxI3.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/construyo-primeros-autos-electricos-nacionales-agobiado-analiza-irse-pais_0_fwhyL8MtsV.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/autos/cosas-van-pasar-chevrolet-precios-suv-ahora-devuelve-dinero-comprado-caro_0_06Lreg2dSB.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/crean-ruta-puede-cargar-autos-electricos-circulan_0_hroJ84gec.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/crece-fuerte-venta-autos-electricos-europa-circulan-millon-vehiculos_0_BytUdDNwQ.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/cuenta-regresiva-revelan-el-prototipo-del-renault-4-electrico-la-evolucion-de-la-mitica-renoleta_0_Otp9dTjJh.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/cuesta-convertir-electrico-auto-motor-combustion_0_VgtfIVBCdk.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/curiosa-historia-mustang-ruso-alma-tesla-adelanto-ford_0_5IkmyKMRe.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/autos/dan-luz-verde-fabricacion-auto-electrico-cordobes_0_7FMBBz5Ce.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/desafio-montana-hacer-off-road-4x4-electrificado-temer-autonomia_0_KPmh2ngcZe.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/desarrollan-vehiculo-capaz-recorrer-medio-planeta-equivalente-1-litro-nafta_0_gGwYvPU-V.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/autos/desolador-cementerio-autos-electricos-iban-transformar-movilidad-paris-fracasaron_0_k2Xe4BwXT.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/dia-nacional-seguridad-vial-medida-cambio-siempre-transito-argentina_0_8UGgvpoXoL.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/autos/dia-seguridad-vial-argentinos-aseguran-manejar-bien-2025-crecieron-victimas-fatales-incidentes-transito_0_7V56tVfAGd.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/autos/disenador-argentino-dibujo-cara-autos-electricos-audi_0_Dr5_I7Zjn.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/autos/doble-fila-puerta-colegio-4-10-conductores-justifican-infraccion_0_EZn62Glvel.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/dymak-spiritus-triciclo-electrico-quieren-fabricar-argentina-vas-poder-manejar_0_KOlHQRzm7T.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/autos/economico-ecologico-auto-solar-musgo-barato-electricos_0_dljIrO7yMB.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/encuentran-ejemplar-auto-iba-cambiar-industria-destruido_0_QNjcY5Au.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/autos/equipo-williams-formula-1-construira-gama-autos-calle_0_2VkYygmgX.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/fabricante-armas-constructor-autos-electricos-kalashnikov-presento-primer-modelo_0_BkjLoP2LQ.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/autos/fabricante-iphone-responde-sony-presentacion-vehiculos-electricos_0_M63eeZmfOY.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/fabricante-local-empresa-china-produciran-baterias-litio-vehiculos-electricos-argentina_0_2MEUpnKrIB.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/autos/fabricar-telefonos-maquinas-hacer-arroz-crear-auto-momento-xiaomi-su7-furor-china_0_oSnlSbt7Cj.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/fenomeno-autos-electrificados-argentina-cuadriplicaron-ventas-pisan-fuerte-chinos_0_WKbhlppQcO.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/finalmente-paso-auto-electrico-vendido-europa_0_WJIbxbTzXv.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/ford-acelera-transicion-electrico-inversion-historica_0_4LLSUH4P3.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/autos/ford-anuncio-fabricara-mustang-suv-completamente-electrico_0_SJaKE-1u7.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/ford-confirmo-nueva-gama-utilitarios-100-electricos-puso-fecha-llegada_0_BgX5hMEEZg.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/ford-listo-mustang-100-electrico_0_Q7E1tqAB.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/gala-teatro-colon-renault-lanzo-megane-electrico-argentina_0_oScfT7LcsY.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/gobierno-autorizo-llegada-500-autos-electrificados-primera-mitad-2021_0_pLFdeG8AX.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/autos/gobierno-quiere-prohibir-fabricacion-nacional-autos-combustion-2041_0_ctyzXJKJ2.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/gobierno-unifico-sistema-infracciones-transito-pais-cambia-conductores-cuestan-multas-comunes_0_vlTosEBIRl.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/autos/hibridos-electricos-nueva-aprobacion-lleguen-autos-ecologicos_0_wXSwZAdWY.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/autos/historia-mecanico-gano-juicio-tesla-pesima-calidad-autos_0_IrBmIFtbLu.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/autos/huawei-presento-auto-electrico-sistema-conduccion-inteligente-dice-supera-tesla_0_bFee5gLU0.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/imaginabas-mustang-electrico-ford-trompa-futuro-modelo_0_UQAqY35mp.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/autos/importados-vez-venden-autos-electrificados_0_nCM8DMIQa7.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/inauguran-autopista-electrica-provincia-santa-fe_0_Fc42QlHls.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/infracciones-transito-entro-vigencia-nuevo-sistema-scoring-nivel-nacional_0_CFMeZcs65T.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/autos/insolito-auto-electrico-hecho-bolivia-puede-circular-importado_0_EyMRTAks.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/instalan-pais-primer-cargador-gratuito-autos-electricos_0_l6ZQnkpjq.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/investigadores-cuestionan-ventajas-auto-electrico_0_FpMTCiUnS.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/japon-tierra-vehiculos-hibridos-acelera-autos-electricos_0_7vv4lWYfVC.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/jmev-easy-3-anda-auto-electrico-barato-hace-250-kilometros-4500_0_f0C6wtHdac.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/joe-biden-anuncio-renovara-flota-federal-incorporara-645-000-vehiculos-electricos_0_JOrRQxdGP.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/joe-biden-quiere-mitad-autos-vendidos-ee-uu-cero-emisiones-2030_0_j3AUud6GS.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/kilometro-segundo-enchufado-carga-autos-electricos-rapida-cargar-nafta_0_jOLJG3cvlj.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/kilometros-hacer-auto-electrico-ecologico_0_BTeXbkBcbX.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/autos/lanzamiento-byd-shark-cuesta-primera-pickup-hibrida-enchufable-llega-china-competir-nacionales_0_kuL8wwIARE.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/lanzan-auto-electrico-rosarino-proyecto-detras-campeon-olimpico_0_thpELqMRoX.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/lanzan-kit-convertir-viejo-volkswagen-escarabajo-auto-electrico_0_wYU8woyB4.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/ley-movilidad-autos-electricos-hibridos-venden-pais-beneficios_0_FJUlSjGad.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/ley-movilidad-dice-proyecto-va-prohibir-autos-nafteros-diesel-argentina_0__ysLZFskC.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/lightyear-one-auto-solar-promete-725-kilometros-autonomia_0_TQDcYHj2c.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/autos/litio-argentino-dentro-fabrica-bmw-hara-baterias-autos-electricos_0_8kfpArLf2I.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/autos/llega-nueva-generacion-movilidad-hibrida-tiggo-7-csh-chery_0_5SDRbV0Sh8.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/llego-jmev-easy-3-auto-electrico-barato-cuesta-2774500-economico-ahora_0_rc5J8aK0QC.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/llego-renault-megane-electrico-argentina_0_ZXN7bmwjP.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/luz-giro-izquierda-derecha-correcta-codigo-sobrepaso-ruta_0_dzPlU-FIm.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/autos/mal-uso-auto-hibrido-enchufable-puede-triplicar-consumo-combustible-evitarlo_0_JhgasYYZE4.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/marca-autos-electricos-quiere-fabricar-papamovil-papa-francisco_0_3G3psQEhB.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/autos/marca-autos-vende-argentina-mundo-trae-pais-primeros-modelos-enchufan-cuestan_0_SzYM7yiq0E.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/autos/marcas-autos-quieren-atraer-usuarios-autos-electricos-sonidos-motores-nafteros_0_xKcypDBtcp.html",
+      "motivo": "nota_de_color"
+    }
+  ]
+}

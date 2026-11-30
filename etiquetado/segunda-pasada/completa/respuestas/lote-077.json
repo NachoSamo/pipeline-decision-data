@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.clarin.com/zonales/feroz-incendio-colectivo-pasajeros-chofer-escaparon-justo-estallido_0_XqFD-1S-l.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/ferrocarril-roca-haran-obras-anos-tramo-clave_0_omy34MwNJv.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/florencio-varela-arrancaron-obras-metrobus-avenida-san-martin_0_r11GxUrQX.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/guarderias-bicicletas-ponen-municipio-gba-dias-vuelta-clases_0_djPVDhSrN.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/hacen-pista-bicicross-sector-paseo-ribereno-vicente-lopez_0_Bysj2jzI-.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/haran-centro-trasbordo-ordenar-transporte-publico-lemos_0__zuRcd29.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/ilegal-comercios-cobran-10-extra-cargar-sube_0_B1NQp0KVX.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/insolito-ponen-arco-pasen-camiones-calle-reasfaltada-dejan-colectivo-barrio_0_WnFfXsbXgm.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/instalan-camaras-seguridad-colectivos-ezeiza_0_qhwN9wHz8L.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/licencia-joven-hacen-cursos-online-escuelas-sacar-primer-registro_0_u9vxiN3gzO.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/linea-74-volvio-hacer-recorrido-completo-solo-horas-pico_0_UHzY_qtq.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/linea-colectivos-acorto-recorrido-20-cuadras-reclamos_0_OFXK1ydd0u.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/lineas-colectivos-ponen-cabinas-blindadas-proteger-choferes_0_94hqQAzXn.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/luciano-castro-debera-hacer-cursos-seguridad-vial-conservar-licencia-conducir_0_jqQChTCMqN.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/luego-anos-tren-vuelve-detenerse-estacion-boulogne_0_8UTGsi2eD.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/manos-devuelven-vida-viejas-bicicletas-arrumbadas-pandemia-salieron-rodar_0_jX1EPATRA.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/marchan-obras-metrobus-haedo_0_ByZVBnhRG.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/matanza-nuevos-tuneles-kilometros-ruta-21-pasaran-mano-unica_0_EL9zRqA43.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/matanza-servicio-belgrano-sur-une-gonzalez-catan-20-junio-incorpora-frecuencias-adicionales_0_iuZ5Sy_D5.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/mejoran-frecuencia-amplian-horario-tren-san-martin_0_MQqNkM1lq.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/modifican-transito-obras-paso-nivel_0_5Q7BTzoYL9.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/montan-nuevos-puentes-vias-sarmiento-limite-padua-ituzaingo_0_akPO7uaMCA.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/moron/instalan-ultima-barrera-automatica-linea-belgrano-sur_0_YwEZdhxia.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/moron/tachos-basura-colectivos-novedad-linea-126_0_lzlUlO7I.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/mujeres-ferroviarias-todas-noches-salen-arreglar-vias-belgrano-sur_0_ExBStMwLl3.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/municipio-gba-adelanta-exige-alcohol-cero-volante-controles-transito_0_FYeRmVEWhv.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/muniz-espacio-gratuito-dejar-bici-tomar-tren_0_trINPAFQ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/nueva-linea-colectivos-conecta-sur-gba-ciudad-menor-precio_0_B1ajrKguIe.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/nueva-tecnologia-buscan-reactivar-tren-costa-descomprimir-ramales-zona-norte_0_ReslCxpgn.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/nueva-terminal-lemos-paran-micros-larga-distancia-anos-caos-transito_0_vyzIOvT1O.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/nuevo-ramal-linea-630-conecta-hospitales-paroissien-balestrini_0_K1wo18AhhH.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/nuevo-servicio-expreso-colectivos-une-oeste-gba-primera-junta-autopista_0_Hyr6hy0wM.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/nuevo-tren-pasajeros-conectara-haedo-caseros-traves-via-muerta-_0_2kxjj4acJ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/nuevos-andenes-luces-mural-riquelme-reabrieron-estacion-don-torcuato_0_i3NEg84On.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/obras-tren-sarmiento-funcionara-servicio-reducido-fin-semana_0_ITHdiTaLD2.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/paradas-inteligentes-combatir-inseguridad-pilar_0_rkiWhw5R-.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/peregrinacion-trenes-madrugada-domingo-moreno-lujan_0_1nvgrhKb0T.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/pese-rebaja-boleto-obras-tren-costa-sigue-vacio_0_pi07zx3YY.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/piden-veredas-calle-peligrosa-une-benavidez-panamericana_0_qWuMtIdl.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/pilar-anos-obras-reabren-estacion-villa-rosa-belgrano-norte_0_k8Sy4Vm8c.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/pilar-construiran-primer-tunel-distrito-agilizar-circulacion_0_G91XyCWQy.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/pilar-reactivan-transportes-escolares-llevaran-empleados-industrias-locales_0_RinTYdhXC.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/pleno-pico-contagios-colectivos-viernes-transportistas-disminuiran-servicios_0_0zyUjb1o2.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/polemico-pedido-vecinos-comerciantes-cerrar-ramal-tren-roca_0_d8uhL39dKr.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/pollo-sobrero-contagios-sarmiento-fiestas-clandestinas-tren-_0_eWOCxX3oR.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/pondran-camaras-colectivos-linea-municipal-vicente-lopez_0_j0y-x9O3C.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/ponen-refugios-paradas-202-altura-don-torcuato_0_LEQOFej.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/primera-linea-tren-podra-pagarse-boleto-tarjeta-debito_0_g1G3RbDbyd.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/prueba-piloto-mitre-aplicacion-turnos-viajar-tren-extiende-sarmiento_0_QrzvT6SkU.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/puede-saber-celular-viene-colectivo-57-lineas-oeste_0_6XbbMy6y.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/pusieron-puentes-peatonales-zona-countries-gente-cruce-pie-ruta-carriles_0_w5qrgmSCAN.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/quedo-renovada-estacion-carupa-tren-mitre-usan-4-mil-personas-dia_0_AHIWW7_w.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/quejas-pasajeros-arreglan-100-vagones-tren-san-martin_0_E7OwoFTbiC.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/quejas-quedo-suspenso-puentes-previstos-haedo_0_Zo6yiyvYL.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/quejas-servicio-linea-colectivos-usada-sur-gba_0_b8-OQshg.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/quejas-villa-celina-linea-91-desvia-mal-calles_0_B1vjGsPN7.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/ramos-mejia-puentes-modulares-avanza-construccion-tuneles-distrito_0_wu5vhgtd3.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/reactivan-obra-viaducto-tren-recorre-matanza-llegue-constitucion_0_dUcWHY32c.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/reconstruyen-estacion-lemos-tren-urquiza-nuevos-andenes-accesos_0_eW0yUku0lp.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/reducen-30-kilometros-hora-velocidad-maxima-circular-centro-escobar_0_5tOGHPno.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/reinauguraron-estacion-delta-tren-costa-costara-12_0_s91eGeAKq.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/renovacion-estacion-ramos-habilitaron-tunel-peatonal-nuevas-paradas-colectivos_0_TUYOhxoqZd.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/restablecimiento-servicio-nocturno-clave-esperan-seguir-extendiendo-horario-sarmiento_0_fAtv_8qo.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/robots-detectan-faltas-transito-puntos-clave-vicente-lopez_0_5Hdeood3h.html",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/ruta-2-descanso-lomas-zamora-mar-plata-bicicleta_0_rKCVTmqFy.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/salio-app-movil-saber-pasan-colectivos-trenes-pagar-tasas-sacar-turnos-hacer-reclamos-almirante-brown_0_qENB22JL.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/san-isidro-hacen-muelle-lancha-colectiva-ira-puerto-madero_0_rJeDlKZZM.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/san-martin-ciclistas-recorren-camino-san-lorenzo-granaderos-caballo_0_5YBKgxzRjn.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/separaron-pedaleo-700-kilometros-encontrarla-hoy-festejan-juntos-san-valentin_0_zuk6Dk2vG.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/sigue-paro-lineas-colectivos-50-mil-pasajeros-conurbano-padecen-diario_0_Byi7jM3qz.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/suman-nuevos-ramales-colectivos-conectar-mejor-burzaco-longchamps_0_77JH6940-.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/taxi-remis-auto-electrico-argentino-debuta-calles-patrullero_0_AfytkecxID.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/terminan-incorporar-colectivos-normalizan-lineas-112-165-243-ano-problemas_0_SJh1MVrXQ.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/toma-terrenos-ramal-tren-mitre-une-retiro-tigre-funcionara-lunes_0__ebkspwcG.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/tren-belgrano-sur-avanza-construccion-viaducto-estaciones-tapiales-aldo-bonzi_0_iMVsACNAA3.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/tren-belgrano-sur-volvio-llegar-estacion-20-junio-despues-26-anos_0_kOOTvBzS.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/tren-mitre-obligatorio-reservar-lugar-viajar-provincia_0_DbK8FTBcm.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/tren-urquiza-servicio-nocturno-volver-capital-lleva-horas_0_dkbvxkSl.html",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/tunel-reencuentro-murales-reunen-san-martin-belgrano-estacion-tren_0_iZc8Kr34YQ.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/ultima-etapa-obras-don-torcuato-estaciones-transitadas-belgrano-norte_0_ozqEnHG_1.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/ultimo-aumento-costo-combis-capital-acerca-viajar-auto_0_dbsXJPxV.html",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/unio-ushuaia-quiaca-bicicleta-ayudar-sobrino_0_SJgSkIOYM.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/vecinos-lanus-piden-vuelva-tren-iba-mercado-central_0_qrs31Kl-.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/vez-balean-colectivero-lineas-clave-conurbano-paro_0_O83LFYoaE.html",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/video-hizo-piquete-colectivo-chofer-dejo-subir_0_w86I09mPR.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/video-mujer-colgo-colectivo-chofer-abria-puerta_0_E2LqWdFzmM.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/vuelta-tren-reactiva-zelaya-estacion-vuelve-pueblo-fantasma_0_StR5lHXx.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/vuelve-tren-san-luis-conurbano-arranca-ciudades-parara_0_wOMGjyGTYO.html",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.clarin.com/zonales/youtuber-recorrio-tuneles-abandonados-soterramiento-sarmiento-hizo-viral_0_V8nqLpxM9e.html",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/a-milano-nuove-colonnine-a-basso-impatto-per-la-ricarica-dei-veicoli-elettrici-previsti-4-000-nuovi-punti-in-2-anni/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/a-rimini-il-1-forum-nazionale-della-mobilita-sostenibile-condivisa/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/a-roma-arriva-eco-il-festival-della-mobilita-sostenibile-e-delle-citta-intelligenti/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/adiconsum-costi-ricarica-mobilita-elettrica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/aosta-16-22-settembre-settimana-europea-mobilita/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/auto-elettriche-italia-ripresa/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/auto-ibride-plug-in-emissioni-reali-sei-volte-superiori/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/barcellona-smart-city-expo-mobilita/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/bari-pin-bike/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/bei-3-miliardi-efficientamento-energetico-trasporti/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/bergamo-11-nuovi-autobus-elettrici/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/bici-elettrica-pieghevole-citta-sostenibile/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/bici-in-comune-201-progetti-finanziati/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/bicipace-2025/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/biodigestore-casal-selce/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/bollo-auto-genitori-antismog/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/bologna-127-bus-idrogeno-tper/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/bologna-citta-30-nuova-strada-scolastica-pedonale-sperimentale/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/bologna-settimana-europea-della-mobilita/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/brescia-lavori-linea-tram-t2-fiera-pendolina/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/cargo-bike-sharing-torino/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/catania-car-bike-sharing/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/chiuso-next-generation-mobility-2025-torino/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/ciclisti-sicurezza-stradale-2025-192-morti/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/citta-30-fiab-commenta-la-nuova-direttiva-del-mit/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/citta-30-presidio-sotto-il-mit-per-dire-no-alla-direttiva-salvini/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/citta-metropolitana-firenze-piano-mobilita-sostenibile/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/clima-migrazioni-nasce-climate-mobility-innovation-lab/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/domenica-ecologica-roma-mobilita-sostenibile/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/due-convegni-delle-regione-piemonte-a-torino-hanno-aperto-la-settimana-europea-della-mobilita-sostenibile/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/eco-2026-isfort-lauto-resta-dominante-ma-cresce-la-voglia-di-cambiare/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/eco-festival-mobilita-sostenibile-citta-intelligenti/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/emilia-romagna-abbonamenti-gratuiti-bus-treni/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/emissioni-trasporti-ue-ferrovie-trasporto-strada/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/esperti-europei-di-mobilita-urbana-sostenibile-a-bari-una-summer-school-dal-29-agosto-al-5-settembre/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/expo-ferroviaria-2025-milano/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/congresso-sae-brasil-2026-debate-ia-e-mobilidade/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/consorcio-abc-debate-sistema-monitorar-cargas-caminhoes/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/credito-renovacao-frota-motoristas-aplicativo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/descarbonizacao-congresso-sae-brasil-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/dia-do-caminhoneiro-dunlop-lojas-container/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/diadema-pagamento-reconhecimento-facial/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/drones-amplia-recursos-fiscalizacao-transporte-aquaviario/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/durr-equipa-planta-volvo-cars-eletrica/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/eletra-entrega-onibus-eletricos-articulados-via-sudeste/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/entregadores-evento-cet-keeta/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/estacao-analia-franco-linha-2-verde/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/estacao-de-transferencia-jaguare-transporte-residuos/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/estudantes-semana-mobilidade-sptrans/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/expopostos-2026-pagamento-por-aproximacao-recarga/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/falta-de-motoristas-plataforma-prepara-profissionais/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/fedex-investe-r-75-milhoes-no-brasil/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/feira-dos-cegonheiros-antecipa-26-edicao/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/feriado-da-independencia-servicos-emdec-campinas/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/free-flow-cnh-do-brasil-alerta-abepam/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/gnv-grupo-sada-inaugura-base-em-sao-bernardo-do-campo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/guarupass-32-anos-bilhetagem-guarulhos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/gwm-tank-300-v2l-reciclagem-fernando-de-noronha/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/hackathon-jump-start-inscricoes-6-de-setembro/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/housi-e-buser-parceria-descontos-exclusivos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/ilhabela-central-inteligente-monitoramento-ruas-transito/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/inteligencia-artificial-embarcada-transporte-publico-sao-paulo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/jundiai-amplia-uso-tecnologia-monitoramento-transito/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/jundiai-bilhetagem-digital-move-jundia-net/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/lat-bus-2026-fabricantes-ampliam-negocios/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/linha-9-esmeralda-intervalos-longos-lotacao/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/maturidade-de-ia-setor-mobilidade-kpmg/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/maxtrack-forum-nacional-de-transportes-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mega-operacao-logistica-mxp-sorocaba-manaus/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/melhor-idade-amplia-uso-aplicativos-mobilidade/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mercado-de-caminhoes-podcast-de-carga-em-carga/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-aerea-avancada-congresso-sae-brasil-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-aeroportuaria-congonhas-viracopos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-corporativa-apps-lideram-expectativa-de-alta/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-corporativa-descarbonizacao-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-corporativa-uber-lanca-nova-solucao/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-do-futuro-carro-conceito-brose-sae-brasil-2026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-e-seguranca-limitam-oportunidades-das-mulheres/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-eletrica-greenv-porsche-expopostos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-ferroviaria-desafia-engenharia-paulista/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-gaffff-logistica-agro/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-no-trabalho-desafia-rh/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-por-aplicativo-idosos-crescem-na-99/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-reimaginada-hitachi-tendencias-ate-2050/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-segura-keeta-cet-semana-transito/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-sustentavel-premio-pesquisas-brasileiras/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-urbana-60-brasileiros-chegam-estressados-trabalho/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-urbana-bndes-mapeia-187-projetos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-urbana-semaforos-com-ia-avancam-no-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-urbana-sobre-trilhos-aeamesp-semana-tecnologia/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/mobilidade-urbana-sp-152-mil-trajetos-2-horas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/modelo-da-rhino-motoristas-parceiros-sao-paulo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/morar-perto-de-tudo-em-sao-paulo/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/motoristas-de-app-mulheres-10-por-cento-no-brasil/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/novos-onibus-guaruja-tecnologia-euro-6/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/obras-no-vale-do-paraiba-governo-sp-acompanha-r-197-mi/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/onibus-a-gas-natural-ganham-espaco-no-transporte/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/onibus-pindamonhangaba-amplia-monitoramento/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/paulistar-prefeitura-comemora-um-ano-linhas-novos-circuitos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/pesquisa-de-satisfacao-brt-sorocaba/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/planejamento-metroferroviario-aeamesp-defende-avanco/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/pos-graduacao-fei-abre-inscricoes-em-ia-mobilidade-e-sustentabilidade/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/premio-55content-aplicativos-regionais-mobilidade/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/radares-suspensao-testes-velocidade-media/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/recarga-do-bilhete-unico-app-caju/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/recarga-rapida-cresce-1956-e-domina-rede-brasileira/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/recuperacao-judicial-no-transporte/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/ribeirao-pires-avanca-mapeamento-rotas-comerciais/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/rodovias-brasileiras-manual-1999-usp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/rodovias-controle-velocidade-media-antt/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/rodovias-seguranca-dados-investigacao-antt/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/santos-novos-micro-onibus-linhas-morros/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/sbot-pr-participa-cupula-sobre-motos/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/scooter-eletrica-99-riba-piloto-sao-paulo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/scooters-eletricas-startup-preve-faturar-15-milhoes-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/seguranca-de-motociclistas-dia-nacional-do-transito/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/semana-de-tecnologia-metroferroviaria-encerra-edicao/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/semana-nacional-de-transito-blitz-educativa-valinhos/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/semana-nacional-de-transito-franco-da-rocha/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/setor-ferroviario-brasileiro-innotrans-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/sistema-de-ar-condicionado-tco-onibus/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/sptrans-operacao-especial-feriado-7-setembro/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/tecnologia-embarcada-prevencao-acidentes-transporte/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/tecnologia-no-transporte-de-cargas-rastreamento/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/telemetria-em-onibus-identifica-excesso-de-velocidade/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/tempo-de-deslocamento-diario-passa-de-2-horas/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/tempo-perdido-no-transito-pressiona-empresas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/terminal-hortolandia-novos-horarios-5-setembro/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/terra-mobility-transforma-transporte-rodoviario/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/torres-de-controle-com-ia-antecipam-riscos/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/trabalhadores-aplicativos-transporte-2025-ibge/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/transporte-coletivo-dia-mundial-sem-carro/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/transporte-coletivo-seguranca-no-transito/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/transporte-financiamento-renovacao-frota/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/transporte-metroferroviario-novas-profissoes/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/transporte-para-show-quanto-pesa-no-orcamento/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/transporte-publico-digital-troca-filas-pelo-celular/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/transporte-publico-novos-modelos-financiamento/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/transporte-refrigerado-ganha-relevancia-estrategica/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/transporte-sobre-trilhos-autoproducao-energia-renovavel/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/transporte-sobre-trilhos-autoridade-saude-defende/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/transportes-metropolitanos-operacao-especial-feriado-7-setembro/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/trens-regionais-brasil-precisa-dobrar-investimento/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/trens-turisticos-bndes-caixa-aeamesp/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/trilha-de-mobilidade-sae-brasil-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/trilhos-movimento-operacao-sao-paulo-pos-feriado/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/trivia-trens-maquinario-inedito-america-do-sul/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/tunel-cecilia-lottenberg-obras-zona-sul-sp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/tunel-santos-guaruja-quadrante-consorcio/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/vale-transporte-metade-das-empresas-ainda-faz-manualmente/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/veiculos-eletricos-pressionam-condominios/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/veiculos-eletricos-recarga-fernao-dias/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/via-trolebus-premio-internacional-berlim/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/vlts-mobilidade-urbana-aeamesp/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/volare-fly-10-gv-descarbonizacao-sertran/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/votorantim-fluidez-seguranca-transito-cameras/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/zona-azul-carregamento-eletrico-sao-jose-dos-campos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/09/zona-azul-instalacao-sinalizacao-aracatuba/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/10/alstom-crescimento-projetos-transporte-ferroviario-brasil/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/10/arteris-e-abertis-desafio-global-inovacao/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2026/10/automovel-voador-eletrico-sema-show-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    }
+  ]
+}

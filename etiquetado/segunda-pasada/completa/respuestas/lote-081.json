@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.ecoportal.net/motor/ee-uu-camioneros-identificacion-biometrica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/ee-uu-camiones-peso-limite/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/ee-uu-china-buses-autonomos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/ee-uu-materiales-peligrosos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/el-centro-ecologia-vehiculos-electricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/el-departamento-de-transporte-motus/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/el-primer-bus-a-hidrogeno-llega/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/el-tesla-mas-futurista-de-la-historia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/el-transporte-publico-santa-monica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/el-usdot-desafio-de-ideas-de-arpa-i/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/el-usdot-freightwaves-sonar/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/el-usdot-infraestructura-aeroportuaria/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/el-usdot-servicio-familiar/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/el-usdot-trenes-de-alta-velocidad/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/electrico-cuesta-menos-gasolina/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/electrificacion-camion-autobus/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/electrificacion-ferris-transporte-ee-uu/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/electrificacion-transforma-transporte/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/electrify-america-orlando/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/elon-musk-conduccion-autonoma/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/elon-musk-se-reia-de-byd/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/ember-flota-electrica-en-circulacion/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/enchufe-autos-electricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/energia-autobuses-escuela/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/energia-solar-vehiculos-electricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/estados-unidos-evtol-primer-cer/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/estados-unidos-transporte-tranvia-autobus/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/este-motor-ultracompacto-avadi-destrozado/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/europa-autos-impulsados-por-viento/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/evgo-vehiculos-electricos-750/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/evtol-florida-primeros-vuelos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/faa-acelera-aereo-duffy/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/faa-ia-control-trafico-aereo/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/faa-movilidad-aerea-avanzada/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/fair-fares-nyc-transporte/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/fin-transporte-motocicletas-en-cdmx/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/florida-duplica-capacidad/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/florida-eve-air-mobility-aeronaves/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/florida-plataforma-taxis-aereos-electricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/florida-tecnologia-transporte/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/fmcsa-controles-transportistas/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/fmcsa-dispositivo-truckstuff/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/fta-inversiones-ferroviaria/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/furgoneta-de-dos-cabezas-stellantis/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/georgia-cargadores-camiones-electricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/gobierno-cdmx-entregara-apoyo-a-taxistas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/hecho-en-mexico-taruk-autobus/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/hyundai-futuro-combustible-hidrogeno/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/illinois-movilidad-aerea-electrica/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/illinois-vehiculos-electricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/impacto-ambiental-transporte/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/instalar-un-cargador-de-coche-electrico/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/intercambio-baterias-movilidad-electrica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/inviernos-autos-electricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/ionna-puntos-carga-electricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/japon-motos-toyota-yamaha-hidrogeno/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/japon-toyota-sumitomo-coches-electricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/japon-vehiculo-versatil-toyota-ikea/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/jennifer-homendy-alert-act/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/la-electrification-coalition-cafe/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/la-epa-de-illinois-camiones-electricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/la-epa-normativa-diesel/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/la-faa-transporte-medico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/la-nhtsa-robotaxis/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/lansing-bwl-reembolsos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/leapmotor-vehiculos-electricose/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/lirr-servicio-servicio-huelga/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/los-camiones-electricos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/lyft-teen-lanzamiento/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/mara-lezama-tu-ruta-chetumal-gratis/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/maryland-dia-gratis-transporte/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/maryland-sustentabilidad-movil/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/massachusetts-barco-solar/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/mayor-fabricante-electricos-byd-empleados/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/megaproyecto-millones-tren-mexico-toluca/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/menos-trafico-viajes-rapidos-florida/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/mercado-pago-renueva-alianza-semovi/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/mercado-vehiculos-electricos/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/metro-acuatico-conecta-islas-india-hawai/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/mexico-auto-volador-nasa-mantarraya/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/mexico-autos-electricos-coches-aranceles/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/mexico-buses-electricos-en-leon/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/mexico-crea-primer-coche-hidrogeno/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/mexico-pais-latinoamerica-taxis-voladores/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/mexico-tendra-mas-largo-planeta-cablebus/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/michigan-fabrica-baterias-electricos/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/michigan-vehiculos-electricos-flota/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/mikie-sherrill-anuncia-nj-transit/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/mississippi-obras-acelera-mdot/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/motor-electrico-yasa-acabara-combustion/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/motor-hidrogeno-kgm-phinia-ecologico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/movilidad-electrica-schenectady/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/movilidad-emisiones-arlington/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/mta-transporte-masivo-usuarios/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/mundo-desplegaran-miles-robotaxis-uber/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nj-transit-transporte-publico/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/norma-mejorar-eficiencia-camiones/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nueva-tarjeta-de-movilidad-integrada-cdmx/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nueva-york-alerta-consejos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nueva-york-asistencia-velocidad/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nueva-york-camiones-limpios/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nueva-york-carriles-bicicletas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nueva-york-centro-carga-rapida/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nueva-york-control-flota-vial/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nueva-york-lays-vehiculos-elect/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nueva-york-recarga-de-ve/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nueva-york-summer-streets-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nueva-york-transporte-sostenibl/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nueva-york-vehiculos-2000-ev/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nuevas-estafas-uber-usuarios-mexico/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nuevas-reglas-multas-motos-edomex/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nuevo-informe-de-chargepoint/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nuevos-camiones-electricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nuevos-coches-electricos-en-mexico/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/numero-conectores-estaciones/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nyc-ferry-bajos-ingresos-discapacidad/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nyserda-adopcion-cero-emisiones/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/nyserda-autobuses-electricos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/ohio-movilidad-energia-solar/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/ohio-red-ferroviaria/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/olinia-carga-mexico-5-claves/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/olinia-compita-contra-coches-chinos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/olinia-tendra-un-detalle-nuevo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/pagos-hasta-200000-cdmx-compra-taxi/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecoportal.net/motor/parece-cybertruck-aeroht-automovil-dron/",
+      "motivo": "problema_o_solucion_concreta"
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://mobilidadesampa.com.br/2025/05/santo-andre-transporte-publico-mobilidade/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/05/sao-bernardo-modernizacao-transporte-publico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/05/sao-jose-do-rio-preto-interdicoes-transito-waze/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/05/taubate-assistente-virtual-transporte/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/05/taubate-melhorias-transporte-publico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/05/urb-drive-credenciamento-motoristas-sorocaba/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/05/valinhos-mobilidade-urbana/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/aeroportos-do-sudeste-movimentacao-abril/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/alianca-pela-mobilidade-sustentavel-tres-anos-resultados/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/arrow-mobility-correios-entregas-urbanas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/artesp-amplia-fiscalizacao-modais-transporte/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/bicicletas-compartilhadas-uber-tembici-riviera/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/biocombustiveis-solucao-descarbonizacao-transportes/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/botao-do-panico-aprovacao-motoristas-app/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/byd-auto-carga-servico-carregamento/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/campinas-transporte-publico-operacao-normal/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/carro-eletrico-como-usar-planejamento-autonomia/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/conta-senior-uber-mobilidade-idosos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/estacao-sustentar-impacto-social-linha/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/ilhabela-bilhete-unico-recadastramento/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/indrive-pagamento-pix-integrado/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/jacarei-amplia-frota-microonibus-climatizados/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/linha-67-alteracoes-programacao/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/linhas-273-384-novos-trajetos-campinas/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/linhas-ajustes-horarios-sao-bernardo-do-campo/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/linhas-br7-mobilidade-ajuste-horarios/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/linhas-mudancas-onibus-jundiai/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/linhas-t411-t412-barueri/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/mobilidade-urbana-capacitacoes-cursos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/mobilidade-urbana-futuro-transporte/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/mobilidade-urbana-ntu-transporte/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/moto-eletrica-w160s-desconto-junho/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/mototaxi-regulamentacao-saude-sp/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/next-mobilidade-sustentabilidade/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/o-som-do-metro-paisagem-sonora-que-molda-a-cidade/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/onibus-eletricos-sao-paulo-expansao-2025/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/onibus-movido-a-biometano-piracicaba/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/onibus-urbanos-tecnologias-seguranca/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/parque-de-inovacao-tecnologica-cptm-parceria/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/piracicaba-tarifa-onibus-reajuste/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/praia-grande-novos-onibus-transporte/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/rhino-expansao-frota-bairros-sp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/rodovias-do-futuro-ecorodovias-inovacao/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/santo-andre-renova-onibus-promobi/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/setor-ferroviario-modernizacao-parceria-uniao-europeia/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/sistemas-de-monitoramento-luminator/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/sorocaba-recarga-cartao-descontos-farmacias/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/terminal-btg-pactual-transporte-blindado/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/tevx-higer-onibus-eletrico-serra-do-mar/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/totem-atendimento-transporte-publico-poa/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/transportes-metropolitanos-operacao-corpus-christi/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/travessias-ppp-investimento-transporte/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/urb-drive-prefeitura-sorocaba/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/vans-eletricas-logistica-urbana-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/viacao-gato-preto-onibus-eletrico-byd/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/06/viasat-wi-fi-onibus-digital-bus/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/adulteracao-de-combustiveis-evitar-prejuizos-transporte/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/aplicativos-de-transporte-duvidas-e-desafios-dos-motoristas/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/area-azul-expansao-ribeirao-preto/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/axor-inovacao-robustez-caminhoes/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/busco-operacao-low-cost-transporte-rodoviario-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/busco-revolucao-transporte-rodoviario/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/calcadas-desafios-solucoes-acessibilidade-urbana/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/campos-do-jordao-novos-voos-revo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/caraguatatuba-novos-onibus-mobilidade-urbana/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/carros-eletricos-futuro-silencioso/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/cemobe-primeiro-centro-mobilidade-eletrica-america-latina/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/ciclistas-sustentabilidade-bicicletas/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/city-novos-horarios-transporte/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/combustivel-parceria-linx-99-descontos/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/concessoes-rodoviarias-antt-novo-sistema/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/embarque-remoto-latam-veiculos-eletricos-audi/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/fiscalizacao-vagas-exclusivas-direitos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/hopi-hari-buser-parceria-transporte/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/indrive-modo-empresarial-entregas-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/integracao-ferroviaria-brasil-china/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/jamef-seguranca-eficiencia-frota-inovadora/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/licitacao-do-transporte-coletivo-campinas/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/linha-6-laranja-inovacao-sustentabilidade-transporte/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/linha-6-laranja-primeiro-novo-trem/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/linha-917-novo-itinerario-horto-florestal/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/localiza-fast-retirada-digital/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/mamae-tarifa-zero-impacto-social-aprovacao/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/mobilidade-eletrica-digitalizacao-sustentavel-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/mobilidade-eletrica-missao-paulista-shenzhen-visita/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/mobilidade-premium-nova-holding-luxo/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/motiva-crescimento-mobilidade-urbana-2025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/motoristas-capacitacao-seguranca-transporte-rodoviario/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/motoristas-de-aplicativo-desafios-lucro-reduzido-2025/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/motos-proibicao-transporte-passageiros-sao-paulo/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/mulheres-transporte-aplicativo-inclusao/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/novos-onibus-renovacao-transporte-publico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/onibus-eletricos-byd-entrega-descarbonizacao-sao-paulo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/onibus-eletricos-entrega-biometano-sp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/onibus-eletricos-maior-entrega-marcopolo-sao-paulo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/parques-de-jundiai-transporte-publico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/passe-escolar-facilidade-maua/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/patinetes-eletricos-guaruja-mobilidade-turismo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/planos-de-mobilidade-urbana-desafios-importancia/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/pontos-de-onibus-tecnologia-cittamobi-sao-paulo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/pontos-de-recarga-para-veiculos-eletricos-br-381/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/procon-sp-multa-apps-transporte-mototaxi-irregular/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/recarga-de-veiculos-eletricos-voltta-lanca-franquias/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/revo-transforma-mobilidade-aerea-sao-paulo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/rhino-mobilidade-corporativa-suvs-blindados/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/santo-andre-requalifica-pontos-de-onibus/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/sao-bernardo-do-campo-mobilidade-urbana-novos-onibus/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/sao-jose-dos-campos-renovacao-frota-onibus-novos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/seminario-nacional-ntu-mobilidade-sustentavel/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/transporte-publico-novos-onibus-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/transporte-publico-renovacao-frota-sustentabilidade/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/transporte-rodoviario-seguranca-inovacao/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/trolebus-historico-retorna-a-santos/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/turbi-locacao-carro-mogi-cotia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/uber-por-tempo-black-mobilidade-premium/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/vr-mobilidade-corporativa-solucoes/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/07/zona-azul-mudancas-tecnologia-cotia/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/08/avenida-amador-bueno-da-veiga-obras-mobilidade/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/08/avenida-celso-garcia-falta-energia-trolebus-linha-2290/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/08/avenida-celso-garcia-falta-energia-trolebus/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/08/banco-moneo-celebra-20-anos-financiamento-mobilidade-brasil/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/08/bateria-blade-onibus-eletricos-byd-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/08/bicicletas-compartilhadas-crescimento-impacto-mobilidade-urbana/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/08/byd-150-mil-veiculos-eletricos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://mobilidadesampa.com.br/2025/08/cameras-seguranca-publica-motos-policia-militar-sp/",
+      "motivo": "otro_tema"
+    }
+  ]
+}

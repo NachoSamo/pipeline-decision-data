@@ -1,0 +1,392 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.visionsustentable.com/2022/06/14/recuperar-espacios-publicos-como-lugares-de-juegos/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2022/07/13/300-chicos-reciben-clases-de-programacion-en-escuelas-publicas-de-tigre/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2022/09/26/2o-edicion-de-movilidad-latam-2030-el-evento-mas-importante-sobre-movilidad-sostenible/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2022/10/08/movilidad-latam-2030-17-frases-de-especialistas-para-entender-el-futuro-de-las-ciudades/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2022/10/13/instalan-biodigestor-para-la-comunidad-de-los-pinos/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2022/10/13/seguros-sustentables-para-estimular-el-uso-de-energias-renovables-y-autos-hibridos/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2022/10/17/fundacion-grupo-volkswagen-avanza-con-la-creacion-del-bosque-volkswagen/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2022/12/13/instalan-cargadores-para-autos-en-los-principales-shoppings/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2023/03/10/llega-a-argentina-el-primer-camion-100-electrico-de-foton/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2023/04/17/la-red-michelin-inaugura-el-primer-punto-de-venta-sustentable/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2023/05/29/bridgestone-revoluciona-la-industria-con-neumaticos-compuestos-en-un-75-por-materiales-reciclados-y-renovables/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2023/06/15/syngenta-lanza-envase-reutilizable-que-reduce-hasta-un-95-el-uso-de-plastico/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2023/06/16/asociacion-civil-monte-adentro-de-chaco-es-la-ganadora-del-premio-renault-mujeres-emprendedoras/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2023/06/26/el-estacionamiento-de-la-rural-ya-tiene-cargadores-para-autos-enchufables/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2023/07/06/atomic-lab-y-ford-estan-recorriendo-argentina-en-el-manoton-2023/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2023/08/30/la-integracion-del-biodiesel-en-la-logistica-argentina/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2023/09/21/el-cambio-climatico-no-puede-detenerse-sin-descarbonizar-el-transporte-urbano/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2023/11/21/ledesma-lanza-vajilla-descartable-a-partir-de-la-cana-de-azucar/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2023/11/27/toyota-proyecto-sostenible-a-traves-del-retrofit-de-vehiculos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2023/12/29/renault-argentina-avanza-hacia-la-movilidad-electrica-y-la-economia-circular/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/02/14/asfaltos-tibios-tecnologia-sustentable-en-el-aeropuerto-de-puerto-madryn/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/02/29/andreani-reduce-sus-emisiones-netas-en-un-7-y-avanza-en-inclusion-de-mujeres-en-el-transporte/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/03/04/bitali-operara-con-100-de-energia-renovable-de-ypf-luz/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/03/25/galicia-abrio-sucursal-sustentable-en-ciudad-universitaria/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/04/10/transporte-seguro-en-epoca-de-cosecha/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/05/14/la-union-europea-endurece-las-normas-de-reduccion-de-co2-para-camiones-y-autobuses/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/05/20/tgn-destaca-logros-y-desafios-en-su-reporte-de-sustentabilidad/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/06/01/primer-parque-hibrido-del-pais-un-paso-adelante-en-la-transicion-energetica/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/06/03/gm-un-compromiso-hacia-la-neutralidad-de-carbono/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/06/05/la-libertad-de-volar-de-manera-inclusiva/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/07/11/ghosting-seguro-movistar-promueve-la-desconexion-digital-cuando-manejas/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/08/07/emova-avances-en-la-reduccion-de-energia-y-apoyo-comunitario/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/08/07/flybondi-mejora-accesibilidad-con-nueva-seccion-en-su-web/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/08/07/renault-acelera-hacia-la-electromovilidad-y-la-reduccion-de-su-huella/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/08/19/honda-lanza-programa-de-manejo-seguro-para-concesionarios/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/09/05/nuevo-camion-escuela-para-llevar-la-capacitacion-al-siguiente-nivel/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/09/05/toyota-y-bmw-promueven-el-desarrollo-de-infraestructura-de-hidrogeno-para-vehiculos-de-pasajeros/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/09/10/andreani-lanza-plataforma-de-logistica-social-para-impulsar-proyectos-sociales-y-ambientales/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/09/12/galicia-amplia-su-red-16-sucursales-ahora-100-con-energia-renovable/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/09/18/movilidad-sustentable-toyota-supero-los-30-000-hibridos-vendidos-en-argentina/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/09/18/muestra-de-movilidad-sustentable-con-escuelas-en-el-subte/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/10/29/volkswagen-impulsa-la-movilidad-electrica-con-historica-compra-de-energia-verde/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/11/11/pwc-el-20-del-transporte-de-carga-global-sera-electrico-para-2030/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/11/12/dow-celsur-y-delterra-transforman-la-logistica-en-un-motor-de-circularidad/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/12/10/viajar-por-la-quebrada-sin-dejar-huella/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/12/12/la-movilidad-enfrenta-el-desafio-urgente-de-reducir-emisiones/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2024/12/30/ledesma-impacto-y-reduccion-de-emisiones/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/01/09/toyota-premio-a-sus-concesionarios-mas-sostenibles-los-ganadores-del-esg-awards-2024/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/02/10/honda-continua-educando-sobre-seguridad-vial/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/02/21/cosquin-rock-un-festival-que-transforma-el-escenario-en-un-modelo-de-sustentabilidad/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/03/18/el-camion-del-futuro-esta-en-argentina-mas-carga-menos-emisiones-y-mayor-seguridad/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/03/27/la-foodtech-que-convierte-excedentes-en-oportunidades/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/04/10/honda-argentina-capacita-a-mujeres-en-conduccion-segura-de-motos/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/04/14/curso-de-conduccion-profesional-nueva-modalidad-flexible-para-empezar-tu-carrera-en-el-transporte/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/04/16/una-app-que-rompe-barreras-al-momento-de-volar/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/05/06/llego-el-primer-envio-de-buses-electricos-para-el-gobierno-de-la-ciudad-autonoma-de-buenos-aires/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/05/21/el-aeropuerto-de-ezeiza-suma-el-primer-espacio-sensorial-del-pais-para-personas-con-autismo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/05/27/soluciones-innovadoras-para-mejorar-la-seguridad-vial/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/06/04/queremos-impactar-con-escala/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/07/16/rutambiental-articulacion-publico-privada-para-reciclar-mejor/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/08/05/cruz-del-sur-innovacion-tecnologica-en-gestion-del-transporte/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/08/07/renault-argentina-marca-el-rumbo-de-la-transicion-energetica/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/08/20/bmw-group-argentina-instala-cargadores-para-impulsar-la-electromovilidad/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/08/29/mas-de-700-alumnos-de-zarate-participaron-de-una-jornada-sobre-energias-renovables-electromovilidad-y-economia-circular/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/09/17/emova-redujo-residuos-y-aumento-la-eficiencia-en-el-subte/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/09/24/geely-desembarca-en-argentina-y-apuesta-a-la-movilidad-sustentable/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/10/18/geely-apuesta-por-la-movilidad-electrica-con-nuevo-modelo-en-argentina/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/10/31/electromovilidad-y-creatividad-la-alianza-entre-audi-y-la-universidad-austral/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/11/07/f1-2026-el-ano-en-que-la-velocidad-se-vuelve-100-sostenible/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2025/12/01/aeropuertos-argentina-suma-nuevas-certificaciones-de-accesibilidad/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/01/09/life-seguros-bienestar-y-conciencia-ambiental-en-la-costa/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/01/16/mercedes-benz-presenta-tomorrow-xx-el-programa-que-redefine-el-ciclo-de-vida-automotriz/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/01/29/metrogas-y-el-ministerio-de-capital-humano-impulsan-la-formacion-de-nuevos-gasistas-matriculados/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/02/07/toyota-cesvi-economia-circular-argentina/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/02/27/engwe-argentina-movilidad-sustentable-bicicletas-electricas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/03/03/sala-sensorial-aeropuerto-trelew-inclusion-argentina/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/03/11/ausol-sostenibilidad-infraestructura-vial-acceso-norte/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/03/30/la-rural-huella-de-carbono-2025/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/05/07/colaboradores-de-camuzzi-impulsan-proyectos-de-inclusion/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/05/12/tgn-transformacion-energetica-reduccion-emisiones-vaca-muerta/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/06/02/ia-y-sustentabilidad-problema-energetico/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/06/17/impulsan-eco-bicicleteros-realizados-a-partir-de-materiales-reutilizados/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/06/23/vision-sustentable-com-logistica-sustentable-argentina-andreani-plataforma-social/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/07/13/la-rural-primera-medicion-huella-carbono/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/07/27/becas-leonardo-argentina-bbva-innovacion/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/08/24/emova-sustentabilidad-subte-buenos-aires-2025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/09/16/movilidad-sustentable-mas-de-600-alumnos-ya-participaron-del-programa-educativo-del-subte/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/09/29/toyota-argentina-premio-nacional-economia-circular-2026/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/09/30/sancor-seguros-dia-de-la-conciencia-ambiental/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/10/07/sustentabilidad-transporte-cargas-2026-viajes-vacios/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/10/14/aeroparque-inaugura-un-espacio-de-accesibilidad-e-inclusion-con-una-inversion-de-318-millones/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/10/15/envases-fitosanitarios-una-reduccion-del-30-en-el-uso-de-plastico/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/10/19/electrificacion-el-debate-entre-acelerar-y-adaptar-la-transicion/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/10/27/aeropuertos-argentina-programa-sunflower-accesibilidad/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/11/03/ocasa-redujo-emisiones-directas-2025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/11/05/ecoservice-electrifica-operacion-finanzas-sostenibles/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.visionsustentable.com/2026/11/05/voluntariado-corporativo-naturgy-salta-harina-algarrobo/",
+      "motivo": "otro_tema"
+    }
+  ]
+}

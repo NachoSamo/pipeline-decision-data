@@ -1,0 +1,504 @@
+{
+ "etiquetas": [
+  {
+   "id": "https://www.ecoticias.com/co2/el-amb-aprueba-el-programa-metropolitano-de-calidad-del-aire-2030",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/espana-clean-cities-aire",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/fracaso-del-plan-de-calidad-del-aire-por-ozono-de-castilla-y-leon",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/frenos-neumaticos-desgaste-carreteras-emisiones",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/granada-mide-mal-la-calidad-del-aire-estamos-respirando-bastante-mas-contaminacion-que-la-que-dicen-los-datos-oficiales",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/granada-suspende-en-calidad-del-aire",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/ica-app-tiempo-real-calidad-aire",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/la-movilidad-sostenible-exige-acelerar-la-descarbonizacion-del-transporte",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/la-ue-aprueba-medir-emisiones-del-transporte-con-una-metodologia-unica",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/las-emisiones-de-co2-del-transporte-se-disparan-mientras-baja-la-electricidad-en-espana",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/ley-de-movilidad-sostenible-falta-de-objetivos-de-descarbonizacion",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/mala-calidad-del-aire-en-colegios-de-murcia-por-contaminacion-del-trafico",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/movilidad-intermodal-el-futuro-de-conectar-vuelos-intercontinentales-con-trenes-de-alta-velocidad",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/octubre-calidad-del-aire-dioxido-nitrogeno-madrid",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/oscar-puente-emisiones-en-el-transporte",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/pais-vasco-buen-camino-reduccion-emisiones-pero-sector-transporte-se-va-manos",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/por-que-granada-es-una-de-las-ciudades-con-peor-calidad-del-aire-de-espana",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/que-pasa-con-la-inaccion-sobre-la-calidad-del-aire-en-euskadi",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/red-control-calidad-aire-region-murcia-jumilla",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://www.ecoticias.com/co2/ue-no-mas-emisiones-contaminantes-del-transporte",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/eco-america/bureo-redes-pesca-recicladas-netplus",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://www.ecoticias.com/eco-america/condado-de-miami-dade-eeuu-sistema-transito-rapido-60-autobuses-electricos",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/eco-america/los-vehiculos-electricos-crecen-en-america-latina",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/eco-america/mexico-fabricara-minivehiculos-electricos-olinia",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/eco-america/nuevos-empleos-generaran-brasil-hasta-2050-relacionados-produccion-nacional-vehiculos-electricos",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/eco-america/ralentizacion-demanda-obliga-honda-retrasar-produccion-vehiculos-electricos-canada",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/eco-america/sin-cables-ni-enchufes-florida-inicia-la-construccion-de-una-autopista-que-cargara-autos-electricos-en-movimiento-con-hasta-200-kw-de-potencia",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/ecoturismo/portabicicletas",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/energias-renovables/210589_ministerio-movilidad-urbana-mitma-paneles-solares-central-electrolinera",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/energias-renovables/211262_barcelona-recibe-expedicion-bicicletas-solares-the-sun-trip",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.ecoticias.com/energias-renovables/211432_trenes-verdes",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/energias-renovables/diversos-colectivos-canarias-despliegue-energias-renovables-archipielago-caotico",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.ecoticias.com/energias-renovables/plan-energetico-en-baleares-impulsa-autoconsumo-y-movilidad-sostenible-en-2026",
+   "motivo": "movilidad_de_pasada"
+  },
+  {
+   "id": "https://www.ecoticias.com/energias-renovables/segunda-vida-para-las-baterias-de-vehiculos-electricos",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.ecoticias.com/medio-ambiente/210411_trabajos-cartograficos-mejorar-sedimentario-delta-ebro",
+   "motivo": "otro_track_ambiental"
+  },
+  {
+   "id": "https://www.ecoticias.com/medio-ambiente/el-calor-extremo-paraliza-los-trenes-en-reino-unido",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/207184_andalucia-aprueba-redaccion-estrategia-movilidad-transporte-sostenibles",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/207506_inaugurada-primera-estacion-repostaje-hidrogeno-espana-vehiculos-electricos",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/207635_movilidad-electrica-grandes-soluciones-para-grandes-problemas",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/207966_eidf-solar-cable-energia-alianza-estrategica-instalacion-cargadores-vehiculos-electricos",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/208249_espana-aspira-liderar-produccion-vehiculos-electricos",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/208568_distintos-agentes-economicos-muestran-aragon-esta-preparada-liderar-electromovilidad-espana",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/208742_ford-invertira-mas-850-millones-produccion-vehiculos-electricos-europa",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/208764_aedive-ganvam-piden-cambio-fiscalidad-reduzca-precio-vehiculos-electricos",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/208896_ocu-lamenta-nuevo-moves-excluya-ayudas-vehiculos-electricos-segunda-mano",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/208977_movilidad-electrica-bicicletas-electricas-adultos-mayores",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/209005_volvo-trucks-apuesta-electromovilidad",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/209041_vehiculos-electricos-representaran-50-mercado-antes-2030",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/209067_moves-iii-ayudas-para-movilidad-sostenible",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/209091_puerto-almeria-implementa-varios-puntos-recarga-vehiculos-electricos",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/209197_arrancan-plan-facilitar-compra-vehiculos-electricos-hibridos",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/209343_bilbao-ayudara-euros-adquisicion-bicicletas-electricas",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/209352_vehiculos-electricos-peatones-movilidad",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/209484_venta-vehiculos-electricos-duplica-abril-respecto-ano-pasado",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/209611_vehiculos-electricos-carrera-conseguir-asequibles",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/209872_navarra-clave-desarrollo-movilidad-sostenible",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/210195_iberdrola-puntos-carga-vehiculos-electricos-restaurantes-iberia",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/210561_preguntas-frecuentes-sobre-bicicletas-electricas",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/210717_canarias-educacion-ambiental-movilidad-sostenible",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/211240_ventas-vehiculos-electricos-ocasion-segundo-trimestre",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/211244_movilidad-electrica-glp-soluciona-nada",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/211627_movilidad-sostenible-10-soluciones-greenpeace",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/211923_e-mobility-pilot-vehiculos-electricos",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/212027_vehiculos-electricos-vw-duplican-ventas",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/347089movilidad-electrica-sostenible-un-objetivo-para-la-rioja",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/africa-impulsara-la-movilidad-sostenible-con-un-plan-historico-continental",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/apostando-por-la-movilidad-sostenible",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/autobus-electrico-en-asturias",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/autobuses-electricos-en-palma",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/ave-espana-decide-acabar",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/ayudas-a-vehiculos-electricos-en-euskadi-moves-iii-2025",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/ayudas-cambia-360-madrid",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/ayudas-para-la-compra-de-bicicletas-electricas-en-espana-consulta-publica",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/ayudas-para-vehiculos-electricos-en-canarias",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/ayudas-para-vehiculos-electricos-ivace-valencia",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/barcelona-electric-marine-show-impulsa-la-nautica-sostenible",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/base-de-datos-de-ayudas-del-plan-de-recuperacion-incluye-subvenciones-para-vehiculos-electricos-y-taxis-en-canarias",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/baterias-movilidad-electrica-recarga-15-minutos",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/benito-villanueva-de-la-serena-descarbonizar-el-transporte-publico",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/bicicletas-electricas-en-pamplona",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/bicicletas-electricas-espana",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/bicicletas-electricas-gratis-en-madrid",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/bicicletas-electricas-orbea-optima-alerta-defecto-cuadro-caidas",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/bicicletas-electricas-parte-de-la-solucion-para-un-futuro-sostenible",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/bicicletas-electricas-plegables-ventajas-inconvenientes",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/bicinrivas-incorpora-439-bicicletas-electricas",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/bicipalma-amplia-su-red-con-16-nuevas-estaciones-y-150-bicicletas-electricas",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/bolsa-patinetes-electricos",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/campana-de-fomento-al-transporte-publico-y-sostenible-en-la-rioja",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/canarias-reclama-nuevas-ayudas-al-vehiculo-electrico",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/castellon-ivacei-destina-77-millones-ayudas-2-000-vehiculos-electricos-puntos-recarga",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/castilla-la-mancha-vehiculos-electricos",
+   "motivo": "seguridad_vial"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/castilla-leon-carga-ultrarrapida-vehiculos-electricos-villalpando",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/chargeguru-recarga-vehiculos-electricos-edificios-oficinas",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/chery-vehiculos-electricos-perte-vec-iii",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/china-pone-fecha-al-gran-cambio-de-sus-carreteras-tres-de-cada-diez-vehiculos-deberan-ser-electricos-o-hibridos-en-2030",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/ciudades-verdes-con-movilidad-sostenible-y-electrica",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/crecer-comercio-online-vehiculos-electricos-entrega-convierten-vitales",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/demanda-de-vehiculos-electricos-en-europa-alerta-stellantis",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/dhl-supply-chain-fortum-battery-recycling-alianza-reciclaje-baterias-vehiculos-electricos",
+   "motivo": "otro_tema"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/echarger-energia-solar-vehiculos-electricos",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/el-centro-de-vehiculos-electricos-ford-ya-es-una-realidad",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/el-configurador-online-del-silence-s04-revoluciona-la-movilidad-electrica-urbana",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/electrificacion-del-taxi",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/elli-de-cupra-lider-europeo-en-recarga-de-vehiculos-electricos",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/elon-musk-electricos-apuesta",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/en-electromovilidad-espana-esta-a-la-cola-de-europa",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/enerxetika-2024-vehiculos-electricos",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/entrega-ultimo-kilometro-bicicletas-furgonetas-electricas",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/espana-ave-combustible",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/espana-matriculaciones-vehiculos-electricoslidero-hasta-agosto-mercado-europa",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/espana-supera-los-54-000-puntos-publicos-de-recarga-para-coches-electricos",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/espana-supera-los-56-600-puntos-de-recarga-para-vehiculos-electricos-en-2026",
+   "motivo": "gestion_sin_problema_ni_solucion"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/espana-taxis-voladores",
+   "motivo": "politica_o_economia_sin_medida"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/estaciones-de-carga-de-vehiculos-electricos",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/euskadi-impulsa-barcos-electricos-solares",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/feria-de-vehiculos-electricos-ve-sidney-busca-ampliar-movilidad-electrica-australia",
+   "motivo": "nota_de_color"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/fomento-a-la-movilidad-sostenible-en-madrid",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/ford-almussafes-impulsara-el-coche-electrico-en-espana",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/fuenlabrada-apuesta-vehiculos-electricos",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/galicia-ofrece-ayudas-para-movilidad-electrica-urbana",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/galicia-plan-renova-vehiculos-electricos-hibridos",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/galicia-red-puntos-recarga-vehiculos-electricos",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/gestion-residuos-tazacorte-vehiculos-electricos",
+   "motivo": "problema_o_solucion_concreta"
+  },
+  {
+   "id": "https://www.ecoticias.com/movilidad-electrica/global-mobility-call-2023-apuesta-por-la-movilidad-sostenible",
+   "motivo": "nota_de_color"
+  }
+ ]
+}

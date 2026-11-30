@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/caoa-chery-pode-lancar-o-carro-eletrico-mais-barato-do-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/capa-de-chuva-refletiva-garante-pedaladas-seguras/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/capixaba-quer-criar-1a-montadora-de-carros-eletricos-do-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/capsula-ny-abriga-bicicletas-vaga-de-carro/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/carro-conceito-eletrico-quer-unir-simplicidade-e-sustentabilidade/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/carro-eletrico-solar-e-capaz-de-rodar-por-meses-sem-recarga/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/carro-movido-hidrogenio-563-km-h/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/carro-solar-percorre-1-000-km-com-uma-unica-carga/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/carros-eletricos-e-hibridos-ganham-isencao-de-ipva-no-df/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/carros-eletricos-terao-novas-redes-de-abastecimento-no-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/carros-perdem-espaco-para-bikes-nas-pontes-de-nova-iorque/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/ciclopassarela-cria-conexao-entre-pinheiros-e-butanta-sp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/ciclovia-de-plastico-reciclado-mexico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/ciclovia-do-rio-pinheiros-meia-noite/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/ciclovia-oferece-passeio-entre-copas-de-arvores/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/ciclovia-vai-ligar-estados-unidos-de-costa-a-costa/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/ciclovias-protegidas-dobram-numero-de-ciclistas-mostra-estudo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/cidade-espanhola-e-premiada-por-acessibilidade/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/cidade-jardim-vira-segunda-estacao-de-trem-sustentavel-de-sp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/cidade-na-alemanha-ganha-ciclovia-coberta-por-paineis-solares/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/cidade-na-romenia-troca-lixo-reciclavel-por-bilhete-de-onibus/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/cidade-no-canada-limita-velocidade-a-40-km-h-e-mortes-caem-pela-metade/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/cidade-sp-zera-tarifa-transporte-publico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/cidades-brasileiras-aderem-ao-transporte-publico-gratuito/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/citroen-carro-eletrico-dormitorio/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/com-frotas-a-biometano-natura-quer-reduzir-82-das-emissoes-de-co2/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/como-e-caminhar-nas-periferias-organizacao-lanca-desafio-perifaape/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/como-e-quanto-custa-chegar-ao-the-town-sem-carro/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/como-se-locomover-pela-cidade-sem-aglomeracoes/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/correios-iniciam-testes-com-veiculo-eletrico-para-entregas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/cresce-em-41-novos-usuarios-de-bikes-compartilhadas-em-sp/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/criancas-tem-direito-a-transporte-publico-gratuito-em-roterda/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/desafio-bike-eletrica-vs-carro-qual-veiculo-te-leva-mais-rapido/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/desafio-converte-quilometros-pedalados-em-plantio-de-arvores/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/dia-do-ciclista-7-rotas-para-pedalar-em-sao-paulo/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/dicas-de-seguranca-para-motociclistas-iniciantes-e-experientes/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/dirigindo-um-carro-eletrico-e-pensando-em-uma-cidade-melhor/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/dispositivo-converte-bicicleta-bike-eletrica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/dispositivo-eletrifica-qualquer-bike-em-menos-de-30-segundos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/doacao-de-bicicletas-se-transforma-em-mobilidade-e-inclusao-social/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/doc-sobre-tarifa-zero-ganha-premio-internacional/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/dubai-pode-ganhar-ciclovia-climatizada-de-93-quilometros/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/duracell-anuncia-estacao-de-recarga-ultrarrapida/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/e-bikes-reduzir-527-kg-pessoa-ano/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/e-bikes-vao-substituir-vans-nas-entregas-da-amazon-em-londres/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/eixo-cicloviario-poderia-conectar-as-4-zonas-de-sao-paulo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/eleitores-de-sp-terao-transporte-metropolitano-gratuito-no-2o-turno/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/eletrificados-ja-sao-16-de-do-mercado-de-carros-no-brasil/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/elevador-ajuda-ciclistas-a-subir-ladeira/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/em-1-ano-paris-dobrou-o-numero-de-ciclistas-na-cidade/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/empresa-fara-entregas-com-avioes-de-carga-eletricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/enel-x-abre-hub-de-recarga-para-carros-eletricos-no-sp-market/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/engenheiro-cria-carro-solar-reaproveitando-equipamentos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/este-carro-eletrico-custa-menos-de-r40-mil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/estudante-cria-kit-para-converter-carros-a-combustao-em-hibridos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/estudo-mapeia-a-situacao-das-calcadas-da-cidade-de-sao-paulo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/expansao-ciclovias-parques-paulistano-pedalar/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/expansao-de-ciclovias-nao-aumenta-numero-de-ciclistas-em-sp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/fernando-de-noronha-lanca-projeto-de-mobilidade-eletrica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/ferry-eletrico-voador-corta-94-das-emissoes-em-estocolmo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/florenca-paga-para-moradores-trocarem-carro-por-bicicleta/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/florianopolis-reduz-valor-da-passagem-de-onibus/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/fortaleza-testa-faixa-que-ilumina-pedestre-em-travessia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/franca-pode-ser-primeiro-pais-da-ue-a-banir-voos-domesticos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/franceses-recebem-dinheiro-para-trocar-carros-por-bikes-eletricas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/frota-da-99-ultrapassa-66-mil-veiculos-eletrificados-no-brasil/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/genova-na-italia-libera-metro-gratis-a-populacao/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/gm-anuncia-serie-de-carros-eletricos-para-a-america-do-sul/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/google-maps-vai-indicar-rotas-com-menor-emissao-de-carbono/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/guia-mobilidade-belem-locomover-cop30/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/gympass-se-une-a-tembici-e-inclui-acesso-a-bikes-compartilhadas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/hertz-incorpora-100-mil-carros-eletricos-a-sua-frota/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/hibridos-plug-in-lideram-vendas-de-eletrificados-leves-em-2025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/holanda-ganha-mais-duas-ciclovias-solares/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/holandeses-criam-suv-solar-4x4-com-quase-1000-km-de-autonomia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/honda-e-gm-anunciam-parceria-por-carros-eletricos-mais-acessiveis/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/honda-lanca-scooter-eletrica-pelo-preco-de-um-smartphone/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/hungria-lanca-bilhete-mensal-de-25-euros/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/hyundai-casa-sobre-rodas-eletrica-expansivel/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/india-expande-frota-de-veiculos-eletricos-com-ciclomotores-e-triciclos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/iniciativa-reune-grupos-de-criancas-para-irem-de-bicicleta-escola/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/iniciativa-transforma-mobilidade-na-capital-das-filipinas/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/jaguar-vai-fabricar-apenas-carros-eletricos-a-partir-de-2025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/lisboa-aprova-transporte-publico-gratuito-a-jovens-e-idosos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/locacao-de-bicicleta-eletrica-tem-opcao-customizada/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/locacao-de-veiculo-hibrido-pode-substituir-a-compra-do-carro/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/macae-aprova-transporte-gratuito-para-pessoas-em-situacao-de-rua/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/madri-lanca-servico-publico-e-gratuito-de-bicicletas-eletricas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/maior-ponte-para-ciclistas-e-pedestres-sera-erguida-na-belgica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/mais-de-170-cidades-do-brasil-garantem-transporte-gratuito-no-2o-turno/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/marca-lanca-bikes-eletricas-dobraveis-e-leves/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/marcas-tuk-tuks-eletricos-entregas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/maringa-reduz-valor-da-tarifa-de-onibus/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/mercado-brasileiro-tem-primeiro-carro-hibrido-plug-in-flex/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/mercado-de-veiculos-eletricos-e-plug-in-cresce-200-em-12-meses/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/metrorio-distribui-2-mil-passagens-gratuitas-no-dia-mundial-sem-carro/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/mini-carro-solar-urbano-chega-aos-eua-e-europa-por-e-6-250/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/mobilete-eletrica-vai-ajudar-a-combater-a-caca-ilegal/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/mobilidade-sustentavel-conheca-a-moto-eletrica-da-watts/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/modais-sustentaveis-sao-opcoes-eficientes-de-locomocao/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/montadora-anuncia-100-pontos-de-recarga-para-eletricos-em-sp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/moto-eletrica-e-desenvolvida-para-entregadores-do-ifood/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/motoca-para-adultos-conheca-o-novo-triciclo-eletrico/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/motor-movido-a-hidrogenio-e-desenvolvido-pela-airbus/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/motoristas-da-99-tem-condicoes-especiais-na-compra-de-eletricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/mulheres-das-periferias-transformam-mobilidade-em-oportunidade/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/munique-testa-riquixas-e-micro-onibus-eletricos-gratuitamente/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/navios-neutros-em-carbono-comecam-a-operar-em-2024/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/nova-delhi-paga-trocar-carros-antigos-eletricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/nova-engrenagem-de-bicicleta-eletrica-dispensa-correntes/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/nova-geracao-de-baterias-carrega-carros-eletricos-em-5-minutos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/novas-baterias-de-carros-eletricos-carregam-em-5-minutos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/novas-baterias-de-carros-eletricos-podem-ter-mil-km-de-autonomia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/novo-carro-eletrico-da-byd-chega-ao-brasil-por-r-1498-mil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/novo-mini-100-eletrico-chega-ao-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/novo-sistema-da-byd-carrega-eletricos-em-apenas-5-minutos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/novo-trem-ligara-campinas-e-sao-paulo-em-1-hora/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/novo-veiculo-eletrico-tera-painel-solar-como-opcional/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/novos-onibus-eletricos-comecam-a-ser-testados-em-curitiba/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/o-dia-em-que-a-comunidade-pedala-junto-para-a-escola/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/onibus-eletrico-leva-estudantes-a-exposicoes-de-arte-em-sao-paulo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/onibus-em-sao-paulo-50-menos-poluentes-2021/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/onibus-movido-100-a-biometano-e-testado-em-londrina/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/oslo-anuncia-acordo-para-transporte-publico-100-eletrico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/mobilidade/pacaembu-sedia-maior-evento-de-mobilidade-da-america-latina/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    }
+  ]
+}

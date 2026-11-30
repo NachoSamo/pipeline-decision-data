@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://ciclovivo.com.br/vida-sustentavel/bem-estar/strava-lanca-o-desafio-volta-ao-mundo-em-30-dias/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/vida-sustentavel/equilibrio/casa-verde-sp-ganha-parque-com-700-mil-m%c2%b2-de-area-verde/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/vida-sustentavel/equilibrio/hora-de-treino-compensa-sentado/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/vida-sustentavel/equilibrio/pedalar-andar-de-bike-cidades/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/vida-sustentavel/equilibrio/tirolesa-em-sp-proporciona-vista-privilegiada-para-a-serra-do-mar/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/vida-sustentavel/minimalismo/carpinteiro-transforma-ambulancia-em-casa-sobre-rodas/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://climatetrackerlatam.org/historias/cop30-costa-rica-presenta-sus-metas-para-bajar-las-emisiones-del-sector-transportes-su-sector-mas-contaminante/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://climatetrackerlatam.org/historias/de-gasolina-a-electricidad-asi-funciona-el-primer-piloto-de-motos-electricas-en-la-guajira/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://climatetrackerlatam.org/historias/el-mapa-del-cobre-asi-se-ve-la-demanda-de-este-mineral-para-la-transicion-energetica-en-colombia-y-argentina/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://climatetrackerlatam.org/historias/logistica-o-gargalo-fossil-brasileiro/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://dialogue.earth/en/business/chinas-ev-weight-problem/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://dialogue.earth/en/business/is-byds-acceleration-a-win-for-latin-america/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://dialogue.earth/en/business/two-sessions-evs-dominate-chinese-provincial-plans/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://dialogue.earth/en/energy/could-electric-vehicles-feed-chinas-grid/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://dialogue.earth/en/energy/indonesias-ev-ambitions-highlight-urgent-battery-recycling-challenges/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://dialogue.earth/en/energy/small-inventors-lead-the-charge-on-evs-in-argentina/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://dialogue.earth/en/justice/in-northern-nigeria-floods-hit-disabled-people-hardest/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ecobiz.com.ar/nota/898-Tiburones-en-el-aire-el-revestimiento-que-ayuda-a-los-aviones-a-reducir-emisiones",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://envirotecmagazine.com/2024/01/06/off-grid-trail-blazer/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://envirotecmagazine.com/2024/02/12/nhs-scotland-welcomes-its-first-pop-up-solar-car-park-and-electric-vehicle-charging-hub/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://envirotecmagazine.com/2024/03/07/electric-plane-charging-deal-will-let-pilots-tap-n-take-off/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://envirotecmagazine.com/2024/04/05/ev-charging-beyond-the-grid-forecasts-from-a-new-report/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://envirotecmagazine.com/2024/10/08/modular-generator-system-founders-say-will-transform-offshore-renewables/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://envirotecmagazine.com/2024/12/18/hydrogen-trains-begin-service-in-germany/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://envirotecmagazine.com/2025/02/19/hydrogen-adoption-in-european-public-transport-faces-grid-and-storage-challenges/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://envirotecmagazine.com/2025/06/20/liquid-hydrogen-fuelled-concept-car-unveiled-at-le-mans/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://envirotecmagazine.com/2025/12/16/new-report-sizes-up-ev-brake-and-tyre-emissions/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://envirotecmagazine.com/2026/01/20/pm2-5-from-tyre-and-brake-wear-can-be-remedied-by-a-simple-switch-to-new-brake-pads/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://envirotecmagazine.com/2026/01/26/uk-dno-deploys-pole-mounted-technology-to-help-balance-the-network/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://envirotecmagazine.com/2026/07/28/massachusetts-utilities-test-residential-evs-as-grid-resource-in-vehicle-to-grid-pilot/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://envirotecmagazine.com/2026/09/24/project-explores-virtual-power-plant-approach-for-antigua-and-barbuda/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://envirotecmagazine.com/2026/10/27/second-life-batteries-power-rapid-ev-charging/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://es.mongabay.com/2025/10/kara-solar-proyecto-transicion-energetica-amazonia-ecuatoriana/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/93-dos-portugueses-sentem-que-a-mobilidade-esta-mais-cara-e-77-ja-mudou-os-seus-habitos-de-deslocacao/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/afrosmartspot-o-projeto-que-quer-por-sao-tome-e-principe-a-pedalar-pelas-pessoas-e-pelo-planeta/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/agencia-para-o-clima-financia-sustentabilidade-mobilidade-e-transicao-com-48-milhoes-de-euros/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/alstom-desenvolve-linha-de-metro-sem-condutor-em-madrid/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/apve-celebra-25-anos-de-compromisso-com-a-mobilidade-eletrica-e-sustentavel-em-portugal/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/associacao-salvador-pede-fiscalizacao-a-acessibilidade-dos-transportes/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/audi-a6-e-tron-eleito-acp-eletrico-do-ano-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/baterias-produzidas-na-eu-podem-abastecer-25-milhoes-de-veiculos-eletricos-ligeiros/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/bei-financia-projetos-de-biocombustiveis-e-hidrogenio-renovavel-da-galp-em-sines-com-e430-milhoes/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/ben-builders-convida-novas-geracoes-a-repensar-a-mobilidade-urbana-sustentavel/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/broliveira-alcanca-3-a-estrela-lean-green/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/capgemini-e-ascendance-reforcam-parceria-estrategica-para-acelerar-descarbonizacao-dos-transportes-aereos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/carmine-lanca-iniciativa-europeia-para-recuperar-materiais-essenciais-de-veiculos-eletricos-em-fim-de-vida/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/carregamento-inteligente-de-veiculos-eletricos-pode-poupar-106-mil-milhoes-de-euros-a-europa/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/carros-eletricos-um-acelerador-a-favor-da-seguranca-rodoviaria/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/carros-hibridos-plug-in-sao-mais-poluentes-do-que-o-esperado-segundo-estudo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/colombo-passa-a-disponibilizar-reserva-gratuita-de-estacionamento-para-bicicletas-e-trotinetes/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/como-a-inovacao-esta-a-reduzir-o-impacto-ambiental-do-setor-logistico/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/continental-apoia-a-mobilidade-sustentavel-no-tour-de-france-2025/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/cooperative-streets-o-projeto-financiado-pela-uniao-europeia-que-foi-implementado-em-territorio-nacional-com-o-objetivo-de-promover-ruas-mais-seguras-inclusivas-e-sustentaveis/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/emissoes-das-baterias-podem-ser-reduzidas-para-metade-com-baterias-mais-pequenas-e-maior-durabilidade/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/espaco-guimaraes-lanca-mobility-hub-para-promover-mobilidade-sustentavel/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/eve-air-mobility-seleciona-a-i-charging-como-fornecedora-de-carregadores-para-o-seu-evtol/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/evio-capta-25-milhoes-de-euros-de-investimento-para-acelerar-expansao-na-mobilidade-eletrica/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/financiamento-para-a-mobilidade-sustentavel-cresce-42-impulsionado-pelas-solucoes-de-baterias-e-carregamento/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/fundacao-meo-reforca-aposta-na-inclusao-com-lancamento-de-lojas-com-sentido/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/galp-e-tja-instalam-primeiro-carregador-eletrico-de-pesados-no-pais/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/galp-promove-sustentabilidade-do-novo-campus-do-novobanco-com-solar-e-mobilidade-eletrica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/galp-transforma-postes-de-iluminacao-publica-em-carregadores-de-veiculos-eletricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/grupo-bimbo-portugal-e-locarent-unem-se-na-promocao-da-mobilidade-sustentavel-com-frota-eletrica/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/grupo-casais-e-ceiia-reforcam-compromisso-com-a-mobilidade-sustentavel-atraves-de-projeto-inovador/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/grupo-petrotec-e-grupo-salvador-caetano-inauguram-a-mais-avancada-estacao-de-hidrogenio-em-portugal/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/grupo-suico-axpo-reconhece-porto-de-sines-como-caso-de-sucesso-na-descarbonizacao-do-transporte-maritimo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/guimaraes-acolhe-evento-europeu-de-mobilidade-urbana-sustentavel/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/guimaraes-quer-descarbonizar-logistica-do-mercado-municipal/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/guimaraes-recebe-encontro-nacional-de-veiculos-eletricos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/hyundai-leva-a-maior-operacao-de-mobilidade-da-sua-historia-ao-mundial-fifa-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/hyundai-motor-distinguida-com-o-premio-ces-2026-best-of-innovation/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/iberdrola-bp-pulse-assume-a-lideranca-no-carregamento-ultrarrapido-em-portugal/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/iberdrola-bp-pulse-e-electromaps-unem-redes-para-facilitar-mobilidade-eletrica-em-portugal/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/iberdrola-bp-pulse-e-evio-reforcam-interoperabilidade-para-acelerar-transicao-da-mobilidade-eletrica-em-portugal/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/impactos-sociais-da-implementacao-de-ia-nos-transportes-devem-ser-cuidadosamente-geridos/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/inesc-id-coordena-projeto-europeu-de-7-milhoes-para-acelerar-mobilidade-eletrica-com-energia-solar/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/inquerito-global-a-jovens-revela-que-os-veiculos-eletricos-sao-a-opcao-de-mobilidade-preferida/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/interesse-pelos-carros-eletricos-dispara-e-metade-dos-portugueses-pondera-trocar-de-automovel/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/investigadores-revelam-que-portugal-e-crucial-para-a-mobilidade-eletrica-sustentavel-na-europa/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/ips-sustentavel-premeia-projetos-nas-areas-da-mobilidade-suave-e-sustentabilidade-agricola/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/ja-e-possivel-pagar-o-bilhete-de-bordo-com-cartao-bancario-em-toda-a-frota-da-stcp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/ja-pagou-o-carregamento-do-seu-veiculo-eletrico-agora-e-mais-facil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/jlr-reforca-aposta-na-mobilidade-eletrica-com-acesso-a-11-milhoes-de-pontos-de-carregamento-na-europa/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/lisboa-ruma-a-mobilidade-sustentavel-camara-municipal-de-lisboa-e-beta-i-juntas-pelo-futuro-da-capital/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/luis-simoes-e-sidul-digitalizam-documentacao-do-transporte-de-mercadorias/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/medio-tejo-reafirma-aposta-em-regiao-hidrogenio-com-criacao-de-cadeia-de-valor/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/meo-energia-encerra-ano-de-crescimento-com-aposta-na-mobilidade-eletrica/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/metas-europeias-de-mobilidade-sustentavel-exigem-investimento-de-15-bilioes-de-euros-ate-2050/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/miio-e-powerdot-lancam-a-primeira-solucao-autocharge-em-portugal/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/mobilidade-e-turismo-como-integrar-sustentabilidade-nas-escolhas-do-dia-a-dia/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/mobilidade-mais-verde-tres-motivos-que-fazem-da-bioenergia-avancada-a-escolha-certa/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/mobilidade-rumo-a-zero-emissoes-empresas-chamadas-a-liderar-a-transformacao-em-lisboa/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/mobyfinder-a-primeira-app-a-prever-disponibilidade-de-postos-de-carregamento-para-veiculos-eletricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/moeve-reforca-aposta-na-mobilidade-eletrica-com-presenca-no-enve-2026/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/navios-mais-verdes-para-oceanos-mais-limpos-tres-areas-chave-para-garantir-a-sustentabilidade-no-transporte-maritimo/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/neolix-e-salvador-caetano-auto-anunciam-parceria-estrategica-para-desenvolver-logistica-autonoma-na-europa/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/nissan-arranca-com-novo-programa-de-mobilidade-com-veiculo-autonomo-na-cidade-de-kobe/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/nissan-lanca-serie-de-videos-para-esclarecer-duvidas-sobre-mobilidade-eletrica/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/norauto-quando-a-manutencao-automovel-conduz-a-mobilidade-sustentavel/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/norteshopping-aposta-em-mobilidade-partilhada-com-50-lugares-de-carsharing/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/nova-arcada-reforca-aposta-na-mobilidade-eletrica-com-16-postos-de-carregamento-ultrarrapido/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/nova-lideranca-da-mobi-e-quer-reforcar-mobilidade-eletrica-em-setores-estrategicos-como-os-transportes-publicos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/oeiras-move-tec-lab-6-finalistas-apresentam-solucoes-inovadoras-para-a-mobilidade-dia-7-de-novembro/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/os-veiculos-eletricos-reduzem-a-poluicao-climatica-mas-ate-que-ponto/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/outlets-freeport-e-vila-do-conde-investem-1-milhao-em-carregamento-de-veiculos-eletricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/paises-baixos-apostam-em-barcos-fluviais-eletricos-rumo-a-emissoes-zero/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/parques-tejo-torna-quiosque-de-mobilidade-da-torre-energeticamente-autonomo-com-recurso-a-energia-solar/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/portugal-na-rota-da-mobilidade-inteligente-5-tendencias-que-vao-mudar-as-nossas-cidades/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/powerdot-assegura-financiamento-verde-de-e165-milhoes-para-acelerar-implementacao-de-pontos-de-carregamento-de-veiculos-eletricos/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/powerdot-e-hubject-levam-tecnologia-plug-charge-a-mais-de-7-000-pontos-de-carregamento-na-europa/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/powerdot-investe-meio-milhao-de-euros-em-hub-de-inovacao-no-porto/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/powerdot-propoe-25-milhoes-de-euros-em-incentivos-a-compra-de-carros-eletricos-em-2027/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/primeiro-sistema-de-precos-de-emissoes-para-transporte-maritimo-aprovado-na-onu/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/quilometros-verdes-a-viagem-colectiva-da-rede-expressos-rumo-a-uma-mobilidade-mais-leve/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/remo-e-grupo-alves-bandeira-criam-rede-de-carregamento-ultrarrapido/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/ruido-do-transito-investigadores-da-ua-propoem-forma-mais-realista-de-avaliar/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/rumo-a-mobilidade-verde-e-inovacao-digital-guerin-inaugura-nova-estacao-no-aeroporto-de-ponta-delgada/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/siemens-portugal-exporta-carregadores-de-veiculos-eletricos-para-a-turquia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/sinais-de-ponto-de-viragem-para-os-veiculos-eletricos-no-mercado-britanico-de-automoveis-usados/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/stcp-inicia-hoje-a-operacao-de-20-novos-autocarros-100-eletricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/stcp-reforca-frota-com-30-novos-autocarros-e-aumenta-para-126-o-numero-de-veiculos-eletricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/stef-toyota-material-handling-e-plug-power-lancam-projeto-pioneiro-de-empilhadores-a-hidrogenio-verde-em-franca-e-espanha/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/tangerine-poe-30-novos-eletricos-na-estrada-e-junta-se-a-miio-para-apoiar-quem-aluga/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/tecnologia-siemens-desenvolvida-em-portugal-impulsiona-mobilidade-eletrica-em-italia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://greensavers.sapo.pt/the-ivens-distinguido-internacionalmente-pelo-seu-desempenho-sustentavel/",
+      "motivo": "otro_tema"
+    }
+  ]
+}

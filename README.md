@@ -182,8 +182,8 @@ flowchart TB
 | Dataset | **Limpio y consolidado (8/11):** un Parquet por dataset, con el mismo esquema: residuos 40.232 notas, biodiversidad 33.620, movilidad 53.029 y soluciones 19.817 con su columna `tracks`. **Movilidad filtrada (25/11):** [`filtrar_movilidad.py`](scripts/clasificacion/filtrar_movilidad.py) deja 18.709 notas sin el ruido obvio de diarios (secciones fuera del track, seguridad vial y notas sin raíces del tema). Falta auditarlo y filtrar los otros tracks |
 | Limpieza | **Hecha:** [`limpiar.py`](scripts/limpiar.py) quitó pies de suscripción, notas sin cuerpo, títulos seriados y duplicados por `id`, título y cuerpo. Se eliminaron las señales de problema y de opinión, poco precisas. El circuito de problemáticas está en [`docs/circuito-problematicas.md`](docs/circuito-problematicas.md) |
 | CI de Python | **Implementado:** en cada PR corre lint de errores graves, el límite de 100 MB por Parquet y los tests de [`scripts/clasificacion/`](scripts/clasificacion). El test de integración se omite si falta la muestra local. Lean no iniciado |
-| Clasificación y segmentación | **Piloto de residuos (10/11):** Qwen 2.5 3B en Kaggle, en [`scripts/clasificacion/`](scripts/clasificacion), con resultados flojos. **Etiquetado manual hecho (25/11):** Ignacio y Lauti etiquetaron 25 notas por track de movilidad y residuos, en [`etiquetado/`](etiquetado). Coincidieron en todos los campos en 12 de 25 notas de movilidad y en 3 de 25 de residuos. Los dos tracks ya están reconciliados: 4 de 25 notas son relevantes en movilidad y 17 de 25 en residuos. Las reglas están en las guías de [movilidad](etiquetado/guia-movilidad.md) y [residuos](etiquetado/guia-residuos.md), que son la base del prompt. **v2 de movilidad, parte A (26/11):** Haiku etiquetó 300 notas de referencia: 63 relevantes (21 %), con criterios dispares en tarifas, paros y anuncios. Coincidió con el gold en 23 a 24 de 25 notas, cifra inflada porque la guía cita notas del gold. El clasificador con vLLM está escrito y sin correr. Falta decidir esos criterios y la taxonomía, y la parte B en Kaggle |
-| Grafo y análisis | **Hecho para la v1 de residuos (10/11), sobre una clasificación floja:** [`scripts/grafo/`](scripts/grafo) arma el grafo (1.169 nodos, 1.838 aristas) y los rankings de no-patrones en [`no_patrones/`](data/resultados/v1-residuos/no_patrones). Falta repetirlo con la v2 |
+| Clasificación y segmentación | **Piloto de residuos (10/11):** Qwen 2.5 3B en Kaggle, en [`scripts/clasificacion/`](scripts/clasificacion), con resultados flojos. **Etiquetado manual hecho (25/11):** Ignacio y Lauti etiquetaron 25 notas por track de movilidad y residuos, en [`etiquetado/`](etiquetado). Coincidieron en todos los campos en 12 de 25 notas de movilidad y en 3 de 25 de residuos. Los dos tracks ya están reconciliados: 4 de 25 notas son relevantes en movilidad y 17 de 25 en residuos. Las reglas están en las guías de [movilidad](etiquetado/guia-movilidad.md) y [residuos](etiquetado/guia-residuos.md), que son la base del prompt. **v2 de movilidad, parte A (26/11):** Haiku etiquetó 300 notas de referencia: 63 relevantes (21 %), con criterios dispares en tarifas, paros y anuncios. Coincidió con el gold en 23 a 24 de 25 notas, cifra inflada porque la guía cita notas del gold. **v2 de movilidad, cierre (29/11):** Qwen2.5-7B en Kaggle marcó 11.847 de 23.203 notas como relevantes, con precisión 0,40 contra la referencia. Haiku revisó esas 11.847 y dejó 3.830; en el piloto, la precisión subió a 0,89 y el recall bajó a 0,67. Detalle en [`docs/v2-movilidad/`](docs/v2-movilidad/README.md). **Parte C (30/11):** embeddings de Qwen3-Embedding-0.6B, 395 grupos de problemas y 21 vacíos relativos (más denuncia que solución publicada), en [`vacios/informe.md`](data/resultados/v2-movilidad/vacios/informe.md). Falta leer los grupos a mano y decidir los criterios pendientes y la taxonomía |
+| Grafo y análisis | **Hecho para la v1 de residuos (10/11), sobre una clasificación floja:** [`scripts/grafo/`](scripts/grafo) arma el grafo (1.169 nodos, 1.838 aristas) y los rankings de no-patrones en [`no_patrones/`](data/resultados/v1-residuos/no_patrones). Para la v2 de movilidad hay grupos y vacíos con embeddings ([`vacios_movilidad.py`](scripts/grafo/vacios_movilidad.py)), sin grafo ni web todavía |
 | Web del grafo | **Hecha (27/11), sin desplegar:** [`Frontend/`](Frontend) exporta el grafo a un JSON con contrato fijo y lo muestra en una web estática con three.js, con el método y los límites. El deploy en Vercel lo hace el equipo. Hoy solo tiene la v1 de residuos, marcada como no vigente |
 
 ---
@@ -231,6 +231,19 @@ El clasificador corre en Kaggle con `notebooks/kaggle_movilidad_v2.ipynb`; los p
 
 ```bash
 python scripts/clasificacion/evaluar_movilidad.py
+```
+
+La segunda pasada con Haiku (detalle en [`docs/scrapping-webs.md`](docs/scrapping-webs.md#segunda-pasada-de-relevancia-con-haiku)):
+
+```bash
+python etiquetado/segunda_pasada.py --armar data/resultados/v2-movilidad/movilidad_clasificado.parquet etiquetado/segunda-pasada/completa
+python etiquetado/segunda_pasada.py --unir  data/resultados/v2-movilidad/movilidad_clasificado.parquet etiquetado/segunda-pasada/completa
+```
+
+Grupos de problemas, soluciones y vacíos (requiere `pip install sentence-transformers scikit-learn` y torch para CPU; con la caché de embeddings tarda segundos):
+
+```bash
+python scripts/grafo/vacios_movilidad.py
 ```
 
 Para exportar el grafo a la web y verla en local (el exportador solo usa la biblioteca estándar):
@@ -296,8 +309,14 @@ notas[notas["tracks"].map(lambda t: "agro" in t)]
 │           ├── residuos_listo_para_kaggle.parquet   Entrada del piloto: residuos empaquetados
 │           ├── residuos_clasificado_final.parquet   Salida del piloto, con categorías cortadas o inventadas
 │           ├── test_residuos_clasificado.parquet    Muestra de prueba del piloto
-│           ├── README.md                            Qué es la v1 y por qué no es la vigente
-│           └── no_patrones/                         Reporte, grafo GEXF, mapa UMAP y JSON de no-patrones
+│       │   ├── README.md                            Qué es la v1 y por qué no es la vigente
+│       │   └── no_patrones/                         Reporte, grafo GEXF, mapa UMAP y JSON de no-patrones
+│       └── v2-movilidad/                            Versión 2 de movilidad (vigente): Qwen en Kaggle + revisión de Haiku
+│           ├── movilidad_clasificado_revisado.parquet  Final: 23.203 notas, 3.830 relevantes
+│           ├── movilidad_clasificado.parquet        Salida de Qwen sola
+│           ├── gate/, gate2/, gate2-revisado/, humo/ Pruebas contra la referencia, con su gate-informe.md
+│           ├── vacios/                              Embeddings (caché), grupos de problemas y informe de vacíos
+│           └── README.md                            Qué hay en cada archivo y cómo se generó
 ├── Frontend/                                        Web del grafo, lista para Vercel
 │   ├── exportar_web.py                              Exporta el GEXF y el reporte de no-patrones al JSON de la web
 │   ├── test_exportar_web.py                         Comprueba el contrato del JSON
@@ -317,6 +336,7 @@ notas[notas["tracks"].map(lambda t: "agro" in t)]
 │   │   ├── analisis-dataset-residuos.md            Pros y contras del dataset de residuos (foto del 8/11)
 │   │   ├── insights_auditoria_residuos.pdf         Auditoría de insights de residuos
 │   │   └── README.md                               Qué es la v1 y por qué no es la vigente
+│   ├── v2-movilidad/README.md                       Clasificación v2 de movilidad: método, calidad y cifras (29/11)
 │   ├── analisis-fuentes/
 │   │   ├── Fuentes para el dataset del pipeline.md  Fuentes posibles y su acceso
 │   │   └── otras-random/                            Análisis de Croma y resumen de 16 publicaciones
@@ -335,16 +355,18 @@ notas[notas["tracks"].map(lambda t: "agro" in t)]
 │   ├── reconciliacion/                              Gold e informe de acuerdo por track
 │   ├── muestrear_referencia.py                      Arma las 300 notas de referencia de movilidad
 │   ├── calibrar.py                                  Compara etiquetadores LLM con el gold y une la referencia
-│   └── referencia/                                  Muestra, prompt, etiquetas e informes de la referencia
+│   ├── referencia/                                  Muestra, prompt, etiquetas e informes de la referencia
+│   ├── segunda_pasada.py                            Arma lotes y une la revisión de relevancia de Haiku
+│   └── segunda-pasada/                              Prompt, piloto y respuestas de los 95 lotes (los lotes, fuera de Git)
 ├── kaggle/movilidad-v2/                             Paquete para subir a Kaggle, fuera de Git
 ├── notebooks/
-│   ├── kaggle_movilidad_v2.ipynb                    Clasificación v2 de movilidad con vLLM en Kaggle, sin correr
+│   ├── kaggle_movilidad_v2.ipynb                    Clasificación v2 de movilidad con vLLM en Kaggle, corrida el 28/11
 │   └── visualizacion_no_patrones.ipynb              Tablero de no-patrones de la v1 de residuos
 ├── .github/workflows/
 │   └── python-ci.yml                                CI de Python en cada PR: lint, límite de 100 MB y tests
 ├── scripts/                                         Scraping por fuente y limpieza (limpiar.py)
 │   ├── clasificacion/                               Filtro de ruido de movilidad, clasificador v2 con vLLM (clasificar_vllm.py), pipeline v1, versión vigente (version.py) y sus tests (test_*.py)
-│   ├── grafo/                                       Grafo de conocimiento y no-patrones sobre la clasificación
+│   ├── grafo/                                       Grafo de no-patrones (v1) y grupos y vacíos de movilidad (vacios_movilidad.py)
 │   └── diccionarios/                                Términos por track y alcance geográfico por fuente (alcance_fuentes.py)
 ├── CLAUDE.md                       Datos del evento e indicaciones para Claude
 ├── requirements-ci.txt             Dependencias mínimas del job de CI

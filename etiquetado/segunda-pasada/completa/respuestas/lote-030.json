@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/curitiba-tera-parques-alagaveis-para-reduzir-enchentes/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/faixas-de-pedestre-para-autistas-sao-pintadas-em-valencia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/fortaleza-caruaru-conde-cidades-caminhaveis/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/guia-gratuito-ensina-a-planejar-ruas-para-criancas/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/hanoi-abre-parques-e-muda-dinamica-urbana/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/imposto-climatico-vai-ser-cobrado-para-deixar-auckland-mais-verde/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/iniciativa-mapeia-mais-de-180-ruas-abertas-para-lazer-no-brasil/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/instalacao-modular-estimula-ocupacao-do-espaco-publico/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/jardim-de-chuva-muda-rotina-de-rua-em-copacabana/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/lisboa-estuda-criar-ruas-escolares-sem-carros/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/londres-se-torna-a-maior-zona-de-emissoes-ultrabaixas-do-mundo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/londres-tera-rua-so-para-pedestres/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/madri-testa-pontos-de-onibus-com-resfriamento-natural/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/madri-vai-espalhar-jardins-verticais-em-rodoanel/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/milao-planeja-plantar-3-milhoes-de-arvores-ate-2030/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/nadar-no-rio-sena-sim-ta-liberado/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/paris-amplia-ruas-para-pedestres-e-aposta-em-cidade-mais-verde/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/paris-vai-trocar-60-mil-vagas-de-carro-por-arvores/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/parklets-sistema-modular-vagas-areas-verdes/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/parque-as-margens-do-rio-pinheiros-precisa-ser-mais-acessivel/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/parque-e-solucao-para-conter-inundacoes-em-copenhagen/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/periferias-arborizadas-derrubam-poluicao-do-ar-em-bogota/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/poluicao-do-ar-cai-40-em-paris/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/ponte-gigante-pedestres-ciclistas-finlandia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/ponte-mais-alta-do-mundo-reduz-toneladas-de-emissoes-poluentes/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/pontos-de-onibus-atrair-abelhas-inglaterra/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/pontos-de-onibus-verdes-ganham-espaco-pelo-mundo/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/porto-alegre-ganha-mais-35-pontos-de-onibus-que-geram-energia-solar/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/projeto-cria-bairro-inspirado-na-floresta-de-bambu-na-china/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/projeto-transforma-telhados-de-amsterda-em-esponjas-verdes/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/ranking-revela-dos-bairros-mais-praticos-do-brasil/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/reino-unido-vai-transformar-mil-pontos-de-onibus-em-jardins-abelhas/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/rio-chicago-mostra-que-rios-urbanos-podem-voltar-a-viver/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/rotatoria-em-paris-da-lugar-a-floresta-urbana-para-pedestres-e-ciclistas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/ruas-do-bairro-liberdade-em-sp-serao-exclusivas-para-pedestres-aos-domingos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/sao-paulo-ganha-praca-projetada-para-criancas-na-primeira-infancia/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/terminal-de-onibus-inclui-cobertura-verde-e-solar/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/toldos-vegetais-trazem-conforto-termico-e-biodiversidade-para-cidades/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/travessia-aerea-em-rodovia-protege-especies-ameacadas/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/travessia-para-animais-reduz-o-risco-de-atropelamentos/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/tunel-ameaca-comunidade-e-centenas-de-arvores-na-zona-sul-de-sp/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/vagas-verdes-de-paris-podem-chegar-a-sao-paulo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/viena-redesenha-ruas-sem-carros/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/vila-flutuante-em-amsterda-tem-46-casa-sustentaveis/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/arq-urb/urbanismo/vila-inglesa-usa-flores-para-combater-o-excesso-de-velocidade/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://ciclovivo.com.br/colunistas/a-copa-do-mundo-tambem-esta-jogando-contra-o-clima/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/colunistas/a-europa-desconfia-do-sustentavel-para-vender-la-precisa-provar/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/colunistas/da-conversa-a-implementacao-o-que-vivi-nas-mesas-da-orbis-em-ny/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/colunistas/mulheres-negras-bicicleta-e-o-direito-de-ocupar-a-cidade/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/colunistas/pedalar-e-resistir-vivencias-da-bikeatona-nas-periferias-brasileiras/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/colunistas/um-desabafo-sobre-a-minha-primeira-cop/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/cursos/jardim-de-chuva-residencial-e-tema-de-curso-gratuito-em-sp/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/eventos/bike-musica-leva-shows-gratuitos-e-energia-limpa-a-sao-paulo/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/eventos/brasil-sedia-encontro-de-cinemas-movidos-a-energia-solar/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/eventos/capitais-brasileiras-organizam-atividades-no-dia-mundial-sem-carro/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/eventos/carnaval-e-sustentabilidade-bloco-do-pedal-gera-sua-propria-energia/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/eventos/cinema-movido-a-pedaladas-e-lancado-em-sp/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/eventos/clientes-itau-terao-gratuidade-nas-bikes-no-fim-de-semana/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/eventos/estudantes-criam-maratona-de-mobilidade-urbana-controlada-por-aplicativo/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/eventos/festival-gratuito-promove-atividades-fisicas-no-parque-villa-lobos/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/eventos/galo-da-madrugada-inclui-acoes-socioambientais-no-carnaval-2025/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/eventos/praca-do-ciclista-traz-revisao-gratuita-de-bikes-no-mes-de-maio/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/eventos/pratica-de-basquete-e-tenis-de-mesa-ocorre-na-estacao-osasco/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/eventos/quentao-curau-forro-maior-festa-junina-vegana/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/eventos/sao-paulo-recebe-festival-de-bicicleta-shimano-fest/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/eventos/sesc-santo-andre-traz-curiosidades-e-dicas-sobre-cicloturismo/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/eventos/tour-gratis-conheca-os-passeios-musicais-a-pe-e-de-bike/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/oportunidades/curso-gratuito-para-quem-quer-trabalhar-e-empreender-com-a-bicicleta/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/oportunidades/deixaki-troca-reciclaveis-por-descontos-em-transporte-luz-livraria-e-celular/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/oportunidades/entregadores-de-sp-poderao-fazer-revisao-gratuita-de-bicicletas/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/oportunidades/green-your-city-lab-busca-solucoes-sustentaveis-para-festivais/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/oportunidades/mega-evento-sobre-bicicleta-acontece-na-zl-de-sp/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/oportunidades/parque-da-tijuca-lanca-pista-de-mountain-bike-para-criancas/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/oportunidades/prefeitura-de-sp-oferece-r50-mil-para-startups-economia-verde/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/oportunidades/prefeitura-de-sp-vai-acelerar-startups-verdes-da-capital/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/oportunidades/projetos-incentivam-bikes-50-mil/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/oportunidades/shopping-oficina-gratuita-manutencao-de-bicicletas/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/oportunidades/terminais-de-onibus-de-salvador-ganham-maquinas-de-reciclagem/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/fique-ligado/oportunidades/virada-sustentavel-abre-inscricoes-para-projetos-e-parcerias/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/esgciclovivo/gwm-e-green-mining-impulsionam-reciclagem-em-fernando-de-noronha/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/esgciclovivo/maquinas-de-reciclagem-vao-trocar-embalagens-por-pix/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/esgciclovivo/samparural-negocios-sustentaveis-sp-curitiba/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/agroacademia-hortas-sao-paulo/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/app-mapeia-cria-rota-dos-ipes-brasilia/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/aterro-transformado-em-usina-solar-ganha-premio-de-inovacao/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/carnaval-sustentavel-acoes-nos-sambodromos-e-bloquinhos/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/cidade-na-dinamarca-implementa-sistema-de-copos-reutilizaveis/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/cientistas-percorrem-420-km-de-bicicleta-em-defesa-do-cerrado/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/com-15-anos-ele-ja-reciclou-mais-de-625-mil-baterias/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/copenhagen-vai-premiar-turistas-por-atitudes-sustentaveis/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/essa-banda-brasileira-so-toca-se-voce-pedalar/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/estudantes-sistema-sonoro-cegos-transporte-publico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/fernanda-abra-biologa-brasileira-ganha-oscar-da-conservacao/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/gigante-de-transporte-maritimo-muda-rota-de-navios-para-proteger-baleias/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/kobra-transforma-cilindro-inativo-em-arte-pela-vida/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/onibus-de-singapura-ganham-tetos-verdes/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/pague-quanto-puder-restaurante-traz-novo-modelo-de-negocios/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/professor-pedala-por-13-estados-do-brasil-estudando-o-valor-da-agua/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/renda-de-catadores-com-venda-de-reciclaveis-pode-dobrar/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/rock-in-rio-3-coisas-que-voce-precisa-saber/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/sisteminha-da-embrapa-sera-reproduzido-em-escala-nacional/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/sorocaba-ganha-abrigos-de-onibus-com-paineis-solares/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/inspiracao/tampinhas-plasticas-se-transformam-em-mini-carros-eletricos/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/negocios/aplicativos-de-entrega-tentam-reduzir-impacto-ambiental-do-delivery/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/negocios/azul-troca-descartaveis-por-talheres-de-madeira/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/negocios/conheca-iniciativas-do-google-para-tornar-as-cidades-mais-sustentaveis/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/negocios/garrafas-pet-viram-flutuadores-de-barcos-no-pr/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/negocios/havaianas-amplia-logistica-reversa-e-chega-a-20-estados/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/negocios/havaianas-reciclo-tem-200-pontos-para-coleta-de-sandalias/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/negocios/ikea-amplia-entregas-com-bicicletas-de-carga-movidas-a-energia-solar/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/negocios/klm-usa-inteligencia-artificial-para-reduzir-desperdicio-de-alimentos/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/negocios/monges-alemaes-criam-cerveja-em-po/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/negocios/novas-embalagens-biodegradaveis-vao-ser-testadas-pelo-ifood/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/negocios/shopping-em-sp-inaugura-fazenda-urbana-livre-de-agrotoxicos/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/negocios/sistema-modular-quer-popularizar-compostagem-coletiva/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/negocios/trailer-dobravel-bike/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/negocios/trailer-retratil-bike-eletrica-casa-itinerante/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/acai-e-cimento-uma-conexao-contra-a-emergencia-climatica/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/banco-gera-energia-solar-e-permite-carregamento-sem-fio/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/bateria-da-huawei-carrega-em-5-min-e-roda-3-000-km/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/baterias-de-carros-eletricos-viram-sistema-de-armazenamento-de-energia/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/bicicleta-vertical-facilita-colheita-de-buriti-para-evitar-desmatamento/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/brasileiros-criam-bateria-eletrica-leve-e-flexivel/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/caixas-longa-vida-viram-telhas-para-casas-populares/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/carregamento-sem-fio-para-veiculos-eletricos-ja-e-realidade/",
+      "motivo": "problema_o_solucion_concreta"
+    }
+  ]
+}

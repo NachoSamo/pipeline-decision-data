@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://www.ecodallecitta.it/expo-osaka-lombardia-progetto-ferroviario-idrogeno-h2iseo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/fiere-bologna-traffico-mobilita-elettrica/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/forum-nazionale-mobilita-legambiente-litalia-e-indietro/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/g7-dei-ministri-dei-trasporti-dall11-al-13-a-milano-il-programma-dei-tre-giorni/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/grande-risposta-al-bando-smart-mobility-data-driven-di-regione-lombardia/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/idrogeno-lombardia/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/idrogeno-pulito-italia/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/il-17-e-18-settembre-a-roma-c-e-eco-il-festival-della-mobilita-sostenibile-e-delle-citta-intelligenti/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/il-progetto-life-di-settembre-2025-riduce-le-emissioni-da-freno-nei-trasporti/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/imola-incentivi-lavoro-bici/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/incentivi-rottamare-veicoli-inquinanti-lombardia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/inquinamento-traffico-urbano/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/intermobility-future-ways-1-forum-nazionale-della-mobilita-sostenibile-condivisa-rimini-19-21-novembre/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/intermobility-future-ways-2024-1-forum-nazionale-della-mobilita-condivisa-rimini-19-21-novembre/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/intermobility-future-ways-primo-forum-nazionale-della-mobilita-condivisa-e-sostenibile-rimini-19-21-novembre/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/la-citta-metropolitana-di-bologna-punta-sul-tram/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/lecce-presentato-il-progetto-di-mobilita-condivisa-tra-tpl-e-servizi-sharing-lobiettivo-guarda-alla-sostenibilita/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/legambiente-dossier-il-tram-che-fa-bene-allo-spazio-urbano/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/legambiente-sul-moves-grande-opportunita-per-milano-ma-bisogna-diminuire-le-auto/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/liguria-piano-energia-rinnovabili-mobilita-sostenibile/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/lombardia-150-milioni-cinque-anni-mobilita-sostenibile/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/lombardia-2028-biglietto-digitale-unico-mezzi-tpl/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/lombardia-inquinamento-malaria/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/lombardia-trasporto-pubblico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/maas-for-italy-sperimentazione-mobilita-digitale/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/maas-piemonte/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/maas4veneto/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/meeting-internazionale-trasporto-pubblico/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/milano-bici-pedoni-moves/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/milano-forum-mobilita/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/milano-muovimi-2026-40-km-circonvallazione/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/milano-strada-scolastica-barona/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-a-roma-riapre-la-tratta-termini-battistini-della-metro-a-ulteriori-modifiche-per-la-linea-tramviaria/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-enea-piattaforma-digitale-trasporti/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-focus2r-cresce-lattenzione-per-le-due-ruote-ma-lautomobile-si-conferma-la-prima-scelta/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-integrata-torino-maas-tomove-record/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-integrata-torino-premiata/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-sistematica-coinvolti-oltre-30-milioni-di-italiani-al-giorno-domina-lauto/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-sostenibile-bike-to-uni/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-sostenibile-centro-periferia-caso-bari/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-sostenibile-corte-dei-conti-ue-fare-di-piu-per-i-pendolari/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-sostenibile-euromobility-bologna-prima-2025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-sostenibile-lavoro-bologna/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-sostenibile-milano-175-milioni/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-sostenibile-milano-moves/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-sostenibile-milano-squilibri-centro-periferia/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-sostenibile-puglia-maas4puglia/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-sostenibile-rimini-ibe-intermobility-future-ways/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-sostenibile-scuola-7-ottobre-convegno-roma/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-sostenibile-trento-scuola/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-urbana-bari-non-e-piu-tempo-di-polemiche/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilita-urbana-gand-berlino-cargo-bike/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/mobilitaria-2026-qualita-aria-miglioramento/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/navetta-guida-autonoma-torino/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/next-generation-mobility-torino/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/novara-lavoro-bicicletta-piedi-monopattino/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/nuove-strade-scolastiche-a-torino-consulta-della-mobilita-prolungarle-oltre-la-sperimentazione/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/nuovo-codice-della-strada-monopattini/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/oltre-7-milioni-di-italiani-vivono-in-condizioni-di-poverta-dei-trasporti/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/palermo-incentivi-biciclette-elettriche/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/piano-di-elettrificazione-ue/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/piano-strategico-operativo-tevere-roma/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/polis25-conferenza-utrecht/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/presentato-il-biciplan-di-roma/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/prmt-regione-lombardia-legambiente/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/progetti-metro-tram-roma-mit/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/qualita-aria-citta-italiane-crisi/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/regione-piemonte-formazione-mobility-manager/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/revoca-progetto-tangenziale-esterna-sud-milano/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/rimini-bicicletta-16-19-giugno-velo-city/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/rinnovamento-flotta-atac-roma-15-nuovi-bus-metano/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/roma-15-16-settembre-eco-2026-mobilita-citta/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/roma-assessore-alla-mobilita-patane-in-via-di-realizzazione-30-nuovi-treni-per-la-metro/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/roma-corre-bici-incentivi/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/roma-dal-20-gennaio-arrivano-i-primi-110-dei-411-bus-full-electric/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/roma-polis-conferenza-premio-2025-mobilita-sostenibile/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/roma-presentato-il-terzo-rapporto-alla-citta-il-punto-su-economia-circolare-e-mobilita-sostenibile/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/roma-qualita-aria-risultati-progetto-bufaga-atac/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/roma-salonicco-progetto-upper-mobilita-sostenibile/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/sardegna-centrale-idrogeno/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/settimana-europea-della-mobilita-2025-laquila/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/smog-citta-italiane-limiti-ue-qualita-aria/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/soluzioni-di-mobilita-sostenibile-nelle-regioni-auto-dipendenti-a-bari-una-summer-school-dal-29-agosto-al-5-settembre/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/strade-scolastiche-il-10-maggio-31-scuole-di-roma-parteciperanno-alla-nuova-iniziativa-di-clean-cities/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/streets-for-citizens-urbanismo-mobilita-sostenibile/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/te-150-nuove-centrali-se-lue-taglia-gli-obiettivi-di-auto-elettriche/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/te-europa-a-soli-tre-anni-dalla-cina-per-vendita-di-veicoli-elettrici/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/torino-buoni-risultati-maas-tomove-ora-si-entra-in-una-nuova-fase/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/torino-bus-piu-rapidi-mobilita-sostenibile/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/torino-cinque-proposte-per-la-mobilita-attiva-e-la-sicurezza-stradale/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/torino-fuorisalone-2025/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/torino-mobilita-autonom-navette-senza-conducente/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/torino-mobilita-notturna-star-plus/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/torino-mobilita-pubblica-legambiente/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/torino-prende-il-via-la-sperimentazione-di-mobilita-integrata-maas-tomove/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/torino-prolungamento-metropolitana/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/torino-urban-green-navigator/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/torna-a-modena-bike-to-work/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/trasporti-di-torino-a-emissioni-zero-avviati-i-progetti-del-team-mobilita-futura/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/trasporti-gratis-a-torino/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/trasporti-rimini-ibe-intermobility-future-ways/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/trasporti-torino-a-breve-biglietti-48h-e-72h-disponibili-in-formato-digitale/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/trasporto-pubblico-logistica-eco/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/treni-piemonte-liguria-estate-2026/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/upper-oslo-mobilita-sostenibile/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/vantaggi-auto-elettrica/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/veicoli-pesanti-accordo-provvisorio-tra-consiglio-e-parlamento-europei-per-ridurre-le-emissioni-co2/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/veneto-tpl-qualita-aria-bando-regionale-abbonamenti-agevolati/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/venezia-mobilita-sostenibile-bike-sharing/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecodallecitta.it/von-der-leyen-trasporti-ue-cambiamenti-climatici/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecomundo.com.ar/buquebus-tendra-el-ferry-100-electrico-mas-grande-del-mundo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecomundo.com.ar/ciudades-inteligentes-o-ciudades-colapsadas-la-movilidad-sustentable-como-unica-salida/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.ecomundo.com.ar/cuales-son-los-materiales-que-reducen-la-huella-de-carbono-del-transporte/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.ecomundo.com.ar/la-bicicleta-electrica-hidraulica-sin-cadena-y-con-marchas-automaticas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecomundo.com.ar/lanzan-proyecto-de-ley-de-movilidad-sustentable/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.ecomundo.com.ar/sustentabilidad-e-innovacion-como-son-las-nuevas-bicicletas-electricas-de-quint/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.ecomundo.com.ar/tren-solar-de-jujuy-el-tren-panoramico-unico-en-america-latina/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://www.economyup.it/automotive/2024-lanno-di-byd-come-e-nato-come-si-e-evoluto-come-fa-innovazione-il-colosso-cinese-dellauto-elettrica/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://www.economyup.it/automotive/auto-a-guida-autonoma-tutti-i-vantaggi-dei-robotaxi/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.economyup.it/automotive/auto-a-idrogeno-tutti-i-vantaggi-ambientali-della-tecnologia-del-futuro/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.economyup.it/automotive/auto-elettrica-2-italiani-su-3-la-vogliono-ma-temono-spese-e-problemi-di-ricarica/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.economyup.it/automotive/auto-elettrica-quanto-vale-davvero-lautocertificazione-del-produttore-su-batterie-e-ricarica/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://www.economyup.it/automotive/auto-elettrica/mobilita-elettrica-ecco-come-loccidente-puo-contrastare-il-predominio-della-cina/",
+      "motivo": "politica_o_economia_sin_medida"
+    },
+    {
+      "id": "https://www.economyup.it/automotive/auto-elettrica/smart-3-e-mobilita-perche-dovremmo-guidare-un-auto-elettrica/",
+      "motivo": "nota_de_color"
+    },
+    {
+      "id": "https://www.economyup.it/automotive/auto-elettriche-dumping-cina-e-concorrenza-sleale-o-strategia-per-alimentare-tecnologia-e-ricerca/",
+      "motivo": "politica_o_economia_sin_medida"
+    }
+  ]
+}

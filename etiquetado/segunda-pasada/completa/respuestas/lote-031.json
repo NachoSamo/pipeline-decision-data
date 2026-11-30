@@ -1,0 +1,504 @@
+{
+  "etiquetas": [
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/carro-eletrico-modular-aposta-no-faca-voce-mesmo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/cientistas-iniciam-producao-de-madeira-em-laboratorio/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/conteiner-de-paineis-solares-dobraveis-leva-energia-para-qualquer-lugar/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/embraer-voo-carro-voador-eletrico/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/estudantes-sao-premiados-por-solucoes-sustentaveis-e-tecnologicas/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/eua-planeja-primeira-estrada-de-recarga-para-veiculos-eletricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/grecia-usa-satelites-para-detectar-incendios-florestais/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/honda-lanca-baterias-compartilhadas-para-motos-eletricas/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/inteligencia-artificial-otimiza-trabalho-de-transportadoras-de-veiculos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/inteligencia-artificial-pode-detectar-animais-na-pista-e-evitar-acidentes/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/kit-montavel-garante-agua-quente-com-a-luz-do-sol/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/mochila-solar-vira-abrigo-para-quem-mais-precisa/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/nissan-cria-tinta-que-ajuda-a-reduzir-temperatura-interna-dos-carros/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/nissan-transforma-baterias-usadas-de-carros-em-baterias-portateis/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/nova-bateria-garante-recarga-de-carro-eletrico-em-5-minutos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/novas-ferramentas-do-google-indicam-opcoes-mais-sustentaveis/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/novo-veiculo-eletrico-funciona-com-apenas-uma-roda/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/pavimentacao-com-plastico-reciclado-chega-as-estradas-do-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/pescadores-artesanais-usam-aplicativo-para-monitorar-baia-de-guanabara/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/recife-comeca-a-monitorar-qualidade-do-ar-com-o-google/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/servia-instala-outdoor-que-absorve-co2-e-libera-oxigenio/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/sociobioeconomia-ganha-forca-com-painel-na-amazonia/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/startup-bike-pneus-da-nasa-nao-furam/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/startup-brasileira-cria-poliuretano-de-base-vegetal/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/startup-lanca-1o-carregamento-sem-fio-para-onibus-eletricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/suica-testa-paineis-solares-em-trilhos-de-trem/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/uff-desenvolve-barco-autonomo-para-monitorar-poluicao-das-aguas/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/unicamp-bateria-segura-energia-solar-eolica/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/inovacao/tecnologia/usp-vai-inaugurar-1o-posto-do-mundo-de-hidrogenio-feito-de-etanol/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/mao-na-massa/faca-voce-mesmo/desafio-do-bem-vai-recolher-lacres-de-aluminio-em-bh/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/mao-na-massa/faca-voce-mesmo/limpeza-de-placas-solares-garante-eficiencia-do-sistema/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/mao-na-massa/horta/horta-acolhimento-saude-pessoas-rua/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/mao-na-massa/horta/horta-comunitaria-alimenta-familias-da-brasilandia/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/mao-na-massa/horta/projeto-no-chile-busca-levar-acessibilidade-ao-campo/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/mao-na-massa/horta/salvador-fornece-kit-horta-para-plantio-em-casa/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/mao-na-massa/horta/shopping-em-goiania-inaugura-fazenda-urbana-no-estacionamento/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/mao-na-massa/horta/supermercado-em-berlim-cultiva-alface-no-telhado/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/mao-na-massa/permacultura/banheiro-seco-montavel-e-opcao-sustentavel-para-casas-e-viagens/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/ofertas/esquenta-10-10-mercado-livre-desconto-de-47-na-bicicleta-eletrica-yoo-mobility/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/ofertas/oferta-do-dia-bicicleta-eletrica-yoo-mobility-y-200-com-41-de-desconto/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/ofertas/oferta-do-dia-desconto-de-42-na-bicicleta-eletrica-yoo-mobility-y-200/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/ofertas/oferta-relampago-bicicleta-eletrica-yoo-mobility-y-200-com-43-de-desconto/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/ofertas/ofertas-do-dia-super-desconto-de-46-na-bicicleta-eletrica-yoo-mobility/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/oquee/o-que-sao-cidades-de-15-minutos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/crise-climatica/calor-extremo-aumenta-o-perigo-nas-estradas/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/crise-climatica/chile-anuncia-fim-da-venda-de-veiculos-movidos-a-combustiveis-fosseis/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/crise-climatica/coldplay-reduz-em-59-a-pegada-de-carbono-de-suas-turnes/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/crise-climatica/contra-emissoes-de-co2-cidade-nos-eua-proibe-novos-postos-de-gasolina/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/crise-climatica/escocia-apresenta-plano-para-zerar-emissoes-ate-2045/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/crise-climatica/ferramenta-da-fedex-mede-pegada-de-carbono-das-remessas/",
+      "motivo": "movilidad_de_pasada"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/crise-climatica/rj-tera-1o-distrito-de-baixa-emissao-de-carbono-do-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/crise-climatica/usp-e-prefeitura-de-sao-paulo-se-unem-para-promover-a-descarbonizacao/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/desenvolvimento/apib-cobra-transporte-para-que-indigenas-possam-votar/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/desenvolvimento/bertioga-triciclos-eletricos-coletar-residuos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/desenvolvimento/brita-reciclada-tem-pegada-de-carbono-60-menor/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/desenvolvimento/conheca-startups-do-hub-green-sampa-e-suas-tecnologias/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/desenvolvimento/ecopontos-vao-receber-panelas-fora-de-uso-em-sp-rj-e-rs/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/desenvolvimento/estacao-preco-de-fabrica-promove-a-reciclagem-justa-em-lajeado/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/desenvolvimento/estacoes-do-metro-do-rj-terao-maquinas-para-coleta-de-reciclaveis/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/desenvolvimento/estacoes-do-metro-instalam-coletor-de-oleo-de-cozinha/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/desenvolvimento/estocolmo-obriga-separacao-de-restos-de-alimentos/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/desenvolvimento/fortaleza-troca-reciclaveis-por-credito-no-bilhete-unico/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/desenvolvimento/olivina-pode-virar-fonte-de-metais-para-baterias/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/desenvolvimento/onibus-reciclaveis-por-adubo/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/desenvolvimento/resfriamento-de-baixo-consumo-ganha-vitrine-em-nova-york/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/desenvolvimento/residuos-reciclaveis-comecam-a-valer-creditos-no-app-do-ifood/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/desenvolvimento/restos-de-alimentos-copenhague-sao-transformados-biogas/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/1o-eletroposto-publico-da-regiao-sul-e-inaugurado-em-curitiba/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/4-cuidados-na-hora-de-instalar-carregadores-para-carros-eletricos/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/aplicativo-99-registra-alta-de-corridas-eletricas-no-carnaval/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/araucaria-solar-gera-energia-para-terminal-de-onibus-no-parana/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/biodiesel-de-babacu-polui-menos-que-o-de-soja/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/brasileiros-aceitam-pagar-mais-por-carros-eletrificados/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/carreta-bau-refrigerada-e-abastecida-por-energia-solar/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/cientistas-australianos-desenvolvem-pelicula-solar-eficiente/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/conheca-a-1a-turbina-eolica-projetada-por-inteligencia-artificial/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/conheca-o-maior-teto-solar-vertical-do-mundo/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/curitiba-vai-gerar-energia-solar-nas-estacoes-tubo/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/curitiba-vai-instalar-paineis-solares-em-terminais-de-onibus/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/detroit-inaugura-estrada-com-carregamento-sem-fio/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/empresas-se-unem-para-produzir-hidrogenio-renovavel-no-brasil/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/energia-solar-protege-agua-em-canais-da-california/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/espaco-combina-garagem-solar-com-recarga-de-carros/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/espaco-de-pesquisa-em-energia-renovavel-e-inaugurado-em-curitiba/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/estacao-onibus-bh-filme-fino-energia-solar/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/estacionamento-solar-unifor-brasil/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/estacionamentos-na-franca-serao-cobertos-por-paineis-solares/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/etanol-feito-de-residuos-alimentares-vai-abastecer-frota-da-ambipar/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/eua-aceleram-infraestrutura-de-hidrogenio/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/forca-dos-ventos-no-metro-de-sp-pode-virar-energia/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/geracao-bioenergia-residuos-emissoes-sp/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/ilhas-no-parana-abastecidas-energia-solar/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/india-coloca-seu-primeiro-trem-a-hidrogenio-em-operacao/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/inspirada-em-flores-turbina-eolica-une-design-e-energia-limpa/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/kit-domestico-gera-energia-com-luz-do-sol-e-pedaladas/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/metro-barcelona-energia-freios-recarregar-scooters/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/metro-de-barcelona-gera-energia-para-carros-eletricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/micro-hidroeletrica-pode-ser-instalada-em-rios/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/mini-turbina-em-forma-de-tulipa-gera-energia-eolica-em-cidades/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/motoristas-parceiros-da-99-ganham-hub-para-recarga-de-veiculos-eletricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/nova-inglaterra-acelera-aquecimento-limpo-com-bombas-de-calor/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/novo-minha-casa-minha-vida-inclui-energia-solar/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/onibus-eletricos-contribuem-para-o-sistema-de-energia-nos-eua/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/piso-transforma-passos-em-energia-limpa/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/predio-em-sp-gera-energia-solar-com-brises-fotovoltaicos/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/residuos-de-laranja-geram-eletricidade-em-sevilha/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/rodovias-anhanguera-e-bandeirantes-serao-abastecidas-com-energia-solar/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/sistema-transforma-residuos-de-alimentos-em-biogas/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/turbina-eolica-imovel-e-instalada-na-fabrica-da-bmw/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/turbina-eolica-portatil-energia-qualquer-lugar/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/energia/usp-tera-1a-estacao-de-abastecimento-de-hidrogenio-renovavel-do-mundo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/meio-ambiente/ar-na-floresta-da-tijuca-e-7-vezes-mais-puro-do-que-em-bairros-do-rio/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/meio-ambiente/brasil-catalogo-acoes-reduzir-poluentes-cidades/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/meio-ambiente/corredor-de-arvores-e-derrubado-em-sao-paulo/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/meio-ambiente/maior-passagem-de-fauna-da-america-do-norte-e-inaugurada/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/meio-ambiente/obras-para-proteger-a-fauna-do-pantanal-comecam-na-br-262/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/meio-ambiente/pista-na-serra-de-petropolis-recebe-tres-passarelas-para-animais/",
+      "motivo": "seguridad_vial"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/meio-ambiente/programa-novo-rio-pinheiros-anuncia-resultados/",
+      "motivo": "otro_track_ambiental"
+    },
+    {
+      "id": "https://ciclovivo.com.br/planeta/meio-ambiente/valencia-fornece-urnas-compostaveis-com-mudas-de-arvores/",
+      "motivo": "otro_tema"
+    },
+    {
+      "id": "https://ciclovivo.com.br/sem-categoria/bikes-compartilhadas-sao-opcao-mais-economica-para-trajetos-curtos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/sem-categoria/sobre-lobos-bicicletas-e-qualidade-de-vida/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/sem-categoria/triciclo-movido-a-energia-solar-e-opcao-para-servicos-de-entrega/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/vida-sustentavel/bem-estar/5-cuidados-ao-andar-de-bike-para-evitar-dores-na-coluna/",
+      "motivo": "gestion_sin_problema_ni_solucion"
+    },
+    {
+      "id": "https://ciclovivo.com.br/vida-sustentavel/bem-estar/china-evita-262-mil-mortes-com-expansao-de-veiculos-eletricos/",
+      "motivo": "problema_o_solucion_concreta"
+    },
+    {
+      "id": "https://ciclovivo.com.br/vida-sustentavel/bem-estar/menos-poluicao-favorece-desenvolvimento-pulmonar-infantil/",
+      "motivo": "problema_o_solucion_concreta"
+    }
+  ]
+}
