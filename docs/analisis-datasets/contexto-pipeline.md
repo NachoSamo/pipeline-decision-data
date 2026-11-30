@@ -200,6 +200,13 @@ La v1 (Kaggle, 10/11) clasificó 12.714 notas de residuos en 7 h 14 min sobre 2�
 - **Diseño:** el estándar de la categoría, con Obsidian Graph View y The Pudding como nivel de referencia. No toma nada de la UI del grafo vis.js anterior, que se eliminó junto con `generar_grafo_html_interactivo`.
 - **Honestidad:** la v1 se exporta como no vigente, con sus límites como advertencias visibles. Las cifras del embudo salen de los análisis medidos, no de estimaciones.
 
+### Web en React y grafo de movilidad v2 (30/11/2026)
+
+- **Web en React en `deploy/`** (Vite 8, React 19, TypeScript). La app estática de `Frontend/web/` se migró con el mismo diseño y comportamiento. La v1 se comparó contra la versión estática en escritorio. El deploy lo maneja el equipo.
+- **Grafo de movilidad v2:** nodos = grupos de problemas (151, con 3 notas o más) y soluciones cercanas (377). Aristas = solución cercana a grupo, con peso de similitud. Las categorías son filtro, no nodos. Ubicación y alcance van en el detalle, no como nodos.
+- **Versiones en el selector:** la v1 de residuos se conserva. La vigencia es una etiqueta y no decide qué versión se muestra.
+- **Textos por versión:** el método, las advertencias, la calidad y los rankings salen del JSON de cada versión. La app no tiene copy fijo de un tema.
+
 ### Plan de scraping
 
 Cómo funciona cada script: [scrapping-webs.md](../scrapping-webs.md).

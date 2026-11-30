@@ -6,7 +6,7 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from exportar_web import exportar, validar
+from exportar_web import CAMPOS_META, exportar, validar
 
 RAIZ = Path(__file__).resolve().parent.parent
 V1 = RAIZ / "data" / "resultados" / "v1-residuos" / "no_patrones"
@@ -19,14 +19,14 @@ def test_exporta_v1_y_cumple_contrato():
         validar(contrato)
         assert contrato["meta"]["vigente"] is False
         assert any(n["destacado"] == "vacio" for n in contrato["nodos"])
+        assert contrato["meta"]["textos"]["rankings"], "la v1 debe declarar sus rankings en textos"
         indice = json.loads((Path(tmp) / "index.json").read_text(encoding="utf-8"))
         assert [e["id"] for e in indice] == ["v1-residuos"]
 
 
 def test_validar_rechaza_arista_huerfana():
     malo = {
-        "meta": {k: None for k in ("version", "tema", "vigente", "fecha_analisis",
-                                   "fecha_exportacion", "totales", "advertencias")},
+        "meta": {k: None for k in CAMPOS_META},
         "nodos": [{"id": "P_0", "tipo": "Problema"}],
         "aristas": [{"origen": "P_0", "destino": "NO_EXISTE", "tipo": "CAUSADO_POR"}],
     }

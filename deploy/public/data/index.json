@@ -1,0 +1,18 @@
+[
+  {
+    "id": "v2-movilidad",
+    "version": "v2",
+    "tema": "movilidad",
+    "vigente": true,
+    "fecha": "2026-11-30",
+    "archivo": "v2-movilidad.json"
+  },
+  {
+    "id": "v1-residuos",
+    "version": "v1",
+    "tema": "residuos",
+    "vigente": false,
+    "fecha": "2026-11-10",
+    "archivo": "v1-residuos.json"
+  }
+]

@@ -96,3 +96,17 @@ Límites:
 - El equipo define los criterios que la guía no cubre (tarifas, paros, lanzamientos de producto, aviación, proyectos
   sin aprobar). Si cambian, habría que revisar esas notas.
 - Leer los grupos y los vacíos a mano antes de usarlos como evidencia.
+
+## Parte D: grafo para la web (30/11)
+
+Con [`grafo_movilidad.py`](../../scripts/grafo/grafo_movilidad.py), sobre los grupos y la caché de embeddings de `vacios/`. Escribe [`deploy/public/data/v2-movilidad.json`](../../deploy/public/data/v2-movilidad.json), con el contrato de la web.
+
+- **Nodos:** 151 grupos de problemas (3 notas o más) y 377 soluciones que aparecen en el top 5 de algún grupo. Las categorías no son nodos: son un filtro en la web.
+- **Aristas:** 755 `SOLUCION_CERCANA`, cinco por grupo. El peso es la similitud coseno entre la solución y el centro del grupo, entre 0,52 y 0,78.
+- **Vacíos:** los 21 de la parte C, con halo en el grafo. El recorrido de la web los recorre todos.
+- **Rótulos genéricos:** dos grupos tienen como rótulo un código o el nombre de una categoría: "Deficit_transporte_publico" y "Emisiones y flota obsoleta". Se marcan como rótulo genérico, como ya señalaba el informe.
+- **Calidad:** recall, precisión, kappa, acuerdo de tipo y Jaccard salen de [`gate2-revisado/gate-informe.md`](../../data/resultados/v2-movilidad/gate2-revisado/gate-informe.md), con la referencia de 300 notas. No se escriben a mano. La web muestra los límites de la sección anterior.
+
+Límites: el peso es una similitud de un modelo que la comprime entre 0,59 y 0,78. Sirve para ordenar, no como verdad. Si se regeneran los embeddings, cambian los grupos, los pesos y los vacíos, y hay que volver a correr el generador.
+
+Verificación: `python scripts/grafo/test_grafo_movilidad.py` comprueba 151 grupos, 21 vacíos, 755 aristas con pesos entre 0 y 1, y las cifras de calidad del gate.

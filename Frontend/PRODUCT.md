@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-HTML, CSS y JS estáticos, sin build. El grafo se dibuja con three.js (vía `3d-force-graph`) y los datos llegan como JSON. Deploy en Vercel, con `Frontend/web` como Root Directory. El deploy lo hace el equipo.
+App React con Vite y TypeScript en `deploy/`. El grafo se dibuja con three.js (vía `3d-force-graph`) y los datos llegan como JSON desde `deploy/public/data/`. El deploy lo hace el equipo. La versión estática anterior queda en `Frontend/web/` como referencia.
 
 ## Users
 
@@ -31,13 +31,14 @@ No es un dashboard de un dataset público: es el pipeline propio del equipo, de 
 
 ## Capabilities and Constraints
 
-- Lee `web/data/index.json` y un `<version>-<tema>.json` por versión, con el contrato que genera `Frontend/exportar_web.py`.
-- La versión disponible hoy (v1 de residuos) **no es vigente**: fue un piloto con Qwen 2.5 3B y su ranking tiene ruido. La página tiene que decirlo.
-- Hay versiones futuras pendientes, por ejemplo la v2 de movilidad, que todavía no pasa su gate.
+- Lee `data/index.json` y un `<version>-<tema>.json` por versión, con el contrato que generan `Frontend/exportar_web.py` (v1) y `scripts/grafo/grafo_movilidad.py` (v2).
+- La v2 de movilidad es la **vigente**. La v1 de residuos **no es vigente**: fue un piloto con Qwen 2.5 3B y su ranking tiene ruido. La página tiene que decirlo.
+- La v2 de movilidad pasó su gate con la revisión de Haiku: recall 0,67 y precisión 0,89 contra una referencia armada con el mismo criterio. Las cifras son optimistas, y la página lo dice.
 
 ## Evidence on Hand
 
-- `web/data/v1-residuos.json`: 1.169 nodos y 1.838 aristas. Incluye 409 problemas y 133 soluciones.
+- `data/v1-residuos.json`: 1.169 nodos y 1.838 aristas. Incluye 409 problemas y 133 soluciones.
+- `data/v2-movilidad.json`: 528 nodos y 755 aristas. Incluye 151 grupos, 377 soluciones y 21 vacíos.
 - Los rankings de vacíos, gemas y cuellos de botella.
 - No hay métricas de impacto, usuarios ni testimonios. No inventarlos.
 
