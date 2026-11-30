@@ -6,3 +6,4 @@ data/soluciones/crudo/
 .pytest_cache/
 data/**/*.log
 kaggle/
+.claude

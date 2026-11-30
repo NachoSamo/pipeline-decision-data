@@ -8,7 +8,9 @@ export interface Datos {
   grado: Map<string, number>;
   // Nodos marcados como vacío, en orden de puesto: son el recorrido guiado.
   vacios: Nodo[];
-  categorias: string[];
+  // Categorías por tipo: problema (grupos) y solución (soluciones). Vacías en la v1.
+  categoriasProblema: string[];
+  categoriasSolucion: string[];
 }
 
 export async function cargarIndice(): Promise<EntradaIndice[]> {
@@ -22,6 +24,8 @@ export async function cargarDataset(archivo: string): Promise<Datos> {
   if (!r.ok) throw new Error(`${archivo}: ${r.status}`);
   return preparar((await r.json()) as Contrato);
 }
+
+const ordenar = (s: Set<string>) => [...s].sort((a, b) => a.localeCompare(b, 'es'));
 
 export function preparar(contrato: Contrato): Datos {
   const porId = new Map<string, Nodo>();
@@ -40,15 +44,21 @@ export function preparar(contrato: Contrato): Datos {
     grado.set(a.origen, (grado.get(a.origen) ?? 0) + 1);
     grado.set(a.destino, (grado.get(a.destino) ?? 0) + 1);
   }
-  const categorias = new Set<string>();
+  const problema = new Set<string>();
+  const solucion = new Set<string>();
   for (const n of contrato.nodos) {
     if (!grado.has(n.id)) grado.set(n.id, 0);
-    n.categorias?.forEach((c) => categorias.add(c));
+    n.categorias_problema?.forEach((c) => problema.add(c));
+    n.categorias_solucion?.forEach((c) => solucion.add(c));
   }
   const limite = contrato.meta.textos.recorrido_vacios ?? Infinity;
   const vacios = contrato.nodos
     .filter((n) => n.destacado === 'vacio')
     .sort((a, b) => (a.puesto ?? 0) - (b.puesto ?? 0))
     .slice(0, limite);
-  return { contrato, porId, vecinos, grado, vacios, categorias: [...categorias].sort((a, b) => a.localeCompare(b, 'es')) };
+  return {
+    contrato, porId, vecinos, grado, vacios,
+    categoriasProblema: ordenar(problema),
+    categoriasSolucion: ordenar(solucion),
+  };
 }

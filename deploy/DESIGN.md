@@ -97,15 +97,6 @@ components:
   boton-primario-activo:
     backgroundColor: "{colors.panel-alto}"
     textColor: "{colors.problema}"
-  buscador:
-    backgroundColor: "{colors.panel}"
-    textColor: "{colors.texto}"
-    rounded: "{rounded.panel}"
-    padding: "9px 12px 9px 34px"
-  pastilla-estado:
-    textColor: "{colors.causa}"
-    rounded: "{rounded.pastilla}"
-    padding: "4px 9px"
   panel-detalle:
     backgroundColor: "{colors.panel}"
     textColor: "{colors.texto}"
@@ -144,7 +135,7 @@ Es el estándar de la categoría ejecutado sin ironía: grafo con terminación d
 Neutros fríos de baja luminancia y una paleta categórica saturada que solo vive en los datos.
 
 ### Primary
-- **Coral Problema** (problema): nodos de tipo problema, vacíos de solución, la pastilla de error de carga y el único botón primario ("Recorrer vacíos"). Sobre coral, el texto va en **Tinta sobre Coral** (tinta-sobre-coral); al pasar el puntero, **Coral Claro** (problema-hover).
+- **Coral Problema** (problema): nodos de tipo problema, vacíos de solución, la pastilla de error de carga y el único botón primario ("Recorrer vacíos", solo en el celular). Sobre coral, el texto va en **Tinta sobre Coral** (tinta-sobre-coral); al pasar el puntero, **Coral Claro** (problema-hover).
 
 ### Secondary
 - **Menta Solución** (solucion): nodos de solución, gemas ocultas, aristas MITIGA_POTENCIALMENTE y sus partículas, enlaces, aro de foco, selección de texto (al 35 %) y la pastilla "vigente". Es el acento de interacción del sistema.
@@ -158,7 +149,7 @@ Neutros fríos de baja luminancia y una paleta categórica saturada que solo viv
 ### Neutral
 - **Fondo Nocturno** (fondo): página, lienzo del grafo y viñeta superior e inferior de la escena.
 - **Panel** (panel) y **Panel Alto** (panel-alto): superficies de controles, y hover de filas y desplegables.
-- **Fila Activa** (fila-activa): opción elegida o con hover en los resultados del buscador.
+- **Fila Activa** (fila-activa): opción elegida o con hover en las listas de vecinos.
 - **Borde** (borde): todas las líneas de 1 px; **Borde Hover** (borde-hover) al pasar sobre campos y botones.
 - **Texto** (texto), **Texto Ensayo** (texto-ensayo), **Texto 2** (texto-2) y **Texto 3** (texto-3): de mayor a menor jerarquía. Texto 3 es el mínimo para leyendas, conteos y placeholders.
 - **Arista Activa** (arista-activa): aristas de la selección que no son de mitigación.
@@ -197,11 +188,13 @@ La escena del grafo ocupa 100svh (mínimo 560px). El lienzo 3D va de borde a bor
 
 Dos viñetas en degradado de Fondo Nocturno (220px arriba, 120px abajo, al 85 %) garantizan la lectura del texto sobre el grafo.
 
-**Encuadre con view offset.** La cámara corre el centro óptico para que el nodo enfocado caiga en el área libre: en escritorio, 40px a la derecha cuando hay selección; en el celular, -10 % del alto sin selección y +16 % con la hoja abierta. El offset se reaplica en cada cuadro porque la librería lo borra.
+**Columna de vacíos.** En escritorio la columna derecha (360px) va de la cabecera al borde inferior. Sin selección lista los vacíos: número en mono, título breve en 15px 500 y demanda/oferta en mono 11,5px. Con selección muestra el detalle, con «Vacíos» y anterior/siguiente arriba.
 
-**Celular (900px o menos).** Una columna, en orden dataset, titular, riel y barra; relleno de 16px y gap de 12px. La escena baja a 86svh (mínimo 620px) para que asome el ensayo y se pueda scrollear, ya que arrastrar sobre el grafo lo gira. La viñeta superior se vuelve opaca hasta 230px. Los filtros por tipo y "Descargar imagen" se ocultan; los botones de acción se reparten el ancho. Con una selección, titular, riel y leyenda se ocultan y el detalle sube como hoja inferior. El grafo usa menos resolución por nodo y no muestra partículas.
+**Encuadre en el área libre.** La esfera se centra en el espacio que no tapan riel, título, barra y columna de vacíos, y la cámara se aleja hasta que entra entera (mínimo 3,2 radios, para que no se deforme). El view offset se reaplica en cada cuadro porque la librería lo borra.
 
-**Ensayo.** Columna de 68ch centrada, relleno de 96px arriba y 64px abajo, 112px entre secciones (64px y 80px en el celular). Los rankings se abren a 1120px en tres columnas con gap de 40px, y pasan a una en el celular.
+**Celular (900px o menos).** Una columna, en orden dataset, titular, riel, recorrido y barra; relleno de 16px y gap de 12px. La escena baja a 86svh (mínimo 620px) para que asome el ensayo y se pueda scrollear, ya que arrastrar sobre el grafo lo gira. La viñeta superior se vuelve opaca hasta 230px. Los filtros se ocultan; el recorrido de vacíos queda a la derecha, sobre la barra. Con una selección, titular, riel y leyenda se ocultan y el detalle sube como hoja encima del recorrido. El grafo usa menos resolución por nodo y no muestra partículas.
+
+**Ensayo.** Columna de 68ch centrada, relleno de 96px arriba y 64px abajo, 112px entre secciones (64px y 80px en el celular). Los rankings se abren a 1120px en tantas columnas como rankings (mínimo 300px cada una) con gap de 40px; el valor va debajo del título. Pasan a una columna en el celular.
 
 **Ritmo.** Pasos de 4, 8, 12, 16 y 24px en la interfaz; 56px antes de cada subtítulo del ensayo.
 
@@ -210,7 +203,6 @@ Dos viñetas en degradado de Fondo Nocturno (220px arriba, 120px abajo, al 85 %)
 Híbrido: la profundidad principal es la del propio espacio 3D y la translucidez de los paneles sobre él. Las superficies de interfaz son planas, con borde de 1px. Solo dos piezas flotantes llevan sombra difusa: el desplegable del buscador y el panel de detalle.
 
 ### Shadow Vocabulary
-- **Desplegable** (`box-shadow: 0 12px 32px rgb(0 0 0 / 0.45)`): resultados del buscador.
 - **Panel flotante** (`box-shadow: 0 16px 40px rgb(0 0 0 / 0.4)`): panel de detalle sobre el grafo.
 
 ### Named Rules
@@ -230,8 +222,6 @@ Neutros y discretos; solo uno lleva color.
 - **Ícono:** 30 a 32px cuadrados; el de cerrar no tiene borde y toma Panel Alto al pasar.
 - **Focus:** contorno de 2px en Menta Solución con 2px de separación.
 
-### Chips
-- **Pastilla de estado:** 12px 500, relleno 4px 9px, radio 999px. El borde va al 40 % y el fondo al 10 % del tono: Ámbar Causa para "no vigente", Menta Solución para "vigente".
 
 ### Cards / Containers
 - **Corner Style:** 8px.
@@ -241,12 +231,12 @@ Neutros y discretos; solo uno lleva color.
 - **Internal Padding:** 18px en el detalle; 14px 16px en las tarjetas de límites, con un rombo ámbar de contorno a la izquierda.
 
 ### Inputs / Fields
-- **Style:** fondo Panel, borde de 1px, radio 8px, 13 a 14px. El buscador lleva una lupa SVG en Texto 3 a la izquierda; el selector, una flecha SVG en Texto 2.
+- **Style:** fondo Panel, borde de 1px, radio 8px, 13 a 14px. El selector lleva una flecha SVG en Texto 2.
 - **Focus:** contorno de 2px en Menta Solución. Al pasar, Borde Hover.
 
 ### Navigation
 - **Riel de filtros:** filas de 7px 8px y radio 6px, con punto de color, nombre y conteo en mono. Apagado: texto en Texto 3 y punto hueco.
-- **Listas de vecinos y resultados:** filas de 13px con punto de tipo y relación en 11px Texto 3 alineada a la derecha.
+- **Listas de vecinos:** filas de 13px con punto de tipo y relación en 11px Texto 3 alineada a la derecha.
 - **Enlace "Cómo lo hicimos":** 14px 500 en Texto, pasa a Menta al hacer hover; la flecha baja 2px con la curva de salida.
 
 ### Panel de detalle

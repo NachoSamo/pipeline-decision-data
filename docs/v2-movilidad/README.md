@@ -101,9 +101,13 @@ Límites:
 
 Con [`grafo_movilidad.py`](../../scripts/grafo/grafo_movilidad.py), sobre los grupos y la caché de embeddings de `vacios/`. Escribe [`deploy/public/data/v2-movilidad.json`](../../deploy/public/data/v2-movilidad.json), con el contrato de la web.
 
-- **Nodos:** 151 grupos de problemas (3 notas o más) y 377 soluciones que aparecen en el top 5 de algún grupo. Las categorías no son nodos: son un filtro en la web.
+- **Nodos:** 151 grupos de problemas (3 notas o más) y 377 soluciones que aparecen en el top 5 de algún grupo. Las categorías no son nodos: los grupos llevan `categorias_problema` y las soluciones `categorias_solucion`, y la web las filtra por separado.
 - **Aristas:** 755 `SOLUCION_CERCANA`, cinco por grupo. El peso es la similitud coseno entre la solución y el centro del grupo, entre 0,52 y 0,78.
 - **Vacíos:** los 21 de la parte C, con halo en el grafo. El recorrido de la web los recorre todos.
+- **Esfera:** las posiciones las calcula [`posicionar_esfera.py`](../../scripts/grafo/posicionar_esfera.py). Primero toma la dirección espectral de cada nodo (eigenvectores 2 a 4 del Laplaciano normalizado, por componente conexa; los componentes de 6 nodos se centran en direcciones propias). Después asigna esas direcciones a 528 puntos repartidos parejo sobre la esfera (Fibonacci), con una asignación óptima (`scipy.optimize.linear_sum_assignment`). La esfera queda llena y los vecinos espectrales quedan cerca. Las posiciones se guardan en cada nodo (`pos`).
+- **Títulos breves:** los 33 grupos que aparecen en los rankings tienen un título de 3 a 7 palabras escrito a mano ([`titulos_breves_movilidad.json`](../../scripts/grafo/titulos_breves_movilidad.json)). La web lo usa en la lista de vacíos y en los rankings; el título completo queda en el detalle. El generador falla si falta uno.
+- **Advertencias:** la web de la v2 muestra una sola: «Los vacíos son relativos a estas notas…». Los demás límites siguen en este documento.
+- **Títulos traducidos:** tres grupos tienen como título un texto en portugués (G_43, G_135 y G_270). Se traducen con [`traducciones_movilidad.json`](../../scripts/grafo/traducciones_movilidad.json), y el generador falla si alguna traducción no se aplica. El `informe.md` de `vacios/` no cambia: es el reporte crudo.
 - **Rótulos genéricos:** dos grupos tienen como rótulo un código o el nombre de una categoría: "Deficit_transporte_publico" y "Emisiones y flota obsoleta". Se marcan como rótulo genérico, como ya señalaba el informe.
 - **Calidad:** recall, precisión, kappa, acuerdo de tipo y Jaccard salen de [`gate2-revisado/gate-informe.md`](../../data/resultados/v2-movilidad/gate2-revisado/gate-informe.md), con la referencia de 300 notas. No se escriben a mano. La web muestra los límites de la sección anterior.
 

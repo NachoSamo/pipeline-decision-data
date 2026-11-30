@@ -39,7 +39,6 @@ TEXTOS_V1 = {
     "titulo": "Lo que los medios cuentan sobre la basura",
     "titulo_acento": "hecho grafo.",
     "bajada": "{problemas} problemas y {soluciones} soluciones sacadas de notas de medios, unidas por categoría, causa, actor y similitud. Tocá un nodo.",
-    "intro": "Somos un equipo de la hackathon Hack to the Future, en la Córdoba Tech Week 2026. Antes de elegir qué problema resolver, quisimos saber qué problemas se repiten. Leímos lo que publican los medios sobre residuos y lo convertimos en algo que se puede recorrer.",
     "secciones": [
         {
             "titulo": "De texto a vecindad",

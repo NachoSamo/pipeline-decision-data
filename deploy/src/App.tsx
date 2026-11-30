@@ -1,6 +1,11 @@
 import { useEffect, useState } from 'react';
-import Visor from './Visor';
+import PaginaGrafo from './paginas/PaginaGrafo';
+import Metodo from './paginas/Metodo';
+import Rankings from './paginas/Rankings';
+import Cabecera from './Cabecera';
 import { cargarDataset, cargarIndice, type Datos } from './datos/cargar';
+import { usePagina } from './lib/ruta';
+import { fechaCorta, nf } from './lib/presentacion';
 import type { EntradaIndice } from './types/contrato';
 
 export default function App() {
@@ -8,6 +13,7 @@ export default function App() {
   const [ds, setDs] = useState('');
   const [datos, setDatos] = useState<Datos | null>(null);
   const [error, setError] = useState(false);
+  const pagina = usePagina();
 
   // Índice de versiones y la elegida: la del parámetro ?ds, o la primera (la vigente).
   useEffect(() => {
@@ -33,6 +39,11 @@ export default function App() {
     return () => { cancelado = true; };
   }, [indice, ds]);
 
+  // Al cambiar de página, la vista arranca arriba.
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pagina]);
+
   const cambiarDs = (id: string) => {
     const u = new URL(location.href);
     u.searchParams.set('ds', id);
@@ -56,13 +67,29 @@ export default function App() {
       </section>
     );
   }
+
+  const { contrato } = datos;
+  const { meta } = contrato;
+  if (pagina === 'grafo') {
+    return (
+      <PaginaGrafo
+        key={`${meta.version}-${meta.tema}`}
+        datos={datos}
+        indice={indice}
+        ds={ds}
+        onCambiarDs={cambiarDs}
+      />
+    );
+  }
+
   return (
-    <Visor
-      key={`${datos.contrato.meta.version}-${datos.contrato.meta.tema}`}
-      datos={datos}
-      indice={indice}
-      ds={ds}
-      onCambiarDs={cambiarDs}
-    />
+    <>
+      <Cabecera indice={indice} ds={ds} onCambiarDs={cambiarDs} pagina={pagina} />
+      {pagina === 'metodo' ? <Metodo contrato={contrato} /> : <Rankings contrato={contrato} datos={datos} />}
+      <footer className="pie">
+        <p><strong>{meta.textos.pie}</strong></p>
+        <p>{`Análisis del ${fechaCorta(meta.fecha_analisis)} · datos exportados el ${fechaCorta(meta.fecha_exportacion)} · ${nf.format(contrato.nodos.length)} nodos`}</p>
+      </footer>
+    </>
   );
 }

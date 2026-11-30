@@ -6,12 +6,34 @@ interface Props {
   tipos: { tipo: string; cuenta: number }[];
   activos: Set<string>;
   onToggleTipo: (tipo: string) => void;
-  categorias: string[];
-  categoriasActivas: Set<string>;
-  onToggleCategoria: (c: string) => void;
+  categoriasProblema: string[];
+  categoriasSolucion: string[];
+  problema: string; // '' = todas
+  solucion: string;
+  onProblema: (c: string) => void;
+  onSolucion: (c: string) => void;
 }
 
-export default function Filtros({ tipos, activos, onToggleTipo, categorias, categoriasActivas, onToggleCategoria }: Props) {
+function Selector({ id, titulo, lista, valor, onCambio }: {
+  id: string; titulo: string; lista: string[]; valor: string; onCambio: (c: string) => void;
+}) {
+  if (!lista.length) return null;
+  return (
+    <label className="selector-categoria" htmlFor={id}>
+      <span>{titulo}</span>
+      <select id={id} value={valor} onChange={(e) => onCambio(e.target.value)}>
+        <option value="">Todas</option>
+        {lista.map((c) => <option key={c} value={c}>{c}</option>)}
+      </select>
+    </label>
+  );
+}
+
+export default function Filtros({
+  tipos, activos, onToggleTipo, categoriasProblema, categoriasSolucion,
+  problema, solucion, onProblema, onSolucion,
+}: Props) {
+  const hayCategorias = categoriasProblema.length > 0 || categoriasSolucion.length > 0;
   return (
     <>
       <fieldset className="filtros">
@@ -25,16 +47,11 @@ export default function Filtros({ tipos, activos, onToggleTipo, categorias, cate
           </label>
         ))}
       </fieldset>
-      {categorias.length > 0 && (
-        <fieldset className="filtros">
+      {hayCategorias && (
+        <fieldset className="filtros categorias">
           <legend>Categoría</legend>
-          <p className="col-nota">Sin marcar ninguna se ven todas.</p>
-          {categorias.map((c) => (
-            <label key={c} className="filtro">
-              <input type="checkbox" value={c} checked={categoriasActivas.has(c)} onChange={() => onToggleCategoria(c)} />
-              <span className="nombre">{c}</span>
-            </label>
-          ))}
+          <Selector id="cat-problema" titulo="De problema" lista={categoriasProblema} valor={problema} onCambio={onProblema} />
+          <Selector id="cat-solucion" titulo="De solución" lista={categoriasSolucion} valor={solucion} onCambio={onSolucion} />
         </fieldset>
       )}
     </>

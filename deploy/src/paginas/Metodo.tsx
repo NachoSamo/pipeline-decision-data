@@ -1,13 +1,14 @@
 import { Fragment, useEffect, useRef, type CSSProperties, type ReactNode } from 'react';
-import type { Datos } from '../datos/cargar';
-import type { Contrato, DefinicionRanking, FilaRanking, Formula, Paso } from '../types/contrato';
-import { humanizar, nf, nf2, sinMovimiento } from '../lib/presentacion';
+import type { Contrato, Formula, Paso } from '../types/contrato';
+import { nf, sinMovimiento } from '../lib/presentacion';
 
-interface Props {
-  contrato: Contrato;
-  datos: Datos;
-  onVerNodo: (id: string) => void;
-}
+// Texto del proyecto, igual en todas las versiones: qué se buscaba y de dónde salió la idea.
+const OBJETIVO = [
+  'Encontrar problemas de movilidad que se repiten en los medios y casi no tienen soluciones publicadas, para decidir cuál vale la pena abordar.',
+];
+const ORIGEN = [
+  'Nos faltaba conocimiento sobre las problemáticas de cada vertical, y nos dio curiosidad. La idea viene del video «Idea Plotter», de @re_skob: convierte 189.495 juegos de Steam en un mapa de significado para encontrar zonas vacías. Queremos llevar ese enfoque a problemas reales, aunque no necesariamente con el mismo método.',
+];
 
 // El texto del método puede llevar <em>…</em> para el énfasis. Se parte en vez de usar innerHTML.
 function conEnfasis(texto: string): ReactNode[] {
@@ -19,16 +20,6 @@ function conEnfasis(texto: string): ReactNode[] {
 }
 
 const decimal = (n: number) => n.toLocaleString('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-
-function valorRanking(formato: DefinicionRanking['formato'], f: FilaRanking): string {
-  switch (formato) {
-    case 'gap': return nf2.format(Number(f.gap_score));
-    case 'gema': return nf2.format(Number(f.score_gema_oculta));
-    case 'cuello': return `${f.problemas_que_la_padecen} / ${f.soluciones_que_la_mitigan}`;
-    case 'vacio': return `${f.demanda} de demanda · ${f.oferta_propia} de oferta`;
-    case 'demanda': return `${f.demanda} de demanda`;
-  }
-}
 
 function Embudo({ pasos, fuente }: { pasos: Paso[]; fuente: string }) {
   const ref = useRef<HTMLOListElement>(null);
@@ -76,22 +67,23 @@ function Formulas({ formulas }: { formulas: Formula[] }) {
   );
 }
 
-export default function Ensayo({ contrato, datos, onVerNodo }: Props) {
-  const { meta, rankings } = contrato;
+export default function Metodo({ contrato }: { contrato: Contrato }) {
+  const { meta } = contrato;
   const t = meta.textos;
   const cal = meta.calidad;
   const adv = meta.advertencias.length ? meta.advertencias : ['Esta versión no declara límites conocidos. Eso no quiere decir que no los tenga.'];
 
-  const irA = (id: string) => {
-    document.querySelector('.escena')?.scrollIntoView({ behavior: sinMovimiento ? 'auto' : 'smooth' });
-    setTimeout(() => onVerNodo(id), sinMovimiento ? 0 : 500);
-  };
-
   return (
     <main className="ensayo">
+      <section aria-labelledby="objetivo-titulo">
+        <h2 id="objetivo-titulo">Objetivo</h2>
+        {OBJETIVO.map((p) => <p key={p} className="entrada">{p}</p>)}
+        <h3>De dónde surgió</h3>
+        {ORIGEN.map((p) => <p key={p}>{p}</p>)}
+      </section>
+
       <article id="metodo">
         <h2>Cómo lo hicimos</h2>
-        <p className="entrada">{t.intro}</p>
 
         <h3>Del archivo al grafo, paso a paso</h3>
         <p>Cada barra es una etapa del pipeline. El largo es proporcional a lo que queda, sin escala logarítmica: así se ve cuánto se pierde en el camino.</p>
@@ -126,36 +118,6 @@ export default function Ensayo({ contrato, datos, onVerNodo }: Props) {
         <ul>
           {adv.map((a) => <li key={a}>{a}</li>)}
         </ul>
-      </section>
-
-      <section id="rankings" aria-labelledby="rankings-titulo">
-        <h2 id="rankings-titulo">Rankings</h2>
-        <p>La versión en texto del grafo. Cada fila lo enfoca arriba.</p>
-        <div className="rankings">
-          {t.rankings.map((def) => {
-            const filas = (rankings[def.clave] ?? []).slice(0, 10);
-            return (
-              <div key={def.clave}>
-                <h3><span className="punto" style={{ '--c': `var(--${def.color})` } as CSSProperties} />{def.titulo}</h3>
-                {def.nota && <p className="col-nota">{def.nota}</p>}
-                <ol>
-                  {filas.map((f) => {
-                    const n = datos.porId.get(f.nodo_id);
-                    if (!n) return null;
-                    return (
-                      <li key={f.nodo_id}>
-                        <button type="button" onClick={() => irA(n.id)}>
-                          <span>{humanizar(n.etiqueta)}</span>
-                          <span className="valor">{valorRanking(def.formato, f)}</span>
-                        </button>
-                      </li>
-                    );
-                  })}
-                </ol>
-              </div>
-            );
-          })}
-        </div>
       </section>
     </main>
   );

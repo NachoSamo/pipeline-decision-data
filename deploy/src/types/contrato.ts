@@ -16,8 +16,11 @@ export interface Nodo {
   destacado: Destacado | null;
   puesto: number | null;
   score: number | null;
-  // Solo en la v2 de movilidad.
-  categorias?: string[];
+  // Posición en la esfera (scripts/grafo/posicionar_esfera.py).
+  pos?: [number, number, number];
+  // Solo en la v2 de movilidad: categorías de problema (grupos) y de solución (soluciones).
+  categorias_problema?: string[];
+  categorias_solucion?: string[];
   ubicaciones?: string[];
   notas?: number;
   demanda?: number;
@@ -25,6 +28,8 @@ export interface Nodo {
   alcance?: string;
   alcance_demanda?: Record<string, number>;
   generico?: boolean;
+  // Título corto escrito a mano para listas y rankings (solo grupos de la v2 que aparecen en rankings).
+  titulo_breve?: string | null;
 }
 
 export interface Arista {
@@ -68,7 +73,6 @@ export interface Textos {
   titulo: string;
   titulo_acento: string;
   bajada: string;
-  intro: string;
   secciones: Seccion[];
   rankings: DefinicionRanking[];
   pie: string;

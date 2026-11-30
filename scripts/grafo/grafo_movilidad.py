@@ -51,6 +51,12 @@ CAT_SOLUCION = {
 }
 NOMBRES_CATEGORIA = {n.lower() for n in [*CAT_PROBLEMA.values(), *CAT_SOLUCION.values()]}
 
+# Títulos de grupo que salen en portugués, con su traducción revisada. Cada clave tiene que aparecer en
+# el build: si no, falla (así una regeneración no deja un título sin traducir sin avisar).
+# Títulos breves (3 a 7 palabras) para los grupos que aparecen en los rankings, escritos a mano.
+TITULOS_BREVES = json.loads((Path(__file__).resolve().parent / "titulos_breves_movilidad.json").read_text(encoding="utf-8"))
+TRADUCCIONES = json.loads((Path(__file__).resolve().parent / "traducciones_movilidad.json").read_text(encoding="utf-8"))
+
 
 def fmt(n) -> str:
     """Número con separador de miles en español: 23203 -> 23.203."""
@@ -110,6 +116,14 @@ def build() -> dict:
 
     nodos, aristas, cats_usadas = [], [], set()
     solucion_ids = set()
+    traducidas = set()
+
+    def traducir(original: str) -> str:
+        if original in TRADUCCIONES:
+            traducidas.add(original)
+            return TRADUCCIONES[original]
+        return original
+
     orden_vacios = {}
     for _, g in grupos[grupos["vacio"]].sort_values("demanda", ascending=False).iterrows():
         orden_vacios[int(g["grupo"])] = len(orden_vacios) + 1
@@ -125,18 +139,18 @@ def build() -> dict:
         sub = prob.iloc[idx]
         cats = [CAT_PROBLEMA.get(c, c) for c, _ in Counter(c for l in sub["categorias_problema"] for c in lista(l)).most_common()]
         ubic = [u for u, _ in Counter(sub["ubicacion"].dropna()).most_common(5)]  # las 5 más frecuentes
-        etiqueta = g["problema_tipo"]
-        generico = "_" in etiqueta or etiqueta.strip().lower() in NOMBRES_CATEGORIA
+        original = g["problema_tipo"]
+        generico = "_" in original or original.strip().lower() in NOMBRES_CATEGORIA
         cats_usadas.update(cats)
         nodos.append({
-            "id": f"G_{gid}", "tipo": "Grupo", "etiqueta": etiqueta, "descripcion": "",
+            "id": f"G_{gid}", "tipo": "Grupo", "etiqueta": traducir(original), "descripcion": "",
             "categoria": cats[0] if cats else "", "ubicacion": ubic[0] if ubic else "",
             "fuente": "", "fecha": "", "url_fuente": "",
             "destacado": "vacio" if g["vacio"] else None,
             "puesto": orden_vacios.get(gid), "score": int(g["demanda"] - g["oferta_propia"]),
             "notas": int(g["notas"]), "demanda": int(g["demanda"]), "oferta_propia": int(g["oferta_propia"]),
-            "alcance_demanda": dict(g["alcance_demanda"]), "categorias": cats, "ubicaciones": ubic,
-            "generico": generico,
+            "alcance_demanda": dict(g["alcance_demanda"]), "categorias_problema": cats, "ubicaciones": ubic,
+            "generico": generico, "titulo_breve": TITULOS_BREVES.get(f"G_{gid}"),
         })
         for j in top:
             solucion_ids.add(int(j))
@@ -154,13 +168,17 @@ def build() -> dict:
             "fuente": texto(s["fuente"]), "fecha": fecha_iso(s["fecha"]),
             "url_fuente": url if url.startswith("http") else "",
             "destacado": None, "puesto": None, "score": None,
-            "alcance": texto(s["alcance"]), "categorias": cats, "ubicaciones": [texto(s["ubicacion"])] if texto(s["ubicacion"]) else [],
+            "alcance": texto(s["alcance"]), "categorias_solucion": cats,
+            "ubicaciones": [texto(s["ubicacion"])] if texto(s["ubicacion"]) else [],
             "generico": False,
         })
 
     def fila_ranking(g):
+        clave = f"G_{int(g['grupo'])}"
+        assert clave in TITULOS_BREVES, f"falta el título breve de {clave} en titulos_breves_movilidad.json"
         return {
-            "nodo_id": f"G_{int(g['grupo'])}", "titulo": g["problema_tipo"], "notas": int(g["notas"]),
+            "titulo_breve": TITULOS_BREVES[clave],
+            "nodo_id": f"G_{int(g['grupo'])}", "titulo": traducir(g["problema_tipo"]), "notas": int(g["notas"]),
             "demanda": int(g["demanda"]), "oferta_propia": int(g["oferta_propia"]),
             "sim_solucion_max": round(float(g["sim_solucion_max"]), 4),
             "solucion_mas_proxima": g["soluciones_cercanas"][0],
@@ -193,12 +211,6 @@ def build() -> dict:
             },
             "calidad": calidad,
             "advertencias": [
-                f"Recall de {str(calidad['recall']).replace('.', ',')}: se pierde un tercio de las notas relevantes de la referencia. Una causa probable es que el cuerpo se cortó a 2.000 caracteres, contra 6.000 en la referencia.",
-                "Criterio disperso entre lotes: algunos lotes contaron lanzamientos de autos y productos como solución y otros no. Tarifas, paros, anuncios, aviación y proyectos sin aprobar no tienen una regla fija.",
-                "Los umbrales (distancia 0,35 y 3 notas mínimas) son decisiones. Si cambian, cambian los grupos y los vacíos.",
-                "La similitud no separa bien: con este modelo queda entre 0,59 y 0,78 en todos los grupos. Sirve para ordenar, no como umbral.",
-                "Grupos genéricos: a veces Qwen escribió el nombre de la categoría como problema. Esos grupos son grandes y casi todo es oferta; se marcan con «rótulo genérico».",
-                "Desbalance de fuentes: el dataset de soluciones viene de medios especializados, y eso empuja la oferta hacia arriba.",
                 "Los vacíos son relativos a estas notas, no un mapa del mercado. Hay que leerlos a mano antes de usarlos como evidencia.",
             ],
             "recorrido": {
@@ -219,10 +231,9 @@ def build() -> dict:
                 ],
             },
             "textos": {
-                "titulo": "Lo que los medios cuentan sobre la movilidad",
-                "titulo_acento": "hecho grafo.",
+                "titulo": "Lo que los medios cuentan sobre movilidad",
+                "titulo_acento": "",
                 "bajada": "Notas periodísticas de Córdoba, Argentina y la región, clasificadas con un modelo de lenguaje, agrupadas por problema y unidas con las soluciones más parecidas.",
-                "intro": "Somos un equipo de la hackathon Hack to the Future, en la Córdoba Tech Week 2026. Leímos cómo los medios describen los problemas de movilidad y qué soluciones publican para cada uno, y miramos dónde no hay ninguna que se parezca.",
                 "secciones": [
                     {
                         "titulo": "De problema a grupo",
@@ -260,6 +271,11 @@ def build() -> dict:
         "rankings": rankings,
     }
     contrato["meta"]["totales"]["categorias_con_datos"] = sorted(cats_usadas)
+    ids_grupo = {n["id"] for n in nodos if n["tipo"] == "Grupo"}
+    desconocidos = set(TITULOS_BREVES) - ids_grupo
+    assert not desconocidos, f"títulos breves de grupos que no existen: {sorted(desconocidos)}"
+    sin_usar = set(TRADUCCIONES) - traducidas
+    assert not sin_usar, f"traducciones que no se aplicaron: {sorted(sin_usar)}"
     validar(contrato)
     return contrato
 

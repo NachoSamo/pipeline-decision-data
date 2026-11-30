@@ -207,7 +207,19 @@ La v1 (Kaggle, 10/11) clasificó 12.714 notas de residuos en 7 h 14 min sobre 2�
 - **Versiones en el selector:** la v1 de residuos se conserva. La vigencia es una etiqueta y no decide qué versión se muestra.
 - **Textos por versión:** el método, las advertencias, la calidad y los rankings salen del JSON de cada versión. La app no tiene copy fijo de un tema.
 
-### Plan de scraping
+### Ajustes de la web: páginas, esfera y filtros (30/11/2026)
+
+- **Páginas por hash:** el grafo (`#/`), el método con el objetivo (`#/metodo`) y los rankings (`#/rankings`). El deploy sigue siendo estático, sin reescribir rutas.
+- **Quitado:** el buscador de texto libre, las etiquetas de versión ("v2 · vigente", "v1 · no vigente") y el botón "Descargar imagen".
+- **Filtros separados:** categorías de problema (grupos) y de solución (soluciones). Cada filtro afecta solo su tipo de nodo.
+- **Esfera:** las direcciones espectrales (eigenvectores 2 a 4 del Laplaciano normalizado) se asignan a puntos repartidos parejo sobre la esfera, con una asignación óptima. La esfera queda llena y los vecinos espectrales quedan cerca. Sin esa asignación la forma era un arco, que no servía para la foto.
+- **Columna de vacíos:** en escritorio, la columna derecha lista los vacíos con su título breve; con un nodo elegido muestra el detalle, con «Vacíos» para volver y anterior/siguiente. En celular queda la barra «Recorrer vacíos».
+- **Categorías:** un selector simple por tipo (problema y solución), con la opción «Todas».
+- **v2:** título «Lo que los medios cuentan sobre movilidad», sin remate. Una sola advertencia visible (los vacíos son relativos). Títulos breves escritos a mano para los rankings.
+- **Traducción:** los tres títulos de vacíos de movilidad que estaban en portugués salen en español (tabla revisada en `scripts/grafo/traducciones_movilidad.json`). Pendiente: la v1 tiene dos títulos en inglés, y los textos de las soluciones en portugués o inglés que aparecen en el detalle de los grupos.
+- **Intro:** se quitó el párrafo de introducción de la v1 y de la v2.
+
+
 
 Cómo funciona cada script: [scrapping-webs.md](../scrapping-webs.md).
 

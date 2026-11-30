@@ -50,7 +50,9 @@ export default function Detalle({ n, datos, onSeleccionar, onCerrar }: Props) {
           <dl className="detalle-datos">
             <dt>Tipo</dt>
             <dd><span className="punto" style={{ '--c': tipo.color } as CSSProperties} />{tipo.singular}</dd>
-            {n.categorias?.length ? <><dt>Categorías</dt><dd>{n.categorias.join(', ')}</dd></> : n.categoria && <><dt>Categoría</dt><dd>{humanizar(n.categoria)}</dd></>}
+            {n.categorias_problema?.length ? <><dt>Categorías de problema</dt><dd>{n.categorias_problema.join(', ')}</dd></> : null}
+            {n.categorias_solucion?.length ? <><dt>Categorías de solución</dt><dd>{n.categorias_solucion.join(', ')}</dd></> : null}
+            {!n.categorias_problema?.length && !n.categorias_solucion?.length && n.categoria && <><dt>Categoría</dt><dd>{humanizar(n.categoria)}</dd></>}
             {lugar && <><dt>Lugar</dt><dd>{lugar}</dd></>}
             {n.notas != null && <><dt>Notas</dt><dd>{nf.format(n.notas)}</dd></>}
             {n.demanda != null && <><dt>Demanda</dt><dd>{nf.format(n.demanda)}</dd></>}
