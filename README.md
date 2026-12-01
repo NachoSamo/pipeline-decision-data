@@ -379,8 +379,8 @@ notas[notas["tracks"].map(lambda t: "agro" in t)]
 │   └── segunda-pasada/                              Prompt, piloto y respuestas de los 95 lotes (los lotes, fuera de Git)
 ├── kaggle/movilidad-v2/                             Paquete para subir a Kaggle, fuera de Git
 ├── linkedin/
-│   ├── carrusel.html                                Carrusel de 7 láminas (1080 × 1350) con three.js y 3 estilos; cada lámina se descarga en PNG
-│   └── datos.js                                     Grafo v2 de movilidad y noticias únicas por medio, exportados el 30/11/2026
+│   ├── carrusel.html                                Carrusel de 6 láminas (1080 × 1350) con three.js y 3 estilos; cada lámina se descarga en PNG
+│   └── datos.js                                     Noticias únicas por medio, exportadas el 30/11/2026
 ├── notebooks/
 │   ├── kaggle_movilidad_v2.ipynb                    Clasificación v2 de movilidad con vLLM en Kaggle, corrida el 28/11
 │   └── visualizacion_no_patrones.ipynb              Tablero de no-patrones de la v1 de residuos

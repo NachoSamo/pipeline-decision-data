@@ -7,3 +7,4 @@ data/soluciones/crudo/
 data/**/*.log
 kaggle/
 .claude
+.linkedin
