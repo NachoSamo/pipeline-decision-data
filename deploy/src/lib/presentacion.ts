@@ -1,13 +1,13 @@
 // Colores, nombres y formatos. Los colores de cada tipo son los de DESIGN.md (deploy/DESIGN.md).
 
 export const TIPOS: Record<string, { nombre: string; singular: string; color: string }> = {
-  Problema: { nombre: 'Problemas', singular: 'Problema', color: '#ff7a6b' },
-  Solucion: { nombre: 'Soluciones', singular: 'Solución', color: '#5fd4a8' },
-  CausaRaiz: { nombre: 'Causas raíz', singular: 'Causa raíz', color: '#f2b84b' },
-  Actor: { nombre: 'Actores', singular: 'Actor', color: '#7b93b8' },
-  Categoria: { nombre: 'Categorías', singular: 'Categoría', color: '#a78bfa' },
-  Ubicacion: { nombre: 'Ubicaciones', singular: 'Ubicación', color: '#4fc3d9' },
-  Grupo: { nombre: 'Grupos de problemas', singular: 'Grupo de problemas', color: '#ff7a6b' },
+  Problema: { nombre: 'Problemas', singular: 'Problema', color: '#ffffff' },
+  Solucion: { nombre: 'Soluciones', singular: 'Solución', color: '#7cf5d0' },
+  CausaRaiz: { nombre: 'Causas raíz', singular: 'Causa raíz', color: '#ffc46b' },
+  Actor: { nombre: 'Actores', singular: 'Actor', color: '#c9b8ff' },
+  Categoria: { nombre: 'Categorías', singular: 'Categoría', color: '#ff9ad5' },
+  Ubicacion: { nombre: 'Ubicaciones', singular: 'Ubicación', color: '#8fe3ff' },
+  Grupo: { nombre: 'Grupos de problemas', singular: 'Grupo de problemas', color: '#ffffff' },
 };
 
 export const RELACIONES: Record<string, string> = {
@@ -30,7 +30,7 @@ export const MARCAS: Record<string, string> = {
   cuello: 'Cuello de botella',
 };
 
-export const COLOR_HALO: Record<string, string> = { vacio: '#ff7a6b', gema: '#5fd4a8', cuello: '#f2b84b' };
+export const COLOR_HALO: Record<string, string> = { vacio: '#e6ff3d', gema: '#7cf5d0', cuello: '#ffc46b' };
 
 export const sinMovimiento = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 

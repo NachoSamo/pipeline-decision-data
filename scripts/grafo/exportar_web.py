@@ -36,8 +36,8 @@ RANKINGS = [
 
 # Textos de la página por versión. Salen del JSON: la app no tiene copy fijo de un tema.
 TEXTOS_V1 = {
-    "titulo": "Lo que los medios cuentan sobre la basura",
-    "titulo_acento": "hecho grafo.",
+    "titulo": "Lo que los medios cuentan sobre Residuos",
+    "titulo_acento": "",
     "bajada": "{problemas} problemas y {soluciones} soluciones sacadas de notas de medios, unidas por categoría, causa, actor y similitud. Tocá un nodo.",
     "secciones": [
         {

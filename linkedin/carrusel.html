@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carrusel de LinkedIn · pipeline-decision-data</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Mono:wght@400;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=block" rel="stylesheet">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0d0f14; color: #e8ecf2; font: 15px/1.5 "Space Grotesk", system-ui, sans-serif; }
+  header { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between;
+           padding: 16px 28px; background: #0d0f14ee; border-bottom: 1px solid #232b38; backdrop-filter: blur(8px); }
+  h1 { margin: 0; font-size: 18px; font-weight: 700; }
+  h1 small { display: block; font: 400 12px "JetBrains Mono", monospace; color: #9aa6b8; }
+  .temas { display: flex; gap: 6px; }
+  button { font: 600 13px "JetBrains Mono", monospace; color: #e8ecf2; background: #171c26; border: 1px solid #2c3546; border-radius: 8px;
+           padding: 9px 14px; cursor: pointer; min-height: 40px; }
+  button:hover { border-color: #4a5870; }
+  button[aria-pressed="true"] { background: #e8ecf2; color: #0b0e14; border-color: #e8ecf2; }
+  button.principal { background: #ff7a6b; color: #0b0e14; border-color: #ff7a6b; }
+  main { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px; padding: 28px; }
+  figure { margin: 0; display: flex; flex-direction: column; gap: 10px; }
+  canvas { width: 100%; aspect-ratio: 1080 / 1350; height: auto; border-radius: 10px; border: 1px solid #232b38; background: #000; }
+  figcaption { display: flex; align-items: center; justify-content: space-between; gap: 8px; font: 400 12px "JetBrains Mono", monospace; color: #9aa6b8; }
+  #estado { font: 400 12px "JetBrains Mono", monospace; color: #9aa6b8; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Carrusel de LinkedIn<small>7 láminas · 1080 × 1350 px · PNG</small></h1>
+  <div class="temas" role="group" aria-label="Dirección de arte">
+    <button data-tema="grafo">Grafo</button>
+    <button data-tema="papel">Papel</button>
+    <button data-tema="senal">Señal</button>
+  </div>
+  <div style="display:flex;gap:12px;align-items:center">
+    <span id="estado">Cargando…</span>
+    <button class="principal" id="todas">Descargar las 7</button>
+  </div>
+</header>
+<main id="laminas"></main>
+
+<script src="datos.js"></script>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }</script>
+<script type="module">
+import * as THREE from 'three';
+
+const W = 1080, H = 1350, M = 88;
+const D = window.DATOS;
+
+// Tres direcciones de arte. Cambian color, tipografía y cómo se dibujan los puntos; el contenido es el mismo.
+const TEMAS = {
+  grafo: { bg: '#0b0e14', tinta: '#e8ecf2', tenue: '#9aa6b8', a1: '#ff7a6b', a2: '#5fd4a8', punto: '#7b93b8', sobreA1: '#0b0e14',
+           display: '"Space Grotesk"', dw: 700, mono: '"JetBrains Mono"', brillo: true, opPunto: 0.5 },
+  papel: { bg: '#f1ece2', tinta: '#17140f', tenue: '#5f584e', a1: '#c8361f', a2: '#2d6a58', punto: '#17140f', sobreA1: '#ffffff',
+           display: '"Fraunces"', dw: 600, mono: '"IBM Plex Mono"', brillo: false, opPunto: 0.55 },
+  senal: { bg: '#1530ff', tinta: '#ffffff', tenue: '#cdd3ff', a1: '#e6ff3d', a2: '#7cf5d0', punto: '#ffffff', sobreA1: '#1530ff',
+           display: '"Archivo Black"', dw: 400, mono: '"JetBrains Mono"', brillo: false, opPunto: 0.6 },
+};
+let T = TEMAS.grafo, nombreTema = 'grafo';
+
+// ---------- three.js ----------
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setSize(W, H, false);
+
+const FOV = 30, DIST = 1000;
+const U = 2 * DIST * Math.tan(FOV * Math.PI / 360) / H; // unidades de mundo por píxel en z = 0
+const PS = 2 * DIST / H;                                // tamaño de punto: píxeles → unidades de PointsMaterial
+
+function camara() { const c = new THREE.PerspectiveCamera(FOV, W / H, 1, 6000); c.position.set(0, 0, DIST); c.updateMatrixWorld(); return c; }
+// Grupo cuyas coordenadas internas están en píxeles, centrado en (cx, cy) del lienzo.
+function grupoEn(cx, cy) { const g = new THREE.Group(); g.position.set((cx - W / 2) * U, (H / 2 - cy) * U, 0); g.scale.setScalar(U); return g; }
+function aPantalla(v, obj, cam) { const p = v.clone().applyMatrix4(obj.matrixWorld).project(cam); return [(p.x + 1) / 2 * W, (1 - p.y) / 2 * H]; }
+
+function textura(suave) {
+  const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d');
+  if (suave) {
+    const g = x.createRadialGradient(64, 64, 0, 64, 64, 64);
+    g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(0.22, 'rgba(255,255,255,0.85)'); g.addColorStop(0.5, 'rgba(255,255,255,0.18)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+    x.fillStyle = g; x.fillRect(0, 0, 128, 128);
+  } else { x.fillStyle = '#fff'; x.beginPath(); x.arc(64, 64, 58, 0, Math.PI * 2); x.fill(); }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+const TEX = { suave: textura(true), dura: textura(false) };
+
+function puntos(pos, color, px, op = 1) {
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const m = new THREE.PointsMaterial({
+    color, size: px * PS * (T.brillo ? 2.4 : 1), map: T.brillo ? TEX.suave : TEX.dura, transparent: true, opacity: op,
+    depthWrite: false, blending: T.brillo ? THREE.AdditiveBlending : THREE.NormalBlending, sizeAttenuation: true,
+  });
+  return new THREE.Points(g, m);
+}
+function anillo(r, color, op = 1) {
+  const p = []; for (let i = 0; i < 96; i++) { const t = i / 96 * Math.PI * 2; p.push(new THREE.Vector3(Math.cos(t) * r, Math.sin(t) * r, 0)); }
+  return new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(p), new THREE.LineBasicMaterial({ color, transparent: true, opacity: op }));
+}
+function render3d(ctx, escena, cam) {
+  renderer.setClearColor(T.bg, 1);
+  escena.updateMatrixWorld(true);
+  renderer.render(escena, cam);
+  ctx.drawImage(renderer.domElement, 0, 0);
+}
+function liberar(escena) { escena.traverse(o => { o.geometry?.dispose(); o.material?.dispose(); }); }
+
+// Aleatorio con semilla: cada lámina sale igual en cada carga.
+function azar(s) { return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296; }
+function normal(r) { return Math.sqrt(-2 * Math.log(r() + 1e-9)) * Math.cos(2 * Math.PI * r()); }
+function esfera(n, radio, r, grosor = 0.12) {
+  const a = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) {
+    const y = 1 - 2 * (i + 0.5) / n, rr = Math.sqrt(1 - y * y), t = i * 2.399963, k = radio * (1 - grosor * r());
+    a.set([Math.cos(t) * rr * k, y * k, Math.sin(t) * rr * k], i * 3);
+  }
+  return a;
+}
+
+// ---------- texto ----------
+// Las palabras entre *asteriscos* van en color de acento. "\n" fuerza un salto.
+function parrafo(ctx, s, x, y, o = {}) {
+  const { f = T.display, w = T.dw, size = 40, color = T.tinta, acento = T.a1, maxW = W - 2 * M, lh = 1.06, ls = 0 } = o;
+  ctx.font = `${w} ${size}px ${f}`; ctx.letterSpacing = `${ls}px`; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+  const esp = ctx.measureText(' ').width;
+  const lineas = []; let enA = false;
+  for (const par of s.split('\n')) {
+    let linea = [], ancho = 0;
+    for (const palabra of par.split(' ').filter(Boolean)) {
+      const partes = palabra.split('*'), segs = [];
+      partes.forEach((p, k) => { if (p) segs.push([p, enA]); if (k < partes.length - 1) enA = !enA; });
+      const a = segs.reduce((s2, [t]) => s2 + ctx.measureText(t).width, 0);
+      if (linea.length && ancho + esp + a > maxW) { lineas.push(linea); linea = []; ancho = 0; }
+      linea.push(segs); ancho += (linea.length > 1 ? esp : 0) + a;
+    }
+    lineas.push(linea);
+  }
+  lineas.forEach((linea, i) => {
+    let cx = x;
+    for (const segs of linea) {
+      for (const [t, a] of segs) { ctx.fillStyle = a ? acento : color; ctx.fillText(t, cx, y + i * size * lh); cx += ctx.measureText(t).width; }
+      cx += esp;
+    }
+  });
+  return y + (lineas.length - 1) * size * lh;
+}
+function mono(ctx, s, x, y, o = {}) {
+  const { size = 24, color = T.tenue, w = 400, ls = 0, align = 'left' } = o;
+  ctx.font = `${w} ${size}px ${T.mono}`; ctx.letterSpacing = `${ls}px`; ctx.textAlign = align; ctx.textBaseline = 'alphabetic';
+  ctx.fillStyle = color; ctx.fillText(s, x, y); ctx.textAlign = 'left';
+  return ctx.measureText(s).width;
+}
+function kicker(ctx, s) { mono(ctx, s.toUpperCase(), M, 140, { size: 24, color: T.a1, w: 600, ls: 3 }); }
+function pie(ctx, i) {
+  mono(ctx, 'HACK TO THE FUTURE · CÓRDOBA TECH WEEK', M, H - 76, { size: 20, ls: 2 });
+  mono(ctx, `${String(i + 1).padStart(2, '0')} / 07`, W - M, H - 76, { size: 20, ls: 2, align: 'right' });
+}
+function pastilla(ctx, s, x, y, o = {}) { // (x, y) = centro
+  const { size = 26, fondo = T.bg, color = T.tinta, borde = null } = o;
+  ctx.font = `600 ${size}px ${T.mono}`; ctx.letterSpacing = '1px';
+  const w = ctx.measureText(s).width + size * 1.2, h = size * 1.9;
+  ctx.beginPath(); ctx.roundRect(x - w / 2, y - h / 2, w, h, h / 2); ctx.fillStyle = fondo; ctx.fill();
+  if (borde) { ctx.lineWidth = 2; ctx.strokeStyle = borde; ctx.stroke(); }
+  mono(ctx, s, x, y + size * 0.36, { size, color, w: 600, ls: 1, align: 'center' });
+}
+function punto(ctx, x, y, r, color) { ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = color; ctx.fill(); }
+
+// ---------- láminas ----------
+const LAMINAS = [
+  { nombre: 'portada', dibujar(ctx) {
+    const esc = new THREE.Scene(), cam = camara(), r = azar(7), g = grupoEn(690, 900);
+    const todos = esfera(5200, 300, r);
+    const n = todos.length / 3, base = [], marca = [];
+    for (let i = 0; i < n; i++) (r() < 0.035 ? marca : base).push(todos[i * 3], todos[i * 3 + 1], todos[i * 3 + 2]);
+    g.add(puntos(new Float32Array(base), T.punto, 4, T.opPunto), puntos(new Float32Array(marca), T.a1, 9, 1));
+    g.rotation.set(0.35, -0.5, 0.1); esc.add(g); render3d(ctx, esc, cam); liberar(esc);
+    kicker(ctx, 'Cómo elegimos qué construir');
+    parrafo(ctx, '*134.829* noticias para decidir qué construir.', M, 290, { size: 112, maxW: 880, lh: 1.0 });
+    pastilla(ctx, '1.º PUESTO · HACK TO THE FUTURE', M + 250, 1150, { size: 24, fondo: T.a1, color: T.sobreA1 });
+    mono(ctx, 'Deslizá →', W - M, 1160, { size: 26, color: T.tinta, w: 600, align: 'right' });
+    pie(ctx, 0);
+  } },
+
+  { nombre: 'tracks', dibujar(ctx) {
+    const esc = new THREE.Scene(), cam = camara(), r = azar(11);
+    const centros = [[300, 820], [780, 820], [300, 1085], [780, 1085]];
+    for (const [cx, cy] of centros) {
+      const g = grupoEn(cx, cy), a = new Float32Array(900 * 3);
+      for (let i = 0; i < 900; i++) a.set([normal(r) * 62, normal(r) * 46, normal(r) * 62], i * 3);
+      g.add(puntos(a, T.punto, 4, T.opPunto * 0.8)); g.rotation.y = r() * 3; esc.add(g);
+    }
+    render3d(ctx, esc, cam); liberar(esc);
+    kicker(ctx, 'El punto de partida');
+    const y = parrafo(ctx, 'Cuatro tracks. *Ninguno* era nuestro tema.', M, 270, { size: 96, maxW: 860 });
+    parrafo(ctx, 'Teníamos ganas de competir. No conocíamos los problemas reales de esos temas en 2026.', M, y + 80, { size: 34, color: T.tenue, f: T.mono, w: 400, maxW: 840, lh: 1.35 });
+    ['MOVILIDAD', 'AGRO', 'RESIDUOS', 'BIODIVERSIDAD'].forEach((s, i) => pastilla(ctx, s, centros[i][0], centros[i][1], { size: 24, borde: T.tenue }));
+    pie(ctx, 1);
+  } },
+
+  { nombre: 'steam', dibujar(ctx) {
+    const esc = new THREE.Scene(), cam = camara(), r = azar(23), g = grupoEn(540, 960);
+    // Una nube casi plana: los huecos la atraviesan y se ven desde adelante.
+    const huecos = [[90, -10, 0, 92], [-260, 50, 0, 58], [250, 110, 0, 46], [-110, -120, 0, 40]];
+    const a = [];
+    while (a.length < 9000 * 3) {
+      const x = (r() * 2 - 1) * 440, y = (r() * 2 - 1) * 250, z = normal(r) * 14;
+      if ((x / 440) ** 2 + (y / 250) ** 2 > 1) continue;
+      if (huecos.some(([hx, hy, , hr]) => (x - hx) ** 2 + (y - hy) ** 2 < hr * hr)) continue;
+      a.push(x, y, z);
+    }
+    g.add(puntos(new Float32Array(a), T.punto, 3.6, T.opPunto));
+    g.rotation.set(-0.35, 0.18, 0); esc.add(g); esc.updateMatrixWorld(true);
+    const ring = anillo(huecos[0][3] + 12, T.a1); ring.position.set(huecos[0][0], huecos[0][1], 0); g.add(ring);
+    const [hx, hy] = aPantalla(new THREE.Vector3(huecos[0][0], huecos[0][1], 0), g, cam);
+    render3d(ctx, esc, cam); liberar(esc);
+    ctx.strokeStyle = T.a1; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(hx + 76, hy - 76); ctx.lineTo(hx + 150, hy - 150); ctx.lineTo(hx + 190, hy - 150); ctx.stroke();
+    mono(ctx, 'ZONA VACÍA', hx + 200, hy - 142, { size: 24, color: T.a1, w: 600, ls: 2 });
+    kicker(ctx, 'La idea');
+    const y = parrafo(ctx, 'Alguien mapeó *189.495* juegos de Steam para encontrar huecos.', M, 270, { size: 84, maxW: 900 });
+    parrafo(ctx, 'Cada punto, un juego. Cada hueco, un juego que nadie hizo. ¿Y si cambiamos juegos por problemas reales y soluciones que ya existen?', M, y + 74, { size: 30, color: T.tenue, f: T.mono, w: 400, maxW: 880, lh: 1.4 });
+    pie(ctx, 2);
+  } },
+
+  { nombre: 'datos', dibujar(ctx) {
+    const esc = new THREE.Scene(), cam = camara(), g = grupoEn(540, 965);
+    // Burbujas: un medio cada una, área proporcional a sus noticias únicas, ubicadas en espiral sin superponerse.
+    const colocadas = [];
+    D.fuentes.forEach(([nombre, n, alc], i) => {
+      const rad = 4 + Math.sqrt(n) * 0.68;
+      let ang = i * 2.399963, dist = 0, x, y;
+      do { x = Math.cos(ang) * dist; y = Math.sin(ang) * dist; dist += 2; }
+      while (colocadas.some(c => Math.hypot(c.x - x, c.y - y) < c.rad + rad + 5));
+      colocadas.push({ x, y, rad, nombre, alc });
+    });
+    const color = alc => alc === 'COR' ? T.a1 : alc === 'ARG' ? T.a2 : T.punto;
+    for (const c of colocadas) {
+      const m = new THREE.Mesh(new THREE.SphereGeometry(c.rad, 32, 16), new THREE.MeshLambertMaterial({ color: color(c.alc), transparent: c.alc !== 'COR' && c.alc !== 'ARG', opacity: 0.55 }));
+      m.position.set(c.x, 0, c.y); g.add(m); c.m = m;
+    }
+    g.rotation.set(0.62, 0.3, 0); esc.add(g);
+    esc.add(new THREE.AmbientLight(0xffffff, 1.6)); const luz = new THREE.DirectionalLight(0xffffff, 2.2); luz.position.set(-1, 2, 2); esc.add(luz);
+    render3d(ctx, esc, cam);
+    esc.updateMatrixWorld(true);
+    for (const c of colocadas.slice(0, 4)) {
+      const [sx, sy] = aPantalla(c.m.position, g, cam);
+      mono(ctx, c.nombre, sx, sy + 9, { size: 26, color: c.alc === 'COR' || c.alc === 'ARG' ? T.bg : T.tinta, w: 600, align: 'center' });
+    }
+    liberar(esc);
+    kicker(ctx, 'Los datos');
+    parrafo(ctx, '*62*', M, 420, { size: 230, lh: 1 });
+    parrafo(ctx, 'medios', M + ctx.measureText('62').width + 28, 420, { size: 84 });
+    parrafo(ctx, '134.829 noticias únicas, separadas en cuatro tracks y en soluciones.', M, 510, { size: 34, f: T.mono, w: 400, color: T.tinta, maxW: 880, lh: 1.35 });
+    const ly = 650; let lx = M;
+    for (const [s, c] of [['Córdoba 19.894', T.a1], ['Resto de Argentina 64.551', T.a2], ['Resto del mundo 50.384', T.punto]]) {
+      punto(ctx, lx + 9, ly - 8, 9, c); lx += 28 + mono(ctx, s, lx + 26, ly, { size: 22, color: T.tenue }) + 34;
+    }
+    pie(ctx, 3);
+  } },
+
+  { nombre: 'embudo', dibujar(ctx) {
+    const pasos = [
+      ['23.203', 'notas tras el filtro por reglas', 2600],
+      ['11.847', 'relevantes según Qwen 2.5 7B', 1500],
+      ['3.830', 'confirmadas por Claude Haiku', 650],
+      ['395', 'grupos de problemas, con embeddings', 160],
+      ['21', 'vacíos: más denuncia que solución', 21],
+    ];
+    const y0 = 560, paso = 140;
+    const esc = new THREE.Scene(), cam = camara(), r = azar(5);
+    pasos.forEach(([, , n], i) => {
+      const cy = y0 + i * paso - 18, radio = 170 - i * 34, g = grupoEn(800, cy), a = new Float32Array(n * 3);
+      for (let k = 0; k < n; k++) { const t = r() * Math.PI * 2, rr = radio * Math.sqrt(r()); a.set([Math.cos(t) * rr, (r() - 0.5) * 10, Math.sin(t) * rr], k * 3); }
+      const ultimo = i === pasos.length - 1;
+      g.add(puntos(a, ultimo ? T.a1 : T.punto, ultimo ? 10 : 3.6, ultimo ? 1 : T.opPunto));
+      const ar = anillo(radio + 6, ultimo ? T.a1 : T.tenue, 0.5); ar.rotation.x = Math.PI / 2; g.add(ar);
+      g.rotation.x = 0.42; esc.add(g);
+    });
+    render3d(ctx, esc, cam); liberar(esc);
+    kicker(ctx, 'El embudo · track movilidad');
+    parrafo(ctx, 'De 23.203 notas a *21 vacíos*.', M, 270, { size: 92, maxW: 900 });
+    pasos.forEach(([cifra, txt], i) => {
+      const y = y0 + i * paso, ultimo = i === pasos.length - 1;
+      parrafo(ctx, cifra, M, y, { size: 64, color: ultimo ? T.a1 : T.tinta, lh: 1 });
+      parrafo(ctx, txt, M, y + 42, { size: 23, f: T.mono, w: 400, color: T.tenue, maxW: 520, lh: 1.3 });
+    });
+    pie(ctx, 4);
+  } },
+
+  { nombre: 'mapa', dibujar(ctx) {
+    const esc = new THREE.Scene(), cam = camara(), g = grupoEn(540, 805), k = 2.65; // radio del grafo: ~100 → ~265 px
+    const pos = D.nodos.map(n => new THREE.Vector3(n[0] * k, n[1] * k, n[2] * k));
+    const lin = new Float32Array(D.aristas.length * 6);
+    D.aristas.forEach(([a, b], i) => { lin.set([pos[a].x, pos[a].y, pos[a].z, pos[b].x, pos[b].y, pos[b].z], i * 6); });
+    const lg = new THREE.BufferGeometry(); lg.setAttribute('position', new THREE.BufferAttribute(lin, 3));
+    g.add(new THREE.LineSegments(lg, new THREE.LineBasicMaterial({ color: T.tenue, transparent: true, opacity: T.brillo ? 0.22 : 0.3 })));
+    const capa = f => new Float32Array(D.nodos.flatMap((n, i) => f(n) ? [pos[i].x, pos[i].y, pos[i].z] : []));
+    g.add(puntos(capa(n => n[3] === 1), T.a2, 6, 0.9));
+    g.add(puntos(capa(n => n[3] === 0 && !n[4]), T.tinta, 6, 0.75));
+    g.add(puntos(capa(n => n[4]), T.a1, 15, 1));
+    g.rotation.set(0.2, 0.6, 0); esc.add(g); esc.updateMatrixWorld(true);
+    render3d(ctx, esc, cam);
+    // Etiquetas de tres vacíos, con una línea al nodo y el texto hacia afuera de la esfera.
+    const centro = aPantalla(new THREE.Vector3(), g, cam);
+    const etiquetas = ['Trenes Sarmiento y Mitre sin mantenimiento', 'Obras de Circunvalación y caos de tránsito', 'Falta una ley de electromovilidad']
+      .map(t => D.nodos.findIndex(n => n[5] === t)).filter(i => i >= 0)
+      .map(i => { const [sx, sy] = aPantalla(pos[i], g, cam); return { t: D.nodos[i][5], sx, sy }; })
+      .sort((a, b) => a.sy - b.sy);
+    // Cada vacío elegido lleva un número junto al nodo, hacia afuera de la esfera; los títulos van en una lista abajo.
+    etiquetas.forEach((e, k) => {
+      const dx = e.sx - centro[0], dy = e.sy - centro[1], d = Math.hypot(dx, dy) || 1;
+      const bx = e.sx + dx / d * 34, by = e.sy + dy / d * 34;
+      ctx.strokeStyle = T.a1; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(e.sx, e.sy); ctx.lineTo(bx, by); ctx.stroke();
+      punto(ctx, bx, by, 17, T.a1);
+      mono(ctx, String(k + 1), bx, by + 7, { size: 20, color: T.sobreA1, w: 600, align: 'center' });
+      punto(ctx, M + 14, 1117 + k * 36, 14, T.a1);
+      mono(ctx, String(k + 1), M + 14, 1123 + k * 36, { size: 17, color: T.sobreA1, w: 600, align: 'center' });
+      mono(ctx, e.t, M + 42, 1125 + k * 36, { size: 22, color: T.tinta });
+    });
+    liberar(esc);
+    kicker(ctx, 'El mapa');
+    parrafo(ctx, '*21 vacíos:* mucha denuncia, poca solución publicada.', M, 260, { size: 76, maxW: 900 });
+    let lx = M; const ly = 488;
+    for (const [s, c] of [['Problema', T.tinta], ['Solución', T.a2], ['Vacío', T.a1]]) { punto(ctx, lx + 8, ly - 8, 8, c); lx += 26 + mono(ctx, s, lx + 24, ly, { size: 22 }) + 34; }
+    mono(ctx, 'Vacíos relativos a estas notas, no un mapa del mercado.', M, 1236, { size: 19 });
+    pie(ctx, 5);
+  } },
+
+  { nombre: 'resultado', dibujar(ctx) {
+    const esc = new THREE.Scene(), cam = camara(), r = azar(31), g = grupoEn(540, 870);
+    g.add(puntos(esfera(4000, 250, r), T.punto, 3.6, T.opPunto));
+    const elegido = new THREE.Vector3(120, 90, 180);
+    g.add(puntos(new Float32Array([elegido.x, elegido.y, elegido.z]), T.a1, 22, 1));
+    g.rotation.set(0.2, -0.3, 0); esc.add(g); esc.updateMatrixWorld(true);
+    const [ex, ey] = aPantalla(elegido, g, cam);
+    const gr = grupoEn(ex, ey); gr.add(anillo(34, T.a1), anillo(56, T.a1, 0.45)); esc.add(gr);
+    render3d(ctx, esc, cam); liberar(esc);
+    kicker(ctx, 'El resultado');
+    const y = parrafo(ctx, '*1.º puesto* en Hack to the Future.', M, 270, { size: 100, maxW: 900 });
+    parrafo(ctx, 'Los datos encontraron los huecos. El análisis cualitativo del equipo eligió cuál atacar.', M, y + 76, { size: 32, color: T.tenue, f: T.mono, w: 400, maxW: 880, lh: 1.4 });
+    mono(ctx, 'PIPELINE', M, 1180, { size: 20, color: T.a1, w: 600, ls: 3 });
+    parrafo(ctx, 'Ignacio · Lauti · Gina', M, 1222, { size: 34, f: T.mono, w: 600 });
+    pie(ctx, 6);
+  } },
+];
+
+// ---------- página ----------
+const cont = document.getElementById('laminas');
+const lienzos = LAMINAS.map((l, i) => {
+  const fig = document.createElement('figure'), c = document.createElement('canvas'), cap = document.createElement('figcaption'), b = document.createElement('button');
+  c.width = W; c.height = H; c.setAttribute('role', 'img'); c.setAttribute('aria-label', `Lámina ${i + 1}: ${l.nombre}`);
+  b.textContent = 'Descargar PNG'; b.onclick = () => descargar(i);
+  cap.append(`${String(i + 1).padStart(2, '0')} · ${l.nombre}`, b); fig.append(c, cap); cont.append(fig);
+  return c;
+});
+function archivo(i) { return `${nombreTema}-${String(i + 1).padStart(2, '0')}-${LAMINAS[i].nombre}-1080x1350.png`; }
+function descargar(i) {
+  return new Promise(res => lienzos[i].toBlob(b => {
+    const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = archivo(i); a.click();
+    setTimeout(() => { URL.revokeObjectURL(a.href); res(); }, 400);
+  }, 'image/png'));
+}
+document.getElementById('todas').onclick = async () => { for (let i = 0; i < LAMINAS.length; i++) await descargar(i); };
+
+async function dibujarTodo(nombre) {
+  nombreTema = nombre; T = TEMAS[nombre];
+  document.querySelectorAll('[data-tema]').forEach(b => b.setAttribute('aria-pressed', b.dataset.tema === nombre));
+  await Promise.all([`${T.dw} 80px ${T.display}`, `400 24px ${T.mono}`, `600 24px ${T.mono}`].map(f => document.fonts.load(f)));
+  LAMINAS.forEach((l, i) => { const ctx = lienzos[i].getContext('2d'); ctx.clearRect(0, 0, W, H); l.dibujar(ctx); });
+  document.getElementById('estado').textContent = `Dirección: ${nombre}`;
+}
+document.querySelectorAll('[data-tema]').forEach(b => b.onclick = () => dibujarTodo(b.dataset.tema));
+dibujarTodo('grafo');
+</script>
+</body>
+</html>
