@@ -8,6 +8,9 @@ import { usePagina } from './lib/ruta';
 import { fechaCorta, nf } from './lib/presentacion';
 import type { EntradaIndice } from './types/contrato';
 
+// Grafo que se abre sin ?ds (decisión del 30/11/2026). Si no está en el índice, se usa el primero.
+const DS_INICIAL = 'v1-residuos';
+
 export default function App() {
   const [indice, setIndice] = useState<EntradaIndice[]>([]);
   const [ds, setDs] = useState('');
@@ -15,7 +18,7 @@ export default function App() {
   const [error, setError] = useState(false);
   const pagina = usePagina();
 
-  // Índice de versiones y la elegida: la del parámetro ?ds, o la primera (la vigente).
+  // Índice de versiones y la elegida: la del parámetro ?ds, o DS_INICIAL, o la primera (la vigente).
   useEffect(() => {
     let cancelado = false;
     cargarIndice()
@@ -23,7 +26,7 @@ export default function App() {
         if (cancelado) return;
         setIndice(idx);
         const pedida = new URLSearchParams(location.search).get('ds');
-        setDs(idx.find((d) => d.id === pedida)?.id ?? idx[0]?.id ?? '');
+        setDs((idx.find((d) => d.id === pedida) ?? idx.find((d) => d.id === DS_INICIAL) ?? idx[0])?.id ?? '');
       })
       .catch(() => { if (!cancelado) setError(true); });
     return () => { cancelado = true; };

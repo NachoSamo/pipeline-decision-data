@@ -248,6 +248,13 @@ Este es el plan que planteó Ignacio:
 | Respuesta | Soluciones fallidas | Si sigue después de planes o anuncios |
 | Respuesta | Origen de la voz | Quién plantea el problema |
 
+### Estética compartida entre el post y la web (30/11/2026)
+
+- La web de [`deploy/`](../../deploy) usa la estética **Señal**, la misma del carrusel de LinkedIn ([`linkedin/carrusel.html`](../../linkedin/carrusel.html)): azul #1530ff en la escena y la cabecera, azul noche #0a1580 en Método, Rankings y el pie, texto blanco y acento lima #e6ff3d.
+- Nodos: problema y grupo en blanco, vacío en lima, solución en aqua #7cf5d0. Causa, actor, categoría y ubicación van en ámbar, lavanda, rosa y celeste.
+- Tipografía: Archivo Black en titulares, Archivo en el texto y JetBrains Mono en cifras.
+- Solo cambió la estética, no la funcionalidad. Los valores están en [`deploy/DESIGN.md`](../../deploy/DESIGN.md). Si cambia un color, se cambia en `styles.css`, `presentacion.ts` y el tema `senal` del carrusel.
+
 ## Hechos
 
 ### Del evento

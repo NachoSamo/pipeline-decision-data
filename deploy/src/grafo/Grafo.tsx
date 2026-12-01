@@ -15,7 +15,7 @@ type Punto = Nodo & { x?: number; y?: number; z?: number; fx?: number; fy?: numb
 type Enlace = { origen: unknown; destino: unknown; tipo: string };
 const enlace = (a: unknown) => a as Enlace;
 
-const ATENUADO = 'rgba(60,70,88,0.14)'; // translúcido: el resto queda de fondo, no tapa
+const ATENUADO = 'rgba(255,255,255,0.12)'; // translúcido: el resto queda de fondo, no tapa
 const RADIO_ESFERA_MINIMO = 100;
 const RADIO_DISTANCIA_MINIMA = 3.2; // distancia de la cámara a la esfera, en radios
 const ALTO_DETALLE_MOVIL = 0.38; // proporción del alto de la hoja de detalle en celular
@@ -129,17 +129,18 @@ export default function Grafo({ datos, activos, categoriasProblema, categoriasSo
     const colorNodo = (n: Nodo) => {
       const e = estado();
       if (e.resaltados.size && !e.resaltados.has(n.id)) return ATENUADO;
-      return TIPOS[n.tipo]?.color ?? '#9aa6b8';
+      if (n.destacado === 'vacio') return COLOR_HALO.vacio;
+      return TIPOS[n.tipo]?.color ?? '#cdd3ff';
     };
     const colorArista = (a: { origen: unknown; destino: unknown; tipo: string }) => {
       const e = estado();
       const mitiga = ARISTAS_MITIGACION.has(a.tipo);
       if (e.resaltados.size) {
         return e.seleccion && (idDe(a.origen) === e.seleccion.id || idDe(a.destino) === e.seleccion.id)
-          ? (mitiga ? '#5fd4a8' : '#c3ccda')
-          : 'rgba(40,48,62,0.25)';
+          ? (mitiga ? '#7cf5d0' : '#ffffff')
+          : 'rgba(255,255,255,0.1)';
       }
-      return mitiga ? 'rgba(95,212,168,0.35)' : 'rgba(120,135,160,0.22)';
+      return mitiga ? 'rgba(124,245,208,0.4)' : 'rgba(255,255,255,0.22)';
     };
 
     // Halo de los nodos destacados (vacío, gema o cuello): un anillo que mira a la cámara.
@@ -156,7 +157,7 @@ export default function Grafo({ datos, activos, categoriasProblema, categoriasSo
     };
 
     const g: Grafo = crearGrafo({ rendererConfig: { antialias: true, preserveDrawingBuffer: true, alpha: false } })(contenedor)
-      .backgroundColor('#0b0e14')
+      .backgroundColor('#1530ff')
       .showNavInfo(false)
       .nodeId('id')
       .linkSource('origen')
@@ -178,7 +179,7 @@ export default function Grafo({ datos, activos, categoriasProblema, categoriasSo
         !movil && !sinMovimiento && ARISTAS_MITIGACION.has(enlace(a).tipo) && (!estado().seleccion || esDeSeleccion(enlace(a))) ? 2 : 0)
       .linkDirectionalParticleWidth(1.4)
       .linkDirectionalParticleSpeed(0.004)
-      .linkDirectionalParticleColor(() => '#5fd4a8')
+      .linkDirectionalParticleColor(() => '#7cf5d0')
       // Con esfera no hay layout que calcular; sin ella, el layout arranca armado como antes.
       .warmupTicks(conPos ? 0 : movil ? 80 : 160)
       .cooldownTicks(conPos ? 0 : movil ? 80 : 120)

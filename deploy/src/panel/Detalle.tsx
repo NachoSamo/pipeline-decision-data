@@ -23,7 +23,7 @@ function marca(n: Nodo) {
 }
 
 export default function Detalle({ n, datos, onSeleccionar, onCerrar }: Props) {
-  const tipo = n ? TIPOS[n.tipo] ?? { singular: n.tipo, color: '#9aa6b8' } : null;
+  const tipo = n ? TIPOS[n.tipo] ?? { singular: n.tipo, color: '#cdd3ff' } : null;
   const vecinos = n ? datos.vecinos.get(n.id) ?? [] : [];
   const ordenados = [...vecinos].sort(
     (a, b) => Number(!!b.nodo.destacado) - Number(!!a.nodo.destacado) || (datos.grado.get(b.nodo.id) ?? 0) - (datos.grado.get(a.nodo.id) ?? 0),
