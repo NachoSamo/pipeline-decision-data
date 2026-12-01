@@ -7,6 +7,8 @@ import Cabecera from '../Cabecera';
 import type { Datos } from '../datos/cargar';
 import type { EntradaIndice, Nodo } from '../types/contrato';
 import { TIPOS } from '../lib/presentacion';
+import { useIdioma } from '../lib/idioma';
+import { UI } from '../lib/textos-ui';
 
 interface Props {
   datos: Datos;
@@ -31,6 +33,8 @@ export default function PaginaGrafo({ datos, indice, ds, onCambiarDs }: Props) {
   const { contrato } = datos;
   const { meta } = contrato;
   const t = meta.textos;
+  const lang = useIdioma();
+  const ui = UI[lang];
 
   const tipos = useMemo(
     () => Object.keys(TIPOS).filter((tipo) => contrato.nodos.some((n) => n.tipo === tipo)),
@@ -104,18 +108,18 @@ export default function PaginaGrafo({ datos, indice, ds, onCambiarDs }: Props) {
     return () => removeEventListener('keydown', alTeclear);
   }, [paso, recorrer, deseleccionar]);
 
-  const nombresLeyenda = tipos.map((tipo) => ({ tipo, nombre: TIPOS[tipo].nombre, color: TIPOS[tipo].color }));
+  const nombresLeyenda = tipos.map((tipo) => ({ tipo, nombre: ui.tipos[tipo]?.[0] ?? tipo, color: TIPOS[tipo].color }));
   const movil = matchMedia('(max-width: 900px)').matches;
   const pasos = paso >= 0 && (
     <div className="pasos">
-      <button onClick={() => recorrer(-1)} aria-label="Vacío anterior"><Flecha d={IZQ} /></button>
-      <span aria-live="polite">{`Vacío ${paso + 1} de ${vacios.length}`}</span>
-      <button onClick={() => recorrer(1)} aria-label="Vacío siguiente"><Flecha d={DER} /></button>
+      <button onClick={() => recorrer(-1)} aria-label={ui.vacioAnterior}><Flecha d={IZQ} /></button>
+      <span aria-live="polite">{ui.vacioDe(paso + 1, vacios.length)}</span>
+      <button onClick={() => recorrer(1)} aria-label={ui.vacioSiguiente}><Flecha d={DER} /></button>
     </div>
   );
 
   return (
-    <section className={`escena${seleccion ? ' con-seleccion' : ''}`} aria-label="Grafo interactivo">
+    <section className={`escena${seleccion ? ' con-seleccion' : ''}`} aria-label={ui.grafoInteractivo}>
       <Grafo
         datos={datos}
         activos={activos}
@@ -131,19 +135,20 @@ export default function PaginaGrafo({ datos, indice, ds, onCambiarDs }: Props) {
         <h1>{t.titulo}{t.titulo_acento && <>, <span>{t.titulo_acento}</span></>}</h1>
         <p className="bajada">{t.bajada}</p>
         <a className="enlace-metodo" href="#/metodo">
-          Cómo lo hicimos <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" /></svg>
+          {ui.comoLoHicimos} <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" /></svg>
         </a>
       </header>
 
       <Cabecera flotante indice={indice} ds={ds} onCambiarDs={onCambiarDs} pagina="grafo" />
 
-      <aside className="riel" aria-label="Filtros">
+      <aside className="riel" aria-label={ui.filtros}>
         <Filtros
           tipos={conteos}
           activos={activos}
           onToggleTipo={toggleTipo}
           categoriasProblema={datos.categoriasProblema}
           categoriasSolucion={datos.categoriasSolucion}
+          nombresCategoria={datos.categorias}
           problema={problema}
           solucion={solucion}
           onProblema={setProblema}
@@ -156,12 +161,12 @@ export default function PaginaGrafo({ datos, indice, ds, onCambiarDs }: Props) {
         {seleccion && (
           <div className="derecha-barra">
             <button className="boton" onClick={deseleccionar}>
-              <Flecha d={IZQ} /> Vacíos
+              <Flecha d={IZQ} /> {ui.vacios}
             </button>
             {pasos}
           </div>
         )}
-        {!seleccion && <ListaVacios vacios={vacios} onElegir={irAVacio} />}
+        {!seleccion && <ListaVacios vacios={vacios} titulos={datos.titulos} onElegir={irAVacio} />}
         <Detalle n={seleccion} datos={datos} onSeleccionar={(n) => seleccionar(n)} onCerrar={deseleccionar} />
 
         {/* Celular: la lista no entra; queda el recorrido como barra. */}
@@ -169,10 +174,10 @@ export default function PaginaGrafo({ datos, indice, ds, onCambiarDs }: Props) {
           {paso >= 0 ? (
             <>
               {pasos}
-              <button className="boton" onClick={deseleccionar}>Salir</button>
+              <button className="boton" onClick={deseleccionar}>{ui.salir}</button>
             </>
           ) : (
-            <button className="boton primario" onClick={() => recorrer(1)}>Recorrer vacíos</button>
+            <button className="boton primario" onClick={() => recorrer(1)}>{ui.recorrerVacios}</button>
           )}
         </div>
       </div>
@@ -182,9 +187,9 @@ export default function PaginaGrafo({ datos, indice, ds, onCambiarDs }: Props) {
           {nombresLeyenda.map((l) => (
             <span key={l.tipo}><span className="punto" style={{ '--c': l.color } as CSSProperties} />{l.nombre}</span>
           ))}
-          <span><i className="linea" />Posible mitigación</span>
-          <span><i className="anillo" />{t.leyenda_destacado ?? 'Destacado en un ranking'}</span>
-          <span className="ayuda">{movil ? 'Arrastrá para girar · pellizcá para acercar' : 'Arrastrá para girar · Ctrl + rueda para acercar'}</span>
+          <span><i className="linea" />{ui.posibleMitigacion}</span>
+          <span><i className="anillo" />{t.leyenda_destacado ?? ui.destacadoRanking}</span>
+          <span className="ayuda">{movil ? ui.ayudaMovil : ui.ayudaEscritorio}</span>
         </div>
       </div>
     </section>

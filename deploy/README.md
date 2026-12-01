@@ -1,3 +1,17 @@
+# Web del grafo
+
+App React (Vite + TypeScript). Cómo correrla: ver "Ejecutar localmente" en el [README del repositorio](../README.md).
+
+## Idiomas (ES/EN)
+
+- El botón de la cabecera cambia el idioma. Lo guarda en `localStorage` (`idioma`).
+- **Textos fijos:** [`src/lib/textos-ui.ts`](src/lib/textos-ui.ts). El bloque `en` se tipa contra `es`, así TypeScript falla si falta una clave.
+- **Textos del dataset:** `public/data/en/<archivo>.json`, con la misma forma que el `meta` del JSON en español (solo los campos traducidos), más `titulos_breves` (id → título) y `categorias` (nombre en español → inglés). Lo que falta queda en español.
+- Las etiquetas y descripciones de los nodos no se traducen.
+- Después de regenerar un dataset, correr `python scripts/grafo/test_traducciones_web.py` desde la raíz del repositorio.
+
+---
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.

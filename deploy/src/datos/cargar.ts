@@ -1,4 +1,5 @@
 import type { Arista, Contrato, EntradaIndice, Nodo } from '../types/contrato';
+import { superponer, type Traduccion } from '../lib/idioma';
 
 export interface Datos {
   contrato: Contrato;
@@ -11,6 +12,9 @@ export interface Datos {
   // Categorías por tipo: problema (grupos) y solución (soluciones). Vacías en la v1.
   categoriasProblema: string[];
   categoriasSolucion: string[];
+  // Títulos breves y nombres de categoría traducidos (vacíos en español): solo para mostrar.
+  titulos: Record<string, string>;
+  categorias: Record<string, string>;
 }
 
 export async function cargarIndice(): Promise<EntradaIndice[]> {
@@ -60,5 +64,24 @@ export function preparar(contrato: Contrato): Datos {
     contrato, porId, vecinos, grado, vacios,
     categoriasProblema: ordenar(problema),
     categoriasSolucion: ordenar(solucion),
+    titulos: {},
+    categorias: {},
+  };
+}
+
+// Textos en inglés del dataset. Si no hay, null: la página queda en español.
+export async function cargarTraduccion(archivo: string): Promise<Traduccion | null> {
+  const r = await fetch(`data/en/${archivo}`).catch(() => null);
+  return r?.ok ? r.json() : null;
+}
+
+// Misma estructura del grafo (porId, nodos y vecinos no cambian), con los textos superpuestos.
+export function traducir(datos: Datos, tr: Traduccion | null): Datos {
+  if (!tr) return datos;
+  return {
+    ...datos,
+    contrato: { ...datos.contrato, meta: superponer(datos.contrato.meta, tr.meta) },
+    titulos: tr.titulos_breves ?? {},
+    categorias: tr.categorias ?? {},
   };
 }

@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "textos": {
+      "titulo": "What the media report about mobility",
+      "titulo_acento": "",
+      "bajada": "News articles from Córdoba, Argentina and the region, classified with a language model, grouped by problem and linked to the most similar solutions.",
+      "secciones": [
+        {
+          "titulo": "From problem to group",
+          "parrafos": [
+            "Each news article about a problem becomes a vector with Qwen3-Embedding-0.6B. They are grouped with cosine agglomerative clustering: they are merged while the average distance within the group is below 0.35. Only groups of 3 news articles or more are shown: 151 of 395."
+          ]
+        },
+        {
+          "titulo": "From group to solution",
+          "parrafos": [
+            "For each group, the center of its vectors is computed and the five most similar solutions in the whole dataset are searched. The green line shows that similarity. It does not prove that the solution works."
+          ]
+        },
+        {
+          "titulo": "Relative gap",
+          "parrafos": [
+            "A group is a gap if it has 3 demand news articles or more and fewer own-supply news articles than demand news articles. It is relative to these news articles: a solution not appearing does not mean it does not exist."
+          ],
+          "formulas": [
+            {
+              "nombre": "Relative gap",
+              "color": "problema",
+              "texto": "There are 21 groups like this. They are sorted by demand; the halo marks the gaps in the graph."
+            }
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "clave": "vacios",
+          "titulo": "Mobility gaps",
+          "color": "problema",
+          "formato": "vacio"
+        },
+        {
+          "clave": "grupos_demanda",
+          "titulo": "Groups with the most demand",
+          "color": "causa",
+          "formato": "demanda"
+        }
+      ],
+      "leyenda_destacado": "Relative gap (halo)",
+      "pie": "pipeline-decision-data · Hack to the Future · Córdoba Tech Week 2026"
+    },
+    "advertencias": [
+      "The gaps are relative to these news articles, not a map of the market. They must be read by hand before being used as evidence."
+    ],
+    "recorrido": {
+      "pasos": [
+        {
+          "etapa": "Filter",
+          "unidad": "news articles",
+          "detalle": "Deterministic filter of news articles about mobility problems and solutions."
+        },
+        {
+          "etapa": "Qwen",
+          "unidad": "relevant news articles",
+          "detalle": "Qwen2.5-7B on Kaggle, 2 × T4, over all filtered news articles."
+        },
+        {
+          "etapa": "Haiku",
+          "unidad": "relevant news articles",
+          "detalle": "Haiku reviewed the ones Qwen marked as relevant. It can only downgrade them."
+        },
+        {
+          "etapa": "Problems and solutions",
+          "unidad": "problems",
+          "detalle": "3,821 problems and 3,268 solutions with text."
+        },
+        {
+          "etapa": "Groups",
+          "unidad": "groups with 3 news articles or more",
+          "detalle": "Clustering of problems with Qwen3-Embedding. 395 groups in total."
+        },
+        {
+          "etapa": "Gaps",
+          "unidad": "relative gaps",
+          "detalle": "Groups with 3 demand news articles or more and less own supply than demand."
+        }
+      ],
+      "fuente": "docs/v2-movilidad/README.md and data/resultados/v2-movilidad/vacios/informe.md"
+    },
+    "calidad": {
+      "nota": "The reference was built by Haiku with the same guide: part of the agreement may come from sharing the same criteria. The figures are optimistic."
+    }
+  },
+  "titulos_breves": {
+    "G_0": "Sarmiento and Mitre trains without maintenance",
+    "G_75": "Subway overcrowded and delayed",
+    "G_145": "Roads and highways in poor condition",
+    "G_162": "Asphalt sinking under buses",
+    "G_270": "Passenger transport emissions in Brazil",
+    "G_294": "Argentine trains reduced and overcrowded",
+    "G_380": "No night trains",
+    "G_59": "Collapse of the Paso Santa Rosa bridge",
+    "G_119": "Missing electromobility law",
+    "G_135": "Cuba: no fuel or electricity",
+    "G_27": "Highways flooded at rush hour",
+    "G_43": "Service closed at Sacomã Terminal",
+    "G_87": "Dellepiane Terminal not working properly",
+    "G_39": "Costanera unsafe and abandoned",
+    "G_61": "New Sarmiento trains without spare parts",
+    "G_81": "Garages that do not accept bicycles",
+    "G_84": "Strikes over unpaid wages on intercity buses",
+    "G_85": "Wheel wear on Line H",
+    "G_176": "Circunvalación works and traffic chaos",
+    "G_183": "University student fare still pending",
+    "G_191": "Asbestos in Line B subway cars",
+    "G_17": "Urban congestion and delays",
+    "G_4": "Public transport deficit",
+    "G_37": "Lack of charging for electric cars",
+    "G_60": "Emissions and obsolete fleet",
+    "G_8": "Lack of cycling infrastructure",
+    "G_33": "Unsafe sidewalks and congested stops",
+    "G_54": "COVID infections on transport",
+    "G_18": "Accessible and inclusive mobility",
+    "G_2": "Crashes and insecurity on buses",
+    "G_78": "Outdated payment methods on transport",
+    "G_10": "Few bike lanes and Ecobici stations",
+    "G_50": "Lack of parking and fines"
+  },
+  "categorias": {
+    "Congestión y demoras": "Congestion and delays",
+    "Déficit de transporte público": "Public transport deficit",
+    "Electromovilidad y buses eléctricos": "Electromobility and electric buses",
+    "Emisiones y flota obsoleta": "Emissions and obsolete fleet",
+    "Falta de infraestructura ciclista y peatonal": "Lack of cycling and pedestrian infrastructure",
+    "Infraestructura de bicicletas y peatonal": "Bicycle and pedestrian infrastructure",
+    "Otro": "Other",
+    "Redes ferroviarias y subte": "Rail networks and subway",
+    "Sistemas inteligentes de tránsito": "Intelligent traffic systems"
+  }
+}

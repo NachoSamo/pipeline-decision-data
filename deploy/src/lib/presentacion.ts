@@ -1,48 +1,26 @@
 // Colores, nombres y formatos. Los colores de cada tipo son los de DESIGN.md (deploy/DESIGN.md).
 
-export const TIPOS: Record<string, { nombre: string; singular: string; color: string }> = {
-  Problema: { nombre: 'Problemas', singular: 'Problema', color: '#ffffff' },
-  Solucion: { nombre: 'Soluciones', singular: 'Solución', color: '#7cf5d0' },
-  CausaRaiz: { nombre: 'Causas raíz', singular: 'Causa raíz', color: '#ffc46b' },
-  Actor: { nombre: 'Actores', singular: 'Actor', color: '#c9b8ff' },
-  Categoria: { nombre: 'Categorías', singular: 'Categoría', color: '#ff9ad5' },
-  Ubicacion: { nombre: 'Ubicaciones', singular: 'Ubicación', color: '#8fe3ff' },
-  Grupo: { nombre: 'Grupos de problemas', singular: 'Grupo de problemas', color: '#ffffff' },
-};
-
-export const RELACIONES: Record<string, string> = {
-  PERTENECE_A: 'categoría',
-  CAUSADO_POR: 'causa',
-  AFECTA_A: 'afecta a',
-  UBICADO_EN: 'lugar',
-  IMPULSADA_POR: 'impulsa',
-  APUNTA_A_CATEGORIA: 'apunta a',
-  MITIGA_POTENCIALMENTE: 'posible mitigación',
-  SOLUCION_CERCANA: 'solución cercana',
+// Los nombres de cada tipo, relación y marca están en textos-ui.ts.
+export const TIPOS: Record<string, { color: string }> = {
+  Problema: { color: '#ffffff' },
+  Solucion: { color: '#7cf5d0' },
+  CausaRaiz: { color: '#ffc46b' },
+  Actor: { color: '#c9b8ff' },
+  Categoria: { color: '#ff9ad5' },
+  Ubicacion: { color: '#8fe3ff' },
+  Grupo: { color: '#ffffff' },
 };
 
 // Aristas que cuentan como mitigación: se pintan en verde y llevan partículas.
 export const ARISTAS_MITIGACION = new Set(['MITIGA_POTENCIALMENTE', 'SOLUCION_CERCANA']);
 
-export const MARCAS: Record<string, string> = {
-  vacio: 'Vacío',
-  gema: 'Gema oculta',
-  cuello: 'Cuello de botella',
-};
-
 export const COLOR_HALO: Record<string, string> = { vacio: '#e6ff3d', gema: '#7cf5d0', cuello: '#ffc46b' };
 
 export const sinMovimiento = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-export const ALCANCE_NOMBRE: Record<string, string> = {
-  CORDOBA_LOCAL: 'Córdoba',
-  ARGENTINA_NACIONAL: 'Argentina',
-  LATAM_REGIONAL: 'Latinoamérica',
-  INTERNACIONAL_GLOBAL: 'Internacional',
-};
-
-export const nf = new Intl.NumberFormat('es-AR');
-export const nf2 = new Intl.NumberFormat('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+// Formatos según el locale del idioma activo (UI[lang].locale).
+export const nf = (locale: string) => new Intl.NumberFormat(locale);
+export const nf2 = (locale: string) => new Intl.NumberFormat(locale, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
 export const normalizar = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
@@ -56,8 +34,8 @@ export const recortar = (s: string, n: number) => (s.length > n ? `${s.slice(0, 
 
 export const escapar = (s: string) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 
-export const fechaLarga = (s: string) =>
-  new Date(`${s}T12:00`).toLocaleDateString('es-AR', { day: 'numeric', month: 'short', year: 'numeric' });
+export const fechaLarga = (s: string, locale: string) =>
+  new Date(`${s}T12:00`).toLocaleDateString(locale, { day: 'numeric', month: 'short', year: 'numeric' });
 
-export const fechaCorta = (s: string) =>
-  new Date(`${s}T12:00`).toLocaleDateString('es-AR', { day: 'numeric', month: 'numeric', year: 'numeric' });
+export const fechaCorta = (s: string, locale: string) =>
+  new Date(`${s}T12:00`).toLocaleDateString(locale, { day: 'numeric', month: 'numeric', year: 'numeric' });

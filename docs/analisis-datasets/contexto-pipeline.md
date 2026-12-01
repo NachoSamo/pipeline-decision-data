@@ -248,6 +248,16 @@ Este es el plan que planteó Ignacio:
 | Respuesta | Soluciones fallidas | Si sigue después de planes o anuncios |
 | Respuesta | Origen de la voz | Quién plantea el problema |
 
+### Toggle ES/EN en la web (1/12/2026)
+
+- Un botón en la cabecera pasa toda la web entre español e inglés. Se guarda en `localStorage` y cambia `<html lang>`.
+- **Se traduce:** la interfaz ([`deploy/src/lib/textos-ui.ts`](../../deploy/src/lib/textos-ui.ts)) y los textos editoriales de cada dataset (títulos, método, fórmulas, rankings, advertencias, embudo y nota de calidad), los títulos breves y los nombres de categoría.
+- **No se traduce:** etiquetas y descripciones de los nodos. Son la evidencia original de las notas.
+- **Dónde:** archivos aparte en [`deploy/public/data/en/`](../../deploy/public/data/en), no en el generador. La web los superpone sobre el JSON en español, cruzando los arrays por índice. [`test_traducciones_web.py`](../../scripts/grafo/test_traducciones_web.py) falla si un dataset regenerado cambia de forma.
+- **Glosario:** vacío → *gap*, gema oculta → *hidden gem*, cuello de botella → *bottleneck*, no-patrones → *non-patterns*, posible mitigación → *possible mitigation*, oferta propia → *own supply*, nota → *news article*. Las fechas en inglés van con el mes escrito, para que no se lean como mes/día.
+- La traducción la hicieron agentes Haiku, y se revisó a mano.
+- Fuera de alcance: los meta de `index.html` (vista previa para redes) siguen en español.
+
 ### Estética compartida entre el post y la web (30/11/2026)
 
 - La web de [`deploy/`](../../deploy) usa la estética **Señal**, la misma del carrusel de LinkedIn ([`linkedin/carrusel.html`](../../linkedin/carrusel.html)): azul #1530ff en la escena y la cabecera, azul noche #0a1580 en Método, Rankings y el pie, texto blanco y acento lima #e6ff3d.
