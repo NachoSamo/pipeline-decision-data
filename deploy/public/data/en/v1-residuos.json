@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "textos": {
+      "titulo": "What the media report about waste",
+      "titulo_acento": "",
+      "bajada": "409 problems and 133 solutions taken from news articles, linked by category, cause, actor, and similarity. Tap a node.",
+      "secciones": [
+        {
+          "titulo": "From text to neighborhood",
+          "parrafos": [
+            "Each problem and solution becomes a vector: TF-IDF over title and description, reduced to 64 dimensions with SVD. Two news articles end up close if they use similar words. It is not understanding, it is shared vocabulary.",
+            "For each problem we look for the three closest solutions. If the similarity goes above 0.32, we link them with a <em>possible mitigation</em> edge, the green lines with particles you see in the graph. The rest of the relations come from what the model extracted from each article: its category, its causes, and who it affects."
+          ]
+        },
+        {
+          "titulo": "Three ways to find what is missing",
+          "parrafos": [
+            "We do not look for what appears most, but for what does not fit. That is why we call them <em>non-patterns</em>."
+          ],
+          "formulas": [
+            {
+              "nombre": "Solution gap",
+              "color": "problema",
+              "texto": "A problem far from any solution. Score from 0 to 100: 50% for semantic distance to the closest solution, 30% if it has no possible mitigation edge, and 20% for how often its category repeats."
+            },
+            {
+              "nombre": "Hidden gem",
+              "color": "solucion",
+              "texto": "A rare solution that still looks like several problems. 40% for singularity (Local Outlier Factor over the vectors), 35% for the rarity of its category, and 25% for affinity with its five closest problems."
+            },
+            {
+              "nombre": "Bottleneck",
+              "color": "causa",
+              "texto": "A cause that many problems share and almost no solution addresses. Index: problems that suffer it divided by solutions that mitigate them, plus one."
+            }
+          ]
+        }
+      ],
+      "rankings": [
+        {
+          "clave": "vacios_solucion",
+          "titulo": "Solution gaps",
+          "color": "problema",
+          "formato": "gap"
+        },
+        {
+          "clave": "gemas_ocultas",
+          "titulo": "Hidden gems",
+          "color": "solucion",
+          "formato": "gema"
+        },
+        {
+          "clave": "causas_cuello_botella",
+          "titulo": "Bottlenecks",
+          "color": "causa",
+          "formato": "cuello",
+          "nota": "Problems that suffer it / solutions that mitigate them"
+        }
+      ],
+      "pie": "pipeline-decision-data · Hack to the Future · Córdoba Tech Week 2026",
+      "recorrido_vacios": 10,
+      "leyenda_destacado": "Top 15 in gaps, gems or bottlenecks"
+    },
+    "advertencias": [
+      "Not current version: pilot with Qwen 2.5 3B from November 10, 2026. The team decided to reclassify.",
+      "The model read only 500 characters of each article, and many categories came out cut off or made up.",
+      "The ranking is noisy: some gaps are political or foreign news, not local problems.",
+      "The news shows what gets published, not everything that happens."
+    ],
+    "recorrido": {
+      "pasos": [
+        {
+          "etapa": "Download",
+          "unidad": "articles",
+          "detalle": "Scraping of Argentine newspapers, specialized media, and international media, respecting robots.txt."
+        },
+        {
+          "etapa": "Cleaning",
+          "unidad": "articles",
+          "detalle": "No duplicates of title or body, and without each outlet's subscription footer (November 8, 2026)."
+        },
+        {
+          "etapa": "Pre-cleaning",
+          "unidad": "articles",
+          "detalle": "Heuristic filter before sending to the model."
+        },
+        {
+          "etapa": "LLM classification",
+          "unidad": "articles read",
+          "detalle": "Qwen 2.5 3B on Kaggle, 2×T4, 7 h 14 min. It read only 500 characters of the body."
+        },
+        {
+          "etapa": "Classified",
+          "unidad": "articles",
+          "detalle": "414 marked as problem and 133 as solution. Many categories came out cut off or made up."
+        },
+        {
+          "etapa": "Graph",
+          "unidad": "nodes",
+          "detalle": "409 problems and 133 solutions: before building it, 5 problems that were crime news were discarded. 1,838 relations: categories, causes, actors, and 618 possible mitigation edges by semantic similarity."
+        }
+      ]
+    }
+  },
+  "titulos_breves": {},
+  "categorias": {}
+}

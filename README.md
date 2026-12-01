@@ -184,7 +184,7 @@ flowchart TB
 | CI de Python | **Implementado:** en cada PR corre lint de errores graves, el límite de 100 MB por Parquet y los tests de [`scripts/clasificacion/`](scripts/clasificacion). El test de integración se omite si falta la muestra local. Lean no iniciado |
 | Clasificación y segmentación | **Piloto de residuos (10/11):** Qwen 2.5 3B en Kaggle, en [`scripts/clasificacion/`](scripts/clasificacion), con resultados flojos. **Etiquetado manual hecho (25/11):** Ignacio y Lauti etiquetaron 25 notas por track de movilidad y residuos, en [`etiquetado/`](etiquetado). Coincidieron en todos los campos en 12 de 25 notas de movilidad y en 3 de 25 de residuos. Los dos tracks ya están reconciliados: 4 de 25 notas son relevantes en movilidad y 17 de 25 en residuos. Las reglas están en las guías de [movilidad](etiquetado/guia-movilidad.md) y [residuos](etiquetado/guia-residuos.md), que son la base del prompt. **v2 de movilidad, parte A (26/11):** Haiku etiquetó 300 notas de referencia: 63 relevantes (21 %), con criterios dispares en tarifas, paros y anuncios. Coincidió con el gold en 23 a 24 de 25 notas, cifra inflada porque la guía cita notas del gold. **v2 de movilidad, cierre (29/11):** Qwen2.5-7B en Kaggle marcó 11.847 de 23.203 notas como relevantes, con precisión 0,40 contra la referencia. Haiku revisó esas 11.847 y dejó 3.830; en el piloto, la precisión subió a 0,89 y el recall bajó a 0,67. Detalle en [`docs/v2-movilidad/`](docs/v2-movilidad/README.md). **Parte C (30/11):** embeddings de Qwen3-Embedding-0.6B, 395 grupos de problemas y 21 vacíos relativos (más denuncia que solución publicada), en [`vacios/informe.md`](data/resultados/v2-movilidad/vacios/informe.md). Falta leer los grupos a mano y decidir los criterios pendientes y la taxonomía |
 | Grafo y análisis | **v1 de residuos (10/11), sobre una clasificación floja:** [`scripts/grafo/`](scripts/grafo) arma el grafo (1.169 nodos, 1.838 aristas) y los rankings de no-patrones en [`no_patrones/`](data/resultados/v1-residuos/no_patrones). **v2 de movilidad (30/11):** [`grafo_movilidad.py`](scripts/grafo/grafo_movilidad.py) arma el grafo de 151 grupos y 377 soluciones cercanas, con 755 aristas y 21 vacíos. Los grupos y vacíos todavía no se leyeron a mano |
-| Web del grafo | **Migrada a React (30/11), sin desplegar:** [`deploy/`](deploy) es la app con Vite, React y TypeScript: grafo 3D en esfera con separación espectral, páginas de grafo, método (con objetivo y límites) y rankings, y filtros de categoría de problema y de solución. Muestra la v2 de movilidad (vigente) y la v1 de residuos (no vigente), elegidas en el selector. Sin `?ds` abre la v1 de residuos, titulada "Lo que los medios cuentan sobre Residuos" (decisión del 30/11). El contrato del JSON lo escriben [`exportar_web.py`](scripts/grafo/exportar_web.py) (v1) y [`grafo_movilidad.py`](scripts/grafo/grafo_movilidad.py) (v2). **Estética Señal (30/11):** misma paleta y tipografía que el carrusel de LinkedIn (azul #1530ff, acento lima, Archivo y JetBrains Mono), descrita en [`deploy/DESIGN.md`](deploy/DESIGN.md); falta regenerar `public/og.jpg` con la vista `?og`. El deploy lo maneja el equipo |
+| Web del grafo | **Migrada a React (30/11), sin desplegar:** [`deploy/`](deploy) es la app con Vite, React y TypeScript: grafo 3D en esfera con separación espectral, páginas de grafo, método (con objetivo y límites) y rankings, y filtros de categoría de problema y de solución. Muestra la v2 de movilidad (vigente) y la v1 de residuos (no vigente), elegidas en el selector. Sin `?ds` abre la v1 de residuos, titulada "Lo que los medios cuentan sobre Residuos" (decisión del 30/11). **Toggle ES/EN (1/12):** un botón en la cabecera pasa la interfaz y los textos editoriales de cada dataset al inglés, y lo recuerda en el navegador. Las etiquetas y descripciones de los nodos quedan en español. El contrato del JSON lo escriben [`exportar_web.py`](scripts/grafo/exportar_web.py) (v1) y [`grafo_movilidad.py`](scripts/grafo/grafo_movilidad.py) (v2). **Estética Señal (30/11):** misma paleta y tipografía que el carrusel de LinkedIn (azul #1530ff, acento lima, Archivo y JetBrains Mono), descrita en [`deploy/DESIGN.md`](deploy/DESIGN.md); falta regenerar `public/og.jpg` con la vista `?og`. El deploy lo maneja el equipo |
 
 ---
 
@@ -267,7 +267,7 @@ python scripts/grafo/exportar_web.py --dir-resultados data/resultados/v1-residuo
 python scripts/grafo/test_exportar_web.py
 ```
 
-Ambos escriben en `deploy/public/data/`. La web es la app React de [`deploy/`](deploy):
+Ambos escriben en `deploy/public/data/`. Si cambian los textos de un dataset, hay que actualizar su traducción en `deploy/public/data/en/` y correr `python scripts/grafo/test_traducciones_web.py`, que falla si la traducción quedó desalineada. La web es la app React de [`deploy/`](deploy):
 
 ```bash
 cd deploy
@@ -341,6 +341,8 @@ notas[notas["tracks"].map(lambda t: "agro" in t)]
 ├── deploy/                                          App React (Vite + TypeScript) de la web del grafo
 │   ├── src/                                         Grafo 3D, páginas (grafo, método, rankings), paneles y tipos del contrato
 │   ├── public/data/                                 index.json y un JSON por versión (v1 residuos, v2 movilidad)
+│   ├── public/data/en/                              Textos en inglés de cada versión (meta, títulos breves y categorías) para el toggle ES/EN
+│   ├── src/lib/idioma.ts, textos-ui.ts              Idioma activo y textos fijos de la interfaz en español e inglés
 │   ├── public/og.jpg                                Vista previa para redes
 │   ├── PRODUCT.md                                   Público, propósito y principios de la web
 │   ├── DESIGN.md                                    Sistema visual de la web: colores, tipografía y reglas
@@ -379,8 +381,8 @@ notas[notas["tracks"].map(lambda t: "agro" in t)]
 │   └── segunda-pasada/                              Prompt, piloto y respuestas de los 95 lotes (los lotes, fuera de Git)
 ├── kaggle/movilidad-v2/                             Paquete para subir a Kaggle, fuera de Git
 ├── linkedin/
-│   ├── carrusel.html                                Carrusel de 7 láminas (1080 × 1350) con three.js y 3 estilos; cada lámina se descarga en PNG
-│   └── datos.js                                     Grafo v2 de movilidad y noticias únicas por medio, exportados el 30/11/2026
+│   ├── carrusel.html                                Carrusel de 6 láminas y un anexo para X (1080 × 1350) con three.js, 3 estilos y textos en español o inglés; cada lámina se descarga en PNG
+│   └── datos.js                                     Noticias únicas por medio, exportadas el 30/11/2026
 ├── notebooks/
 │   ├── kaggle_movilidad_v2.ipynb                    Clasificación v2 de movilidad con vLLM en Kaggle, corrida el 28/11
 │   └── visualizacion_no_patrones.ipynb              Tablero de no-patrones de la v1 de residuos
@@ -391,6 +393,7 @@ notas[notas["tracks"].map(lambda t: "agro" in t)]
 │   ├── grafo/                                       Grafo de no-patrones (v1), grupos y vacíos de movilidad (vacios_movilidad.py) y grafo de la v2 para la web (grafo_movilidad.py, con su test)
 │   │   ├── exportar_web.py                          Exporta el GEXF y el reporte de no-patrones (v1) al JSON de la web en deploy/public/data/
 │   │   ├── test_exportar_web.py                     Comprueba el contrato del JSON
+│   │   ├── test_traducciones_web.py                 Comprueba que las traducciones de deploy/public/data/en/ sigan alineadas con los JSON
 │   │   ├── recorridos/                              Embudo medido de cada versión (notas por etapa), opcional
 │   │   ├── posicionar_esfera.py                     Posiciones en esfera con separación espectral para los JSON de la web
 │   │   ├── traducciones_movilidad.json              Títulos de grupo en portugués y su traducción revisada

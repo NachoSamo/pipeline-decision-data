@@ -4,6 +4,8 @@ import ForceGraph3D, { type ForceGraph3DInstance } from '3d-force-graph';
 import type { Datos } from '../datos/cargar';
 import type { Nodo } from '../types/contrato';
 import { ARISTAS_MITIGACION, COLOR_HALO, TIPOS, escapar, humanizar } from '../lib/presentacion';
+import { useIdioma, type Idioma } from '../lib/idioma';
+import { UI } from '../lib/textos-ui';
 
 type Grafo = ForceGraph3DInstance;
 // El .d.ts del paquete declara un constructor, pero en ejecución es una fábrica: ForceGraph3D(config)(elemento).
@@ -85,13 +87,16 @@ export default function Grafo({ datos, activos, categoriasProblema, categoriasSo
   const encuadrarRef = useRef<() => void>(() => {});
   const enfocarRef = useRef<(n: Nodo, ms?: number) => void>(() => {});
   const orbitandoRef = useRef(false);
+  const lang = useIdioma();
+  const idiomaRef = useRef<Idioma>(lang);
+  // Lo que usa el montaje: no cambia al traducir los textos, así el grafo no se rearma.
+  const { porId, grado, contrato: { nodos: nodosContrato, aristas } } = datos;
 
   // Montaje del grafo: una vez por dataset.
   useEffect(() => {
     const contenedor = contenedorRef.current;
     if (!contenedor) return;
-    const { porId, grado } = datos;
-    const nodos = datos.contrato.nodos as Punto[];
+    const nodos = nodosContrato as Punto[];
     const estado = () => estadoRef.current;
     const halos: THREE.Mesh[] = [];
     let distancia = 0;
@@ -167,7 +172,7 @@ export default function Grafo({ datos, activos, categoriasProblema, categoriasSo
       .nodeColor((n) => colorNodo(n as Nodo))
       .nodeOpacity(0.95)
       .nodeResolution(movil ? 8 : 14)
-      .nodeLabel((n) => `${TIPOS[(n as Nodo).tipo]?.singular || (n as Nodo).tipo}: ${escapar(humanizar((n as Nodo).etiqueta))}`)
+      .nodeLabel((n) => `${UI[idiomaRef.current].tipos[(n as Nodo).tipo]?.[1] || (n as Nodo).tipo}: ${escapar(humanizar((n as Nodo).etiqueta))}`)
       .nodeThreeObject((n) => halo(n as Nodo) as unknown as THREE.Object3D)
       .nodeThreeObjectExtend(true)
       .nodeVisibility((n) => nodoVisible(n as Nodo))
@@ -185,7 +190,7 @@ export default function Grafo({ datos, activos, categoriasProblema, categoriasSo
       .cooldownTicks(conPos ? 0 : movil ? 80 : 120)
       .onNodeClick((n) => callbacksRef.current.onSeleccionar(n as Nodo))
       .onBackgroundClick(() => callbacksRef.current.onFondo())
-      .graphData({ nodes: nodos, links: datos.contrato.aristas.map((a) => ({ ...a })) });
+      .graphData({ nodes: nodos, links: aristas.map((a) => ({ ...a })) });
 
     g.d3Force('charge')?.strength(-28);
     g.d3Force('link')?.distance((a: { tipo: string }) => (a.tipo === 'PERTENECE_A' ? 60 : 32));
@@ -305,7 +310,12 @@ export default function Grafo({ datos, activos, categoriasProblema, categoriasSo
       contenedor.replaceChildren();
     };
     // El grafo se monta una vez por dataset; el resto de los cambios van por los efectos de abajo.
-  }, [datos]);
+  }, [porId, grado, nodosContrato, aristas]);
+
+  // La etiqueta al pasar el mouse se arma al vuelo: alcanza con tener el idioma al día.
+  useEffect(() => {
+    idiomaRef.current = lang;
+  }, [lang]);
 
   // Callbacks siempre al día, sin recrear el grafo.
   useEffect(() => {
@@ -327,6 +337,5 @@ export default function Grafo({ datos, activos, categoriasProblema, categoriasSo
     encuadrarRef.current();
   }, [seleccion]);
 
-  return <div ref={contenedorRef} id="grafo" className="lienzo" role="img"
-    aria-label="Grafo 3D de problemas, soluciones y grupos. Hay una versión en texto en la página de Rankings." />;
+  return <div ref={contenedorRef} id="grafo" className="lienzo" role="img" aria-label={UI[lang].grafoAria} />;
 }

@@ -30,11 +30,15 @@
 </head>
 <body>
 <header>
-  <h1>Carrusel de LinkedIn<small>7 láminas · 1080 × 1350 px · PNG</small></h1>
+  <h1>Carrusel de LinkedIn<small>6 láminas + anexo para X · 1080 × 1350 px · PNG</small></h1>
   <div class="temas" role="group" aria-label="Dirección de arte">
     <button data-tema="grafo">Grafo</button>
     <button data-tema="papel">Papel</button>
     <button data-tema="senal">Señal</button>
+  </div>
+  <div class="temas" role="group" aria-label="Idioma">
+    <button data-idioma="es">ES</button>
+    <button data-idioma="en">EN</button>
   </div>
   <div style="display:flex;gap:12px;align-items:center">
     <span id="estado">Cargando…</span>
@@ -60,7 +64,8 @@ const TEMAS = {
   senal: { bg: '#1530ff', tinta: '#ffffff', tenue: '#cdd3ff', a1: '#e6ff3d', a2: '#7cf5d0', punto: '#ffffff', sobreA1: '#1530ff',
            display: '"Archivo Black"', dw: 400, mono: '"JetBrains Mono"', brillo: false, opPunto: 0.6 },
 };
-let T = TEMAS.grafo, nombreTema = 'grafo';
+let T = TEMAS.grafo, nombreTema = 'grafo', idioma = 'es';
+const tx = (es, en) => idioma === 'es' ? es : en; // textos de las láminas en español o inglés
 
 // ---------- three.js ----------
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
@@ -152,11 +157,7 @@ function mono(ctx, s, x, y, o = {}) {
   ctx.fillStyle = color; ctx.fillText(s, x, y); ctx.textAlign = 'left';
   return ctx.measureText(s).width;
 }
-function kicker(ctx, s) { mono(ctx, s.toUpperCase(), M, 140, { size: 24, color: T.a1, w: 600, ls: 3 }); }
-function pie(ctx, i) {
-  mono(ctx, 'HACK TO THE FUTURE · CÓRDOBA TECH WEEK', M, H - 76, { size: 20, ls: 2 });
-  mono(ctx, `${String(i + 1).padStart(2, '0')} / 07`, W - M, H - 76, { size: 20, ls: 2, align: 'right' });
-}
+function kicker(ctx, s, y = 140) { mono(ctx, s.toUpperCase(), M, y, { size: 24, color: T.a1, w: 600, ls: 3 }); }
 function pastilla(ctx, s, x, y, o = {}) { // (x, y) = centro
   const { size = 26, fondo = T.bg, color = T.tinta, borde = null } = o;
   ctx.font = `600 ${size}px ${T.mono}`; ctx.letterSpacing = '1px';
@@ -167,6 +168,27 @@ function pastilla(ctx, s, x, y, o = {}) { // (x, y) = centro
 }
 function punto(ctx, x, y, r, color) { ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = color; ctx.fill(); }
 
+// Embudo: cifras a la izquierda y discos de puntos que se achican a la derecha. Lo usan "embudo" y "anexo".
+function embudo(ctx, { kicker: k, titulo, pasos, yKicker = 140, yTitulo = 270, y0 = 580, paso = 165, radio0 = 170, dr = 46 }) {
+  const esc = new THREE.Scene(), cam = camara(), r = azar(5);
+  pasos.forEach(([, , n], i) => {
+    const cy = y0 + i * paso - 18, radio = radio0 - i * dr, g = grupoEn(800, cy), a = new Float32Array(n * 3);
+    for (let j = 0; j < n; j++) { const t = r() * Math.PI * 2, rr = radio * Math.sqrt(r()); a.set([Math.cos(t) * rr, (r() - 0.5) * 10, Math.sin(t) * rr], j * 3); }
+    const ultimo = i === pasos.length - 1;
+    g.add(puntos(a, ultimo ? T.a1 : T.punto, ultimo ? 10 : 3.6, ultimo ? 1 : T.opPunto));
+    const ar = anillo(radio + 6, ultimo ? T.a1 : T.tenue, 0.5); ar.rotation.x = Math.PI / 2; g.add(ar);
+    g.rotation.x = 0.42; esc.add(g);
+  });
+  render3d(ctx, esc, cam); liberar(esc);
+  kicker(ctx, k, yKicker);
+  parrafo(ctx, titulo, M, yTitulo, { size: 92, maxW: 900 });
+  pasos.forEach(([cifra, txt], i) => {
+    const y = y0 + i * paso, ultimo = i === pasos.length - 1;
+    parrafo(ctx, cifra, M, y, { size: 64, color: ultimo ? T.a1 : T.tinta, lh: 1 });
+    parrafo(ctx, txt, M, y + 42, { size: 23, f: T.mono, w: 400, color: T.tenue, maxW: 520, lh: 1.3 });
+  });
+}
+
 // ---------- láminas ----------
 const LAMINAS = [
   { nombre: 'portada', dibujar(ctx) {
@@ -176,11 +198,10 @@ const LAMINAS = [
     for (let i = 0; i < n; i++) (r() < 0.035 ? marca : base).push(todos[i * 3], todos[i * 3 + 1], todos[i * 3 + 2]);
     g.add(puntos(new Float32Array(base), T.punto, 4, T.opPunto), puntos(new Float32Array(marca), T.a1, 9, 1));
     g.rotation.set(0.35, -0.5, 0.1); esc.add(g); render3d(ctx, esc, cam); liberar(esc);
-    kicker(ctx, 'Cómo elegimos qué construir');
-    parrafo(ctx, '*134.829* noticias para decidir qué construir.', M, 290, { size: 112, maxW: 880, lh: 1.0 });
-    pastilla(ctx, '1.º PUESTO · HACK TO THE FUTURE', M + 250, 1150, { size: 24, fondo: T.a1, color: T.sobreA1 });
-    mono(ctx, 'Deslizá →', W - M, 1160, { size: 26, color: T.tinta, w: 600, align: 'right' });
-    pie(ctx, 0);
+    kicker(ctx, tx('Cómo elegimos qué construir', "How we chose what to build"));
+    parrafo(ctx, tx('*134.829* noticias para decidir qué construir.', "*134,829* news articles to decide what to build."), M, 290, { size: 112, maxW: 880, lh: 1.0 });
+    pastilla(ctx, tx('1.º PUESTO · HACKATHON CÓRDOBA TECH WEEK 2026', "1ST PLACE · CÓRDOBA TECH WEEK 2026 HACKATHON"), M + 335, 1150, { size: 24, fondo: T.a1, color: T.sobreA1 });
+    mono(ctx, tx('Deslizá →', "Swipe →"), W - M, 1160, { size: 26, color: T.tinta, w: 600, align: 'right' });
   } },
 
   { nombre: 'tracks', dibujar(ctx) {
@@ -192,11 +213,10 @@ const LAMINAS = [
       g.add(puntos(a, T.punto, 4, T.opPunto * 0.8)); g.rotation.y = r() * 3; esc.add(g);
     }
     render3d(ctx, esc, cam); liberar(esc);
-    kicker(ctx, 'El punto de partida');
-    const y = parrafo(ctx, 'Cuatro tracks. *Ninguno* era nuestro tema.', M, 270, { size: 96, maxW: 860 });
-    parrafo(ctx, 'Teníamos ganas de competir. No conocíamos los problemas reales de esos temas en 2026.', M, y + 80, { size: 34, color: T.tenue, f: T.mono, w: 400, maxW: 840, lh: 1.35 });
-    ['MOVILIDAD', 'AGRO', 'RESIDUOS', 'BIODIVERSIDAD'].forEach((s, i) => pastilla(ctx, s, centros[i][0], centros[i][1], { size: 24, borde: T.tenue }));
-    pie(ctx, 1);
+    kicker(ctx, tx('El punto de partida', "The starting point"));
+    const y = parrafo(ctx, tx('Cuatro tracks. *Ninguno* era nuestro tema.', "Four tracks. *None* of them was our field."), M, 270, { size: 96, maxW: 860 });
+    parrafo(ctx, tx('Teníamos ganas de competir. No conocíamos los problemas reales de esos temas en 2026.', "We wanted to compete. We didn't know the real problems in those areas in 2026."), M, y + 80, { size: 34, color: T.tenue, f: T.mono, w: 400, maxW: 840, lh: 1.35 });
+    (idioma === 'es' ? ['MOVILIDAD', 'AGRO', 'RESIDUOS', 'BIODIVERSIDAD'] : ['MOBILITY', 'AGRICULTURE', 'WASTE', 'BIODIVERSITY']).forEach((s, i) => pastilla(ctx, s, centros[i][0], centros[i][1], { size: 24, borde: T.tenue }));
   } },
 
   { nombre: 'steam', dibujar(ctx) {
@@ -216,11 +236,10 @@ const LAMINAS = [
     const [hx, hy] = aPantalla(new THREE.Vector3(huecos[0][0], huecos[0][1], 0), g, cam);
     render3d(ctx, esc, cam); liberar(esc);
     ctx.strokeStyle = T.a1; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(hx + 76, hy - 76); ctx.lineTo(hx + 150, hy - 150); ctx.lineTo(hx + 190, hy - 150); ctx.stroke();
-    mono(ctx, 'ZONA VACÍA', hx + 200, hy - 142, { size: 24, color: T.a1, w: 600, ls: 2 });
-    kicker(ctx, 'La idea');
-    const y = parrafo(ctx, 'Alguien mapeó *189.495* juegos de Steam para encontrar huecos.', M, 270, { size: 84, maxW: 900 });
-    parrafo(ctx, 'Cada punto, un juego. Cada hueco, un juego que nadie hizo. ¿Y si cambiamos juegos por problemas reales y soluciones que ya existen?', M, y + 74, { size: 30, color: T.tenue, f: T.mono, w: 400, maxW: 880, lh: 1.4 });
-    pie(ctx, 2);
+    mono(ctx, tx('ZONA VACÍA', "EMPTY ZONE"), hx + 200, hy - 142, { size: 24, color: T.a1, w: 600, ls: 2 });
+    kicker(ctx, tx('La idea', "The idea"));
+    const y = parrafo(ctx, tx('Alguien mapeó *189.495* juegos de Steam para encontrar huecos.', "Someone mapped *189,495* Steam games to find the gaps."), M, 270, { size: 84, maxW: 900 });
+    parrafo(ctx, tx('Cada punto, un juego. Cada hueco, un juego que nadie hizo. ¿Y si cambiamos juegos por problemas reales y soluciones que ya existen?', "Each dot is a game. Each gap, a game nobody made. What if we swapped games for real problems and existing solutions?"), M, y + 74, { size: 30, color: T.tenue, f: T.mono, w: 400, maxW: 880, lh: 1.4 });
   } },
 
   { nombre: 'datos', dibujar(ctx) {
@@ -248,100 +267,56 @@ const LAMINAS = [
       mono(ctx, c.nombre, sx, sy + 9, { size: 26, color: c.alc === 'COR' || c.alc === 'ARG' ? T.bg : T.tinta, w: 600, align: 'center' });
     }
     liberar(esc);
-    kicker(ctx, 'Los datos');
+    kicker(ctx, tx('Los datos', "The data"));
     parrafo(ctx, '*62*', M, 420, { size: 230, lh: 1 });
-    parrafo(ctx, 'medios', M + ctx.measureText('62').width + 28, 420, { size: 84 });
-    parrafo(ctx, '134.829 noticias únicas, separadas en cuatro tracks y en soluciones.', M, 510, { size: 34, f: T.mono, w: 400, color: T.tinta, maxW: 880, lh: 1.35 });
+    parrafo(ctx, tx('medios', "outlets"), M + ctx.measureText('62').width + 28, 420, { size: 84 });
+    parrafo(ctx, tx('134.829 noticias únicas, separadas en cuatro tracks y en soluciones.', "134,829 unique articles, split into four tracks plus solutions."), M, 510, { size: 34, f: T.mono, w: 400, color: T.tinta, maxW: 880, lh: 1.35 });
     const ly = 650; let lx = M;
-    for (const [s, c] of [['Córdoba 19.894', T.a1], ['Resto de Argentina 64.551', T.a2], ['Resto del mundo 50.384', T.punto]]) {
+    for (const [s, c] of [[tx('Córdoba 19.894', "Córdoba 19,894"), T.a1], [tx('Resto de Argentina 64.551', "Rest of Argentina 64,551"), T.a2], [tx('Resto del mundo 50.384', "Rest of the world 50,384"), T.punto]]) {
       punto(ctx, lx + 9, ly - 8, 9, c); lx += 28 + mono(ctx, s, lx + 26, ly, { size: 22, color: T.tenue }) + 34;
     }
-    pie(ctx, 3);
   } },
 
   { nombre: 'embudo', dibujar(ctx) {
-    const pasos = [
-      ['23.203', 'notas tras el filtro por reglas', 2600],
-      ['11.847', 'relevantes según Qwen 2.5 7B', 1500],
-      ['3.830', 'confirmadas por Claude Haiku', 650],
-      ['395', 'grupos de problemas, con embeddings', 160],
-      ['21', 'vacíos: más denuncia que solución', 21],
-    ];
-    const y0 = 560, paso = 140;
-    const esc = new THREE.Scene(), cam = camara(), r = azar(5);
-    pasos.forEach(([, , n], i) => {
-      const cy = y0 + i * paso - 18, radio = 170 - i * 34, g = grupoEn(800, cy), a = new Float32Array(n * 3);
-      for (let k = 0; k < n; k++) { const t = r() * Math.PI * 2, rr = radio * Math.sqrt(r()); a.set([Math.cos(t) * rr, (r() - 0.5) * 10, Math.sin(t) * rr], k * 3); }
-      const ultimo = i === pasos.length - 1;
-      g.add(puntos(a, ultimo ? T.a1 : T.punto, ultimo ? 10 : 3.6, ultimo ? 1 : T.opPunto));
-      const ar = anillo(radio + 6, ultimo ? T.a1 : T.tenue, 0.5); ar.rotation.x = Math.PI / 2; g.add(ar);
-      g.rotation.x = 0.42; esc.add(g);
+    embudo(ctx, {
+      kicker: tx('El embudo · track movilidad', "The funnel · mobility track"),
+      titulo: tx('De 23.203 notas a *21 vacíos*.', "23,203 articles. *21 gaps*."),
+      pasos: [
+        [tx('23.203', "23,203"), tx('notas tras el filtro por reglas', "articles after rule-based filtering"), 2600],
+        [tx('3.830', "3,830"), tx('relevantes, clasificadas con LLMs', "relevant, classified with LLMs"), 650],
+        ['395', tx('grupos de problemas, con embeddings', "problem clusters, via embeddings"), 160],
+        ['21', tx('vacíos: más denuncia que solución', "gaps: more complaints than solutions"), 21],
+      ],
     });
-    render3d(ctx, esc, cam); liberar(esc);
-    kicker(ctx, 'El embudo · track movilidad');
-    parrafo(ctx, 'De 23.203 notas a *21 vacíos*.', M, 270, { size: 92, maxW: 900 });
-    pasos.forEach(([cifra, txt], i) => {
-      const y = y0 + i * paso, ultimo = i === pasos.length - 1;
-      parrafo(ctx, cifra, M, y, { size: 64, color: ultimo ? T.a1 : T.tinta, lh: 1 });
-      parrafo(ctx, txt, M, y + 42, { size: 23, f: T.mono, w: 400, color: T.tenue, maxW: 520, lh: 1.3 });
-    });
-    pie(ctx, 4);
-  } },
-
-  { nombre: 'mapa', dibujar(ctx) {
-    const esc = new THREE.Scene(), cam = camara(), g = grupoEn(540, 805), k = 2.65; // radio del grafo: ~100 → ~265 px
-    const pos = D.nodos.map(n => new THREE.Vector3(n[0] * k, n[1] * k, n[2] * k));
-    const lin = new Float32Array(D.aristas.length * 6);
-    D.aristas.forEach(([a, b], i) => { lin.set([pos[a].x, pos[a].y, pos[a].z, pos[b].x, pos[b].y, pos[b].z], i * 6); });
-    const lg = new THREE.BufferGeometry(); lg.setAttribute('position', new THREE.BufferAttribute(lin, 3));
-    g.add(new THREE.LineSegments(lg, new THREE.LineBasicMaterial({ color: T.tenue, transparent: true, opacity: T.brillo ? 0.22 : 0.3 })));
-    const capa = f => new Float32Array(D.nodos.flatMap((n, i) => f(n) ? [pos[i].x, pos[i].y, pos[i].z] : []));
-    g.add(puntos(capa(n => n[3] === 1), T.a2, 6, 0.9));
-    g.add(puntos(capa(n => n[3] === 0 && !n[4]), T.tinta, 6, 0.75));
-    g.add(puntos(capa(n => n[4]), T.a1, 15, 1));
-    g.rotation.set(0.2, 0.6, 0); esc.add(g); esc.updateMatrixWorld(true);
-    render3d(ctx, esc, cam);
-    // Etiquetas de tres vacíos, con una línea al nodo y el texto hacia afuera de la esfera.
-    const centro = aPantalla(new THREE.Vector3(), g, cam);
-    const etiquetas = ['Trenes Sarmiento y Mitre sin mantenimiento', 'Obras de Circunvalación y caos de tránsito', 'Falta una ley de electromovilidad']
-      .map(t => D.nodos.findIndex(n => n[5] === t)).filter(i => i >= 0)
-      .map(i => { const [sx, sy] = aPantalla(pos[i], g, cam); return { t: D.nodos[i][5], sx, sy }; })
-      .sort((a, b) => a.sy - b.sy);
-    // Cada vacío elegido lleva un número junto al nodo, hacia afuera de la esfera; los títulos van en una lista abajo.
-    etiquetas.forEach((e, k) => {
-      const dx = e.sx - centro[0], dy = e.sy - centro[1], d = Math.hypot(dx, dy) || 1;
-      const bx = e.sx + dx / d * 34, by = e.sy + dy / d * 34;
-      ctx.strokeStyle = T.a1; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(e.sx, e.sy); ctx.lineTo(bx, by); ctx.stroke();
-      punto(ctx, bx, by, 17, T.a1);
-      mono(ctx, String(k + 1), bx, by + 7, { size: 20, color: T.sobreA1, w: 600, align: 'center' });
-      punto(ctx, M + 14, 1117 + k * 36, 14, T.a1);
-      mono(ctx, String(k + 1), M + 14, 1123 + k * 36, { size: 17, color: T.sobreA1, w: 600, align: 'center' });
-      mono(ctx, e.t, M + 42, 1125 + k * 36, { size: 22, color: T.tinta });
-    });
-    liberar(esc);
-    kicker(ctx, 'El mapa');
-    parrafo(ctx, '*21 vacíos:* mucha denuncia, poca solución publicada.', M, 260, { size: 76, maxW: 900 });
-    let lx = M; const ly = 488;
-    for (const [s, c] of [['Problema', T.tinta], ['Solución', T.a2], ['Vacío', T.a1]]) { punto(ctx, lx + 8, ly - 8, 8, c); lx += 26 + mono(ctx, s, lx + 24, ly, { size: 22 }) + 34; }
-    mono(ctx, 'Vacíos relativos a estas notas, no un mapa del mercado.', M, 1236, { size: 19 });
-    pie(ctx, 5);
   } },
 
   { nombre: 'resultado', dibujar(ctx) {
-    const esc = new THREE.Scene(), cam = camara(), r = azar(31), g = grupoEn(540, 870);
-    g.add(puntos(esfera(4000, 250, r), T.punto, 3.6, T.opPunto));
+    const esc = new THREE.Scene(), cam = camara(), r = azar(31), g = grupoEn(540, 1000);
+    g.add(puntos(esfera(4000, 225, r), T.punto, 3.6, T.opPunto));
     const elegido = new THREE.Vector3(120, 90, 180);
     g.add(puntos(new Float32Array([elegido.x, elegido.y, elegido.z]), T.a1, 22, 1));
     g.rotation.set(0.2, -0.3, 0); esc.add(g); esc.updateMatrixWorld(true);
     const [ex, ey] = aPantalla(elegido, g, cam);
     const gr = grupoEn(ex, ey); gr.add(anillo(34, T.a1), anillo(56, T.a1, 0.45)); esc.add(gr);
     render3d(ctx, esc, cam); liberar(esc);
-    kicker(ctx, 'El resultado');
-    const y = parrafo(ctx, '*1.º puesto* en Hack to the Future.', M, 270, { size: 100, maxW: 900 });
-    parrafo(ctx, 'Los datos encontraron los huecos. El análisis cualitativo del equipo eligió cuál atacar.', M, y + 76, { size: 32, color: T.tenue, f: T.mono, w: 400, maxW: 880, lh: 1.4 });
-    mono(ctx, 'PIPELINE', M, 1180, { size: 20, color: T.a1, w: 600, ls: 3 });
-    parrafo(ctx, 'Ignacio · Lauti · Gina', M, 1222, { size: 34, f: T.mono, w: 600 });
-    pie(ctx, 6);
+    kicker(ctx, tx('El resultado', "The result"), 220); // más abajo: X recorta arriba
+    const y = parrafo(ctx, tx('*1.º puesto* en la Hackathon Córdoba Tech Week 2026.', "*1st place* at the Córdoba Tech Week 2026 Hackathon."), M, 320, { size: 88, maxW: 900 });
+    parrafo(ctx, tx('Los datos encontraron los huecos. El análisis cualitativo del equipo eligió cuál atacar.', "The data found the gaps. The team's qualitative analysis picked which one to tackle."), M, y + 76, { size: 32, color: T.tenue, f: T.mono, w: 400, maxW: 880, lh: 1.4 });
+  } },
+
+  { nombre: 'anexo', dibujar(ctx) {
+    embudo(ctx, {
+      yKicker: 230, yTitulo: 330, y0: 570, paso: 150, radio0: 185, dr: 38,
+      kicker: tx('Del total al track movilidad', "From all tracks to mobility"),
+      titulo: tx('De *134.829* noticias a *21 vacíos*.', "*134,829* articles. *21 gaps*."),
+      pasos: [
+        [tx('134.829', "134,829"), tx('noticias, 62 medios, 4 tracks', "news articles, 62 outlets, 4 tracks"), 3400],
+        [tx('23.203', "23,203"), tx('track movilidad, filtro por reglas', "mobility track, rule-based filter"), 2200],
+        [tx('3.830', "3,830"), tx('relevantes, clasificadas con LLMs', "relevant, classified with LLMs"), 650],
+        ['395', tx('grupos de problemas, con embeddings', "problem clusters, via embeddings"), 160],
+        ['21', tx('vacíos: más denuncia que solución', "gaps: more complaints than solutions"), 21],
+      ],
+    });
   } },
 ];
 
@@ -354,7 +329,7 @@ const lienzos = LAMINAS.map((l, i) => {
   cap.append(`${String(i + 1).padStart(2, '0')} · ${l.nombre}`, b); fig.append(c, cap); cont.append(fig);
   return c;
 });
-function archivo(i) { return `${nombreTema}-${String(i + 1).padStart(2, '0')}-${LAMINAS[i].nombre}-1080x1350.png`; }
+function archivo(i) { return `${nombreTema}-${idioma}-${String(i + 1).padStart(2, '0')}-${LAMINAS[i].nombre}-1080x1350.png`; }
 function descargar(i) {
   return new Promise(res => lienzos[i].toBlob(b => {
     const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = archivo(i); a.click();
@@ -366,11 +341,13 @@ document.getElementById('todas').onclick = async () => { for (let i = 0; i < LAM
 async function dibujarTodo(nombre) {
   nombreTema = nombre; T = TEMAS[nombre];
   document.querySelectorAll('[data-tema]').forEach(b => b.setAttribute('aria-pressed', b.dataset.tema === nombre));
+  document.querySelectorAll('[data-idioma]').forEach(b => b.setAttribute('aria-pressed', b.dataset.idioma === idioma));
   await Promise.all([`${T.dw} 80px ${T.display}`, `400 24px ${T.mono}`, `600 24px ${T.mono}`].map(f => document.fonts.load(f)));
   LAMINAS.forEach((l, i) => { const ctx = lienzos[i].getContext('2d'); ctx.clearRect(0, 0, W, H); l.dibujar(ctx); });
   document.getElementById('estado').textContent = `Dirección: ${nombre}`;
 }
 document.querySelectorAll('[data-tema]').forEach(b => b.onclick = () => dibujarTodo(b.dataset.tema));
+document.querySelectorAll('[data-idioma]').forEach(b => b.onclick = () => { idioma = b.dataset.idioma; dibujarTodo(nombreTema); });
 dibujarTodo('grafo');
 </script>
 </body>

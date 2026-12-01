@@ -1,11 +1,13 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import PaginaGrafo from './paginas/PaginaGrafo';
 import Metodo from './paginas/Metodo';
 import Rankings from './paginas/Rankings';
 import Cabecera from './Cabecera';
-import { cargarDataset, cargarIndice, type Datos } from './datos/cargar';
+import { cargarDataset, cargarIndice, cargarTraduccion, traducir, type Datos } from './datos/cargar';
 import { usePagina } from './lib/ruta';
 import { fechaCorta, nf } from './lib/presentacion';
+import { useIdioma, type Traduccion } from './lib/idioma';
+import { UI } from './lib/textos-ui';
 import type { EntradaIndice } from './types/contrato';
 
 // Grafo que se abre sin ?ds (decisión del 30/11/2026). Si no está en el índice, se usa el primero.
@@ -14,9 +16,13 @@ const DS_INICIAL = 'v1-residuos';
 export default function App() {
   const [indice, setIndice] = useState<EntradaIndice[]>([]);
   const [ds, setDs] = useState('');
-  const [datos, setDatos] = useState<Datos | null>(null);
+  const [original, setOriginal] = useState<Datos | null>(null);
+  const [traduccion, setTraduccion] = useState<{ archivo: string; tr: Traduccion | null } | null>(null);
   const [error, setError] = useState(false);
   const pagina = usePagina();
+  const lang = useIdioma();
+  const ui = UI[lang];
+  const archivo = indice.find((d) => d.id === ds)?.archivo;
 
   // Índice de versiones y la elegida: la del parámetro ?ds, o DS_INICIAL, o la primera (la vigente).
   useEffect(() => {
@@ -37,10 +43,23 @@ export default function App() {
     if (!entrada) return;
     let cancelado = false;
     cargarDataset(entrada.archivo)
-      .then((d) => { if (!cancelado) setDatos(d); })
+      .then((d) => { if (!cancelado) setOriginal(d); })
       .catch(() => { if (!cancelado) setError(true); });
     return () => { cancelado = true; };
   }, [indice, ds]);
+
+  // En inglés se piden los textos del dataset aparte; el grafo no se vuelve a cargar.
+  useEffect(() => {
+    if (lang !== 'en' || !archivo) return;
+    let cancelado = false;
+    cargarTraduccion(archivo).then((tr) => { if (!cancelado) setTraduccion({ archivo, tr }); });
+    return () => { cancelado = true; };
+  }, [lang, archivo]);
+
+  const datos = useMemo(
+    () => (original && lang === 'en' && traduccion && traduccion.archivo === archivo ? traducir(original, traduccion.tr) : original),
+    [original, lang, traduccion, archivo],
+  );
 
   // Al cambiar de página, la vista arranca arriba.
   useEffect(() => {
@@ -52,21 +71,21 @@ export default function App() {
     u.searchParams.set('ds', id);
     u.searchParams.delete('nodo');
     history.replaceState(null, '', u);
-    setDatos(null);
+    setOriginal(null);
     setDs(id);
   };
 
   if (error) {
     return (
       <section className="escena">
-        <div className="cargando error">No se pudo cargar el grafo. Revisá la conexión y recargá la página.</div>
+        <div className="cargando error">{ui.errorCarga}</div>
       </section>
     );
   }
   if (!datos) {
     return (
       <section className="escena">
-        <div className="cargando" aria-live="polite">Cargando el grafo…</div>
+        <div className="cargando" aria-live="polite">{ui.cargando}</div>
       </section>
     );
   }
@@ -91,7 +110,7 @@ export default function App() {
       {pagina === 'metodo' ? <Metodo contrato={contrato} /> : <Rankings contrato={contrato} datos={datos} />}
       <footer className="pie">
         <p><strong>{meta.textos.pie}</strong></p>
-        <p>{`Análisis del ${fechaCorta(meta.fecha_analisis)} · datos exportados el ${fechaCorta(meta.fecha_exportacion)} · ${nf.format(contrato.nodos.length)} nodos`}</p>
+        <p>{ui.pie(fechaCorta(meta.fecha_analisis, ui.locale), fechaCorta(meta.fecha_exportacion, ui.locale), nf(ui.locale).format(contrato.nodos.length))}</p>
       </footer>
     </>
   );
